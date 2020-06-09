@@ -1,5 +1,9 @@
 # Welcome to the sidu-manual wiki!
 
+"dateien.md" sollten, solange sie bearbeitet werden, als **"dateien_WIP_.md"** (Work In Progress) gekennzeichnet werden!
+
+Alternativ könnte man auch eine **branch WIP anlegen** und in dieser arbeiten und ab und an mit der **master branch mergen**.
+
 ##### We need someone who can translate this document!
 
 ### Hinweise für Autoren von MarkDown Dokumenten innerhalb des siduction Handbuchs
