@@ -12,6 +12,7 @@ Die folgende Dateinamenkonvention bitte beachten:
 * **"datei_OLD_de.md"** -> Dateien, die von html konvertiert aber noch nicht bearbeitet wurden.
 * **"datei_WIP_de.md"** -> Dateien, die bearbeitet werden.
 * **"datei_de.md"** -> Dateien, deren Inhalt aktualisiert wurde. Mindestens "RC1". Ab diesem Status wird die html-Datei entfernt.
+Ende 19.08.2020
 
 ##### We need someone who can translate this document!
 
