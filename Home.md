@@ -2,7 +2,16 @@
 
 "dateien.md" sollten, solange sie bearbeitet werden, als **"dateien_WIP_.md"** (Work In Progress) gekennzeichnet werden!
 
-Alternativ könnte man auch eine **branch WIP anlegen** und in dieser arbeiten und ab und an mit der **master branch mergen**.
+(Alternativ könnte man auch eine **branch WIP anlegen** und in dieser arbeiten und ab und an mit der **master branch mergen**.)
+
+19.08.2020:  
+Wir haben den Branch "WIP". Bitte nur darin am Handbuch arbeiten. Solange noch keine md-Datei mit dem Status "RC1" oder höher existiert, bleiben die ursprünglichen html-Dateien erhalten.
+
+Die folgende Dateinamenkonvention bitte beachten:
+* **"datei_de.html"** -> Ursprünglich (alte) Dateien des Handbuchs.
+* **"datei_OLD_de.md"** -> Dateien, die von html konvertiert aber noch nicht bearbeitet wurden.
+* **"datei_WIP_de.md"** -> Dateien, die bearbeitet werden.
+* **"datei_de.md"** -> Dateien, deren Inhalt aktualisiert wurde. Mindestens "RC1". Ab diesem Status wird die html-Datei entfernt.
 
 ##### We need someone who can translate this document!
 
