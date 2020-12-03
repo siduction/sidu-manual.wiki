@@ -19,7 +19,7 @@ pandoc -s --template=/<Pfad_zu>/development/pandoc_template.html5 --metadata tit
 Der Titel, der später im .htm erscheint **muss in der ersten Zeile der .md-Datei stehen**.  
 Die Notation lautet:
 
-% <Mein Titel>
+% \<Mein Titel\>
 
 Er ersetzt die bisherigen Überschriften 1. Ordnung (eine #).
 
