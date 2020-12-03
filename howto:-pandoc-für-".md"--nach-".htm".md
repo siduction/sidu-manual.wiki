@@ -11,8 +11,8 @@ Sie enthält die vom Standard abweichenden und erweiterten css Formatierungen, d
 
 ## Verwendung
 
-Der Aufruf zur Erzeugung der .htm-Dateien lautet:  
-pandoc -s --template=/<Pfad_zu>/development/pandoc_template.html5 --metadata title="<Titel_der_Handbuchseite>" --toc -o /<Pfad_zu>/data/de/<Dateiname>_de.htm /<Pfad_zu>/data/de/<Dateiname>_de.md
+Der Aufruf zur Erzeugung der .htm-Dateien lautet (in einer Zeile):  
+pandoc -s --template=/<Pfad_zu>/development/pandoc_template.html5 --toc -o /<Pfad_zu>/data/de/<Dateiname>_de.htm /<Pfad_zu>/data/de/<Dateiname>_de.md
 
 ### Titel und Überschrift 1. Ordnung (#)
 
