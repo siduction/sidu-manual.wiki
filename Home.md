@@ -4,15 +4,16 @@
 
 (Alternativ könnte man auch eine **branch WIP anlegen** und in dieser arbeiten und ab und an mit der **master branch mergen**.)
 
-19.08.2020:  
+19.08.2020, aktualisiert 3.12.2020:  
 Wir haben den Branch "WIP". Bitte nur darin am Handbuch arbeiten. Solange noch keine md-Datei mit dem Status "RC1" oder höher existiert, bleiben die ursprünglichen html-Dateien erhalten.
 
 Die folgende Dateinamenkonvention bitte beachten:
-* **"datei_de.html"** -> Ursprünglich (alte) Dateien des Handbuchs.
-* **"datei_OLD_de.md"** -> Dateien, die von html konvertiert aber noch nicht bearbeitet wurden.
-* **"datei_WIP_de.md"** -> Dateien, die bearbeitet werden.
-* **"datei_de.md"** -> Dateien, deren Inhalt aktualisiert wurde. Mindestens "RC1". Ab diesem Status wird die html-Datei entfernt.  
-Ende 19.08.2020
++ **"datei_OLD_de.html"** -> Ursprünglich (alte) Dateien des Handbuchs.
++ **"datei_OLD_de.md"** -> Dateien, die von html konvertiert aber noch nicht bearbeitet wurden.
++ **"datei_WIP_de.md"** -> Dateien, die bearbeitet werden.
++ **"datei_de.md"** -> Dateien, deren Inhalt aktualisiert wurde. Mindestens "RC1". Ab diesem Status wird die "datei_OLD_de.html" entfernt. 
++ **"datei_de.html"** -> Dateien die mittels pandoc aus "datei_de.md" erstellt wurden. Siehe im wiki: *howto: pandoc für ".md"  nach ".htm"*
+Ende 19.08.2020, aktualisiert 3.12.2020
 
 ##### We need someone who can translate this document!
 
