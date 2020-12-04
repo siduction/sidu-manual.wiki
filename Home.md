@@ -162,7 +162,9 @@ Damit gehen alle Daten verloren!
 bei der Erstellung der .htm-Dateien mit pandoc (mit Inhaltsverzeichnis) werden für alle Überschriften Anker erstellt.  
 Nach dem Muster:
 
+~~~
 <h2 id="die-überschrift">Die Überschrift:</h2>
+~~~
 
 Die Link in den .md-Dateien sind dann entsprechen aufzunehmen.
 
