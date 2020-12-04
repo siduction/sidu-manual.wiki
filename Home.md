@@ -163,7 +163,7 @@ bei der Erstellung der .htm-Dateien mit pandoc (mit Inhaltsverzeichnis) werden f
 Nach dem Muster:
 
 ~~~
-<h2 id="die-überschrift">Die Überschrift:</h2>
+<h2 id="die-überschrift">Die Überschrift</h2>
 ~~~
 
 Die Link in den .md-Dateien sind dann entsprechen aufzunehmen.
