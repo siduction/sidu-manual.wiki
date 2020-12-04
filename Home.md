@@ -175,25 +175,9 @@ Die Link in den .md-Dateien sind dann entsprechen aufzunehmen.
 ~~Der Link zu einem Anker ist in md problemlos möglich, der Anker selbst nur in HTML!~~
 ~~Das heißt, die Anker müssen bei der Konvertierung im md-Dokument erhalten bleiben bzw im HTML-Format hineingeschrieben werden.~~
 
------
+----
 
-#### Überschriften
-In einigen HTML-Dokumenten befanden sich Überschriften `<h6>`. In der Darstellung in md ist die Schrift deutlich kleiner als die Standardschriftgröße. Soll das wirklich so bleiben???
-
-In einigen Dokumenten waren alle Überschriften zusätzlich Fett ausgezeichnet.  
-Dazu die Frage an die Autoren und Maintainer:  
-Wie sollen die Überschriften einheitlich aussehen, Normaltext oder fett?  
-AKTUALISIERUNG 2020-05-12: Bei Verwendung des github-md-Dialktes erübrigt sich die Frage.
-
----- 
-
-#### Header und Footer in den neuen Dateien? 
-Frage an die Autoren und Maintainer:  
-Was soll, was muss davon erhalten bleiben?
-
------
-
-Stand 2020-05-11, Autor: akli
+Stand 2020-12-04, Autor: akli
 
 
 
