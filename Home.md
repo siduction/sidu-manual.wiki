@@ -150,7 +150,7 @@ Damit gehen alle Daten verloren!
 
 So sieht der Qulltext aus:
 ~~~
-**<warning>Achtung</warning>**
+<warning>**Achtung**</warning>
 <warning>
 Damit gehen alle Daten verloren!
 </warning>
@@ -158,12 +158,20 @@ Damit gehen alle Daten verloren!
 
 -----
 #### Anker
-`<div class="divider" id="pkill"></div>`
-und  
-`<a name="Absatz_3">` (Das ist seit HTML5 obsolet)
 
-Der Link zu einem Anker ist in md problemlos möglich, der Anker selbst nur in HTML!  
-Das heißt, die Anker müssen bei der Konvertierung im md-Dokument erhalten bleiben bzw im HTML-Format hineingeschrieben werden.
+bei der Erstellung der .htm-Dateien mit pandoc (mit Inhaltsverzeichnis) werden für alle Überschriften Anker erstellt.  
+Nach dem Muster:
+
+<h2 id="die-überschrift">Die Überschrift:</h2>
+
+Die Link in den .md-Dateien sind dann entsprechen aufzunehmen.
+
+~~`<div class="divider" id="pkill"></div>`~~
+~~und~~
+~~`<a name="Absatz_3">` (Das ist seit HTML5 obsolet)~~
+
+~~Der Link zu einem Anker ist in md problemlos möglich, der Anker selbst nur in HTML!~~
+~~Das heißt, die Anker müssen bei der Konvertierung im md-Dokument erhalten bleiben bzw im HTML-Format hineingeschrieben werden.~~
 
 -----
 
