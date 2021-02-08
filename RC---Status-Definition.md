@@ -25,4 +25,4 @@ Der spezielle CSS-Code für die Warnungen, code- und span-Bereiche ist auf githu
 Für die Erstellung der html-Dateien benutze ich pandoc mit dem template  
 https://github.com/siduction/sidu-manual/tree/WIP/development/pandoc_template.html5  
 Befehl wie folgt auf dem eigenen PC im Ordner "/de"  
-pandoc -s --template=/<your-folder>/development/pandoc_template.html5 --toc -o ./welcome_de.htm ./welcome_de.md
+pandoc -s --template=/\<your-folder\>/development/pandoc_template.html5 --toc -o ./welcome_de.htm ./welcome_de.md
