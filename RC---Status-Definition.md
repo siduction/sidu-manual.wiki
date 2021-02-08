@@ -22,7 +22,7 @@ Dies ist der unmittelbare Veröffentlichungskandidat. Fehler entweder sofort ber
 Der spezielle CSS-Code für die Warnungen, code- und span-Bereiche ist auf github nicht verfügbar. Der Test des Layout sollte daher lokal auf dem eigenen PC mit den im readme beschriebenen Einstellungen erfolgen. 
 
 ## 2021-02-08 
-Für die Erstellung der html-Dateien benutze ich pandoc mit dem template
-https://github.com/siduction/sidu-manual/tree/WIP/development/pandoc_template.html5
+Für die Erstellung der html-Dateien benutze ich pandoc mit dem template  
+https://github.com/siduction/sidu-manual/tree/WIP/development/pandoc_template.html5  
 Befehl wie folgt auf dem eigenen PC im Ordner "/de"
 pandoc -s --template=/<your-folder>/development/pandoc_template.html5 --toc -o ./welcome_de.htm ./welcome_de.md
