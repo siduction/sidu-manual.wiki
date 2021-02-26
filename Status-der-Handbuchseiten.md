@@ -63,7 +63,7 @@ Wenn der nächste Status erreicht ist, den vorherigen entfernen. das gilt auch b
 | part-size-examp_de.md |  |  |  | RC2 |  |  |
 | part-uuid_de.md |  |  |  | RC2 |  |  |
 | release-notes_de.md |  |  |  | | RC3 |  |
-| sys-admin-apt_de.md |  |  |  | RC2 |  |  |
+| sys-admin-apt_de.md |  |  |  | | SRC3  |  |
 | sys-admin-apt-locarmirr_de.md |  |  |  | RC2 |  |  |
 | sys-admin-gen_de.md |  |  |  | RC2 |  |  |
 | systemd-path_de.md |  |  |  | RC2 |  |  |
