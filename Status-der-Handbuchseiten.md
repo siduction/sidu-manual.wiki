@@ -4,9 +4,12 @@ Erstellt: 2021-02-25
 
 ---
 
-Wenn eine Datei bearbeitet wird, bitte nur den neuen Status eintragen.  
-Solange zwei Einträge vorhanden sind ist ersichtlich, das daran gearbeitet wird.  
-Wenn der nächste Status erreicht ist, den vorherigen entfernen. das gilt auch bei Herabstufungen.
+## Achtung:
+## Am Sonntag, 28.02. ab 20:00 Uhr werden die .md-Dateien in den neuen Ordner "/data/de_md" verschoben. Bitte keine Tätigkeiten am manual auf github oder local. Ich melde mich auf siduction-core, wenn es erledigt ist.
+
+---
+
+Wenn eine Datei bearbeitet wird, bitte den NIC eintragen.
 
 ---
 
