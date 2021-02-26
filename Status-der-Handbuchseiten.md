@@ -44,7 +44,7 @@ Wenn der nächste Status erreicht ist, den vorherigen entfernen. das gilt auch b
 | systemd-mount_de.md |  |  | RC1 |  |  |  |
 | bios-freedos_de.md |  |  |  | RC2 |  |  |
 | cd-content_de.md |  |  |  | RC2 |  |  |
-| cd-dl-burning_de.md |  |  |  | RC2 |  |  |
+| cd-dl-burning_de.md |  |  |  | RC2 | RC3 |  |
 | cheatcodes_de.md |  |  |  | RC2 |  |  |
 | hd-ins-opts-oos_de.md |  |  |  | RC2 |  |  |
 | hd-install_de.md |  |  |  | RC2 |  |  |
