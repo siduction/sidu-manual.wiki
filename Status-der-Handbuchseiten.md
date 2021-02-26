@@ -45,7 +45,7 @@ Wenn eine Datei bearbeitet wird, bitte den NIC eintragen.
 | systemd-automount_de.md |  |  | RC1 |  |  |  |
 | systemd-journald_de.md |  |  | RC1 |  |  |  |
 | systemd-mount_de.md |  |  | RC1 |  |  |  |
-| [bios-freedos_de.md](../blob/WIP/data/de/bios-freedos_de.htm) |  |  |  | RC2 |  |  |
+| [bios-freedos_de.md](../blob/WIP/data/de/bios-freedos_de.md) |  |  |  | RC2 |  |  |
 | cd-content_de.md |  |  |  | RC2 |  |  |
 | cd-dl-burning_de.md |  |  |  | RC2 | RC3 |  |
 | cheatcodes_de.md |  |  |  | RC2 |  |  |
