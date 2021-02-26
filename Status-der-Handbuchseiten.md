@@ -36,7 +36,7 @@ Wenn der nächste Status erreicht ist, den vorherigen entfernen. das gilt auch b
 | vir-rkits_OLD_de.md | OLD |  |  |  |  |  |
 | wm-dm_OLD_de.md | OLD |  |  |  |  |  |
 | cd-no-gui-burn_de.md |  |  | RC1 |  |  |  |
-| credit_de.md |  |  | RC1 |  |  |  |
+| credit_de.md |  |  | RC1 | RC2 |  |  |
 | menu_de.md |  |  | RC1 |  |  |  |
 | sys-admin-kern-upg_de.md |  |  | RC1 |  |  |  |
 | systemd-automount_de.md |  |  | RC1 |  |  |  |
