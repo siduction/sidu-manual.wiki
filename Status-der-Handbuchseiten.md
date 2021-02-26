@@ -12,7 +12,7 @@ Wenn der nächste Status erreicht ist, den vorherigen entfernen. das gilt auch b
 
 | Dateiname | OLD | WIP | RC1 | RC2 | RC3 | daran arbeitet |
 |:--- | --- | --- | --- | --- | --- | --- |
-| gpu_OLD_de.md | OLD |  |  |  |  |  |
+| gpu_OLD_de.md |  | WIP |  |  |  | towo2099 |
 | hd-install-crypt_OLD_de.md | OLD |  |  |  |  |  |
 | hd-install-opts_OLD_de.md | OLD |  |  |  |  |  |
 | hd-install-vmopts_OLD_de.md | OLD |  |  |  |  |  |
