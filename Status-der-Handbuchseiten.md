@@ -76,7 +76,7 @@ Wenn eine Datei bearbeitet wird, bitte den NIC eintragen.
 | systemd-mount_de.md |  | WIP |  |  |  | akli |
 | systemd-path_de.md |  |  |  | RC2 |  |  |
 | systemd-service_de.md |  | WIP |  |  |  | akli |
-| systemd-start_de.md |  |  |  | RC2 |  |  |
+| systemd-start_de.md |  |  |  |  |  | devil| 
 | systemd-target_de.md |  |  |  | RC2 |  |  |
 | systemd-timer_de.md |  |  |  | RC3 |  | devil|
 | term-konsole_de.md |  |  |  | RC2 |  |  |
