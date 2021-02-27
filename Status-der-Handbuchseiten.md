@@ -69,7 +69,7 @@ Wenn eine Datei bearbeitet wird, bitte den NIC eintragen.
 | part-uuid_de.md |  |  |  | RC2 |  |  |
 | release-notes_de.md |  |  |  | | RC3 |  |
 | sys-admin-apt_de.md |  |  |  | | RC3  |  |
-| sys-admin-apt-locarmirr_de.md |  |  |  | RC2 |  |  |
+| sys-admin-apt-localrmirr_de.md |  |  |  | RC2 |  |  |
 | sys-admin-gen_de.md |  |  |  | RC2 |  |  |
 | systemd-automount_de.md |  | WIP |  |  |  | akli |
 | systemd-journald_de.md |  | WIP |  |  |  | akli |
@@ -78,7 +78,7 @@ Wenn eine Datei bearbeitet wird, bitte den NIC eintragen.
 | systemd-service_de.md |  | WIP |  |  |  | akli |
 | systemd-start_de.md |  |  |  | RC2 |  |  |
 | systemd-target_de.md |  |  |  | RC2 |  |  |
-| systemd-timer_de.md |  |  |  | RC2 |  |  |
+| systemd-timer_de.md |  |  |  | RC3 |  | devil|
 | term-konsole_de.md |  |  |  | RC2 |  |  |
 | welcome_de.md |  |  |  | RC2 |  |  |
 | wel-quickstart_de.md |  |  |  | RC2 |  |  |
