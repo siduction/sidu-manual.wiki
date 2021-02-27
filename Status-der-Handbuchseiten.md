@@ -11,6 +11,8 @@ Erstellt: 2021-02-25
 
 Wenn eine Datei bearbeitet wird, bitte den NIC eintragen.
 
+[Bitte die Statusinformationen lesen!](https://github.com/siduction/sidu-manual/wiki/Status-der-Handbuchseiten)
+
 ---
 
 | Dateiname | OLD | WIP | RC1 | RC2 | RC3 | daran arbeitet |
