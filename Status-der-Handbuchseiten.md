@@ -5,14 +5,9 @@ Aktualisiert: 2021-02-28
 
 ---
 
-## Achtung:
-## Am Sonntag, 28.02. ab 20:00 Uhr werden die .md-Dateien in den neuen Ordnerdata/de_md" verschoben. Bitte keine Tätigkeiten am manual auf github oder local. Ich melde mich auf siduction-core, wenn es erledigt ist.
-
----
-
 Wenn eine Datei bearbeitet wird, bitte den NIC eintragen.
 
-[Bitte die Statusinformationen lesen!](http/github.com/siduction/sidu-manual/wiki/Status-der-Handbuchseiten)
+[Bitte die Statusdefinition lesen!](http/github.com/siduction/sidu-manual/wiki/RC---Status-Definition)
 
 ---
 
