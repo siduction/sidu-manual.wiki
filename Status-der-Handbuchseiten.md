@@ -78,7 +78,7 @@ Wenn eine Datei bearbeitet wird, bitte den NIC eintragen.
 | systemd-service_de.md |  | WIP |  |  |  | akli |
 | systemd-start_de.md |  |  |  |  |  | devil| 
 | systemd-target_de.md |  |  |  | RC2 |  |  |
-| systemd-timer_de.md |  |  |  | RC3 |  | devil|
+| systemd-timer_de.md |  |  |  |  | RC3 | devil|
 | term-konsole_de.md |  |  |  | RC2 |  |  |
 | welcome_de.md |  |  |  | RC2 |  |  |
 | wel-quickstart_de.md |  |  |  | RC2 |  |  |
