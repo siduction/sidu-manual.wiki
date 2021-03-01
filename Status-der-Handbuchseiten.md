@@ -14,7 +14,7 @@ Wenn eine Datei bearbeitet wird, bitte den NIC eintragen.
 | Dateiname | OLD | WIP | RC1 | RC2 | RC3 | daran arbeitet |
 |:--- | --- | --- | --- | --- | --- | --- |
 | [bios-freedos_de.md](../blob/WIP/data/de_md/bios-freedos_de.md) |  |  |  | RC2 |  |  |
-| [cd-content_de.md](../blob/WIP/data/de_md/cd-content_de.md) |  |  |  | RC2 |  |  |
+| [cd-content_de.md](../blob/WIP/data/de_md/cd-content_de.md) |  |  |  | RC2 | RC3 | hhl |
 | [cd-dl-burning_de.md](../blob/WIP/data/de_md/cd-dl-burning_de.md) |  |  |  | RC2 | RC3 |  |
 | [cd-no-gui-burn_de.md](../blob/WIP/data/de_md/cd-no-gui-burn_de.md) |  |  | RC1 |  |  |  |
 | [cheatcodes_de.md](../blob/WIP/data/de_md/cheatcodes_de.md) |  |  |  | RC2 |  |  |
