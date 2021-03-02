@@ -63,9 +63,7 @@ Wenn eine Datei bearbeitet wird, bitte den NIC eintragen.
 | [sys-admin-rsync_de.md](../blob/WIP/data/de_md/sys-admin-rsync_de.md) | OLD |  |  |  |  |  |
 | [systemd-automount_de.md](../blob/WIP/data/de_md/systemd-automount_de.md) |  |  | RC1 |  |  |  |
 | [systemd-automount_de.md](../blob/WIP/data/de_md/systemd-automount_de.md) |  | WIP |  |  |  | akli |
-| [systemd-journald_de.md](../blob/WIP/data/de_md/systemd-journald_de.md) |  |  | RC1 |  |  |  |
 | [systemd-journald_de.md](../blob/WIP/data/de_md/systemd-journald_de.md) |  | WIP |  |  |  | akli |
-| [systemd-mount_de.md](../blob/WIP/data/de_md/systemd-mount_de.md) |  |  | RC1 |  |  |  |
 | [systemd-mount_de.md](../blob/WIP/data/de_md/systemd-mount_de.md) |  | WIP |  |  |  | akli |
 | [systemd-path_de.md](../blob/WIP/data/de_md/systemd-path_de.md) |  |  |  | RC2 |  |  |
 | [systemd-service_de.md](../blob/WIP/data/de_md/systemd-service_de.md) |  | WIP |  |  |  | akli |
