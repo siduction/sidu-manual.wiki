@@ -28,7 +28,7 @@ Wenn eine Datei bearbeitet wird, bitte den NIC eintragen.
 | [home-move_de.md](../blob/WIP/data/de_md/home-move_de.md) |  |  |  | RC2 |  |  |
 | [inet-ifplug_de.md](../blob/WIP/data/de_md/inet-ifplug_de.md) | OLD |  |  |  |  |  |
 | [inet-nm-cli_de.md](../blob/WIP/data/de_md/inet-nm-cli_de.md) |  |  |  | RC2 |  |  |
-| [inet-setup_de.md](../blob/WIP/data/de_md/inet-setup_de.md) | OLD |  |  |  |  |  |
+| [inet-setup_de.md](../blob/WIP/data/de_md/inet-setup_de.md) | OBSOLET |  |  |  |  | hhl |
 | [inet-wpa_de.md](../blob/WIP/data/de_md/inet-wpa_de.md) | OLD |  |  |  |  |  |
 | [inet-wpagui_de.md](../blob/WIP/data/de_md/inet-wpagui_de.md) | OLD |  |  |  |  |  |
 | [lamp-apache_de.md](../blob/WIP/data/de_md/lamp-apache_de.md) |  |  |  | RC2 |  |  |
