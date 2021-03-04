@@ -1,6 +1,6 @@
 ## Status der Handbuchseiten
 
-Aktualisiert: 2021-03-03
+Aktualisiert: 2021-03-04
 
 ---
 
@@ -21,7 +21,7 @@ Wenn eine Datei bearbeitet wird, bitte den NIC eintragen.
 | [gpu_de.md](../blob/WIP/data/de_md/gpu_de.md) |  | WIP |  |  |  | towo2099 |
 | [hd-ins-opts-oos_de.md](../blob/WIP/data/de_md/hd-ins-opts-oos_de.md) |  |  |  | RC2 |  |  |
 | [hd-install-crypt_de.md](../blob/WIP/data/de_md/hd-install-crypt_de.md) | OLD |  |  |  |  |  |
-| [hd-install_de.md](../blob/WIP/data/de_md/hd-install_de.md) |  |  | RC1 |  |  | devil |
+| [hd-install_de.md](../blob/WIP/data/de_md/hd-install_de.md) |  |  |  | RC2 |  | devil |
 | [hd-install-opts_de.md](../blob/WIP/data/de_md/hd-install-opts_de.md) | OLD |  |  |  |  |  |
 | [hd-install-vmopts_de.md](../blob/WIP/data/de_md/hd-install-vmopts_de.md) | OLD |  |  |  |  |  |
 | [help_de.md](../blob/WIP/data/de_md/help_de.md) |  |  |  | RC2 | RC3 | hhl |
