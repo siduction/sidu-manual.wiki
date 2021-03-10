@@ -1,6 +1,6 @@
 ## Status der Handbuchseiten
 
-Aktualisiert: 2021-03-04
+Aktualisiert: 2021-03-10
 
 ---
 
@@ -60,10 +60,8 @@ Wenn eine Datei bearbeitet wird, bitte den NIC eintragen.
 | [sys-admin-rdiff_de.md](../blob/WIP/data/de_md/sys-admin-rdiff_de.md) | OLD |  |  |  |  |  |
 | [sys-admin-release_de.md](../blob/WIP/data/de_md/sys-admin-release_de.md) | OLD |  |  |  |  |  |
 | [sys-admin-rsync_de.md](../blob/WIP/data/de_md/sys-admin-rsync_de.md) | OLD |  |  |  |  |  |
-| [systemd-automount_de.md](../blob/WIP/data/de_md/systemd-automount_de.md) |  |  | RC1 |  |  |  |
-| [systemd-automount_de.md](../blob/WIP/data/de_md/systemd-automount_de.md) |  | WIP |  |  |  | akli |
 | [systemd-journald_de.md](../blob/WIP/data/de_md/systemd-journald_de.md) |  | WIP |  |  |  | akli |
-| [systemd-mount_de.md](../blob/WIP/data/de_md/systemd-mount_de.md) |  | WIP |  |  |  | akli |
+| [systemd-mount_de.md](../blob/WIP/data/de_md/systemd-mount_de.md) |  |  |  | RC2 |  |  |
 | [systemd-path_de.md](../blob/WIP/data/de_md/systemd-path_de.md) |  |  |  | RC2 |  |  |
 | [systemd-service_de.md](../blob/WIP/data/de_md/systemd-service_de.md) |  | WIP |  |  |  | akli |
 | [systemd-start_de.md](../blob/WIP/data/de_md/systemd-start_de.md) |  |  |  |  | RC3S | devil| 
