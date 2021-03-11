@@ -61,9 +61,9 @@ Wenn eine Datei bearbeitet wird, bitte den NIC eintragen.
 | [systemd-mount_de.md](../blob/WIP/data/de_md/systemd-mount_de.md) |  |  |  | RC2 |  |  |
 | [systemd-path_de.md](../blob/WIP/data/de_md/systemd-path_de.md) |  |  |  | RC2 |  |  |
 | [systemd-service_de.md](../blob/WIP/data/de_md/systemd-service_de.md) |  | WIP |  |  |  | akli |
-| [systemd-start_de.md](../blob/WIP/data/de_md/systemd-start_de.md) |  |  |  |  | RC3S | devil| 
+| [systemd-start_de.md](../blob/WIP/data/de_md/systemd-start_de.md) |  |  |  |  | RC3S | devil | 
 | [systemd-target_de.md](../blob/WIP/data/de_md/systemd-target_de.md) |  |  |  | RC2 |  |  |
-| [systemd-timer_de.md](../blob/WIP/data/de_md/systemd-timer_de.md) |  |  |  | RC3 |  | devil|
+| [systemd-timer_de.md](../blob/WIP/data/de_md/systemd-timer_de.md) |  |  |  |  | RC3 | devil |
 | [term-konsole_de.md](../blob/WIP/data/de_md/term-konsole_de.md) |  |  |  | RC2 |  |  |
 | [tor-privoxy_de.md](../blob/WIP/data/de_md/tor-privoxy_de.md) | OLD |  |  |  |  |  |
 | [vir-rkits_de.md](../blob/WIP/data/de_md/vir-rkits_de.md) | OLD |  |  |  |  |  |
