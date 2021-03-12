@@ -24,7 +24,7 @@ Wenn eine Datei bearbeitet wird, bitte den NIC eintragen.
 | [hd-install_de.md](../blob/WIP/data/de_md/hd-install_de.md) |  |  |  | RC2 |  | devil |
 | [hd-install-opts_de.md](../blob/WIP/data/de_md/hd-install-opts_de.md) | OLD |  |  |  |  |  |
 | [hd-install-vmopts_de.md](../blob/WIP/data/de_md/hd-install-vmopts_de.md) | OLD |  |  |  |  |  |
-| [help_de.md](../blob/WIP/data/de_md/help_de.md) |  |  |  | RC2 | RC3 | hhl |
+| [help_de.md](../blob/WIP/data/de_md/help_de.md) |  |  |  |  | RC3 |  |
 | [home-move_de.md](../blob/WIP/data/de_md/home-move_de.md) |  |  |  | RC2 |  |  |
 | [inet-iwd_de.md](../blob/WIP/data/de_md/inet-iwd_de.md) |   |  |   |  | RC3 |  |
 | [inet-nm-cli_de.md](../blob/WIP/data/de_md/inet-nm-cli_de.md) |  |  |  | RC2 |  |  |
