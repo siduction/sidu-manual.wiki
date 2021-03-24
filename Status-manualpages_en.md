@@ -1,6 +1,11 @@
 ## Status of the manual pages
 
-Updated: 2021-03-20
+### At the moment there are only the german translation work in progress.
+The translation didn't start, but it will when the german manual pages are ready!
+
+So be patience or talk to us at the IRC on oftc (irc.oftc.net #siduction) for to help us with it!
+
+Updated: 2021-03-24
 
 ---
 
