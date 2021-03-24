@@ -11,7 +11,7 @@ Updated: 2021-03-24
 
 If a file is being edited, please enter the NIC.
 
-[Please read the status definition!](https://github.com/siduction/sidu-manual/wiki/RC---Status-Definition)
+[Please read the status definition!](https://github.com/siduction/sidu-manual/wiki/RC--Status-Definition_en)
 
 ---
 
