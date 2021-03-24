@@ -173,7 +173,7 @@ The links in the .md files are then to be included accordingly.
 ~~`<a name="paragraph_3">` (This is obsolete since HTML5)~~
 
 ~~The link to an anchor is possible in md without any problems, the anchor itself only in HTML!~~
-~~This means that the anchors must be retained in the md document or written in HTML format during conversion.
+~~This means that the anchors must be retained in the md document or written in HTML format during conversion.~~
 
 ----
 
