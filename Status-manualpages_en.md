@@ -1,7 +1,7 @@
 ## Status of the manual pages
 
-### At the moment there are only the german translation work in progress.
-The translation didn't start, but it will when the german manual pages are ready!
+### At the moment there is only the german translation work in progress.
+The translation to other languages didn't start, but it will when the german manual pages are ready!
 
 So be patience or talk to us at the IRC on oftc (irc.oftc.net #siduction) for to help us with it!
 
