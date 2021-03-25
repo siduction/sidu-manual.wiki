@@ -16,7 +16,7 @@ Please observe the following file naming convention:
 
 End 19.08.2020, updated 3.12.2020
 
-[ List of pages to be edited](https://github.com/siduction/sidu-manual/wiki/Status-manualpages_en)
+[ List of pages to be edited](https://github.com/siduction/sidu-manual/wiki/EN_Status-manualpages)
 
 ### Notes for authors of MarkDown documents within the siduction manual
 #### The script "html2md.pl" written by me is located in the git-repo of the manual in the folder /sidu/development .
