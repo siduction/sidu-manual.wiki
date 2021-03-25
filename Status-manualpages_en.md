@@ -1,9 +1,9 @@
 ## Status of the manual pages
 
-### At the moment there is only the german translation work in progress.
-The translation to other languages didn't start, but it will when the german manual pages are ready!
+### At the moment there is only German translation work in progress.
+The translation to other languages didn't start yet, but it will when the German manual pages are finished!
 
-So be patience or talk to us at the IRC on oftc (irc.oftc.net #siduction) for to help us with it!
+So please be patient or talk to us at the IRC on oftc (irc.oftc.net #siduction) if you would like to help!
 
 Updated: 2021-03-24
 
@@ -77,4 +77,4 @@ If a file is being edited, please enter the NIC.
 | [wm-dm_de.md](../blob/WIP/data/de_md/wm-dm_de.md) | OLD |  |  |  |  |  |
 
 ---
-Status Author: akli, 2021-24-03 translated: hhl
+Status Author: akli, 2021-24-03 translated: hhl, 2021-25-03 review: devil
