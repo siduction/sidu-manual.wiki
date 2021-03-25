@@ -1,4 +1,4 @@
-# Welcome to the sidu-manual wiki!
+# Willkommen zum sidu-manual wiki!
 
 "dateien.md" sollten, solange sie bearbeitet werden, als **"dateien_WIP_.md"** (Work In Progress) gekennzeichnet werden!
 
