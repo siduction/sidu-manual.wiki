@@ -6,7 +6,7 @@ Aktualisiert: 2021-03-20
 
 Wenn eine Datei bearbeitet wird, bitte den NIC eintragen.
 
-[Bitte die Statusdefinition lesen!](https://github.com/siduction/sidu-manual/wiki/RC---Status-Definition)
+[Bitte die Statusdefinition lesen!](https://github.com/siduction/sidu-manual/wiki/DE_md---Status-Definition)
 
 ---
 

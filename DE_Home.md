@@ -16,7 +16,7 @@ Die folgende Dateinamenkonvention bitte beachten:
 
 Ende 19.08.2020, aktualisiert 3.12.2020
 
-[ Liste der zu bearbeitenden Seiten](https://github.com/siduction/sidu-manual/wiki/Status-der-Handbuchseiten)
+[ Liste der zu bearbeitenden Seiten](https://github.com/siduction/sidu-manual/wiki/DE_Status-der-Handbuchseiten)
 
 ##### We need someone who can translate this document!
 
