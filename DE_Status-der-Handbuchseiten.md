@@ -1,6 +1,6 @@
 ## Status der Handbuchseiten
 
-Aktualisiert: 2021-04-06
+Aktualisiert: 2021-04-07
 
 ---
 
@@ -60,7 +60,7 @@ Wenn eine Datei bearbeitet wird, bitte den NIC eintragen.
 | [systemd-journald_de.md](../blob/WIP/data/de_md/systemd-journald_de.md) |  |  |  | RC2 |  |  |
 | [systemd-mount_de.md](../blob/WIP/data/de_md/systemd-mount_de.md) |  |  |  | RC2 |  |  |
 | [systemd-path_de.md](../blob/WIP/data/de_md/systemd-path_de.md) |  |  |  | RC2 |  |  |
-| [systemd-service_de.md](../blob/WIP/data/de_md/systemd-service_de.md) |  | WIP |  |  |  | akli |
+| [systemd-service_de.md](../blob/WIP/data/de_md/systemd-service_de.md) |  |  |  | RC2 |  |  |
 | [systemd-start_de.md](../blob/WIP/data/de_md/systemd-start_de.md) |  |  |  |  | RC3 | devil | 
 | [systemd-target_de.md](../blob/WIP/data/de_md/systemd-target_de.md) |  |  |  | RC2 |  |  |
 | [systemd-timer_de.md](../blob/WIP/data/de_md/systemd-timer_de.md) |  |  |  |  | RC3 | devil |
