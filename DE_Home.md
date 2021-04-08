@@ -1,11 +1,8 @@
 # Willkommen zum sidu-manual wiki!
 
-"dateien.md" sollten, solange sie bearbeitet werden, als **"dateien_WIP_.md"** (Work In Progress) gekennzeichnet werden!
+Wir haben den Branch "WIP". Bitte nur darin am Handbuch arbeiten.
 
-(Alternativ könnte man auch eine **branch WIP anlegen** und in dieser arbeiten und ab und an mit der **master branch mergen**.)
-
-19.08.2020, aktualisiert 3.12.2020:  
-Wir haben den Branch "WIP". Bitte nur darin am Handbuch arbeiten. Solange noch keine md-Datei mit dem Status "RC1" oder höher existiert, bleiben die ursprünglichen html-Dateien erhalten.
+Wer lieber online arbeitet, benutzt die [Liste der zu bearbeitenden Seiten](https://github.com/siduction/sidu-manual/wiki/DE_Status-der-Handbuchseiten) und klickt einen Datei an.
 
 Die folgende Dateinamenkonvention bitte beachten:
 + **"datei_OLD_de.htm"** -> Ursprünglich (alte) Dateien des Handbuchs.
@@ -14,11 +11,10 @@ Die folgende Dateinamenkonvention bitte beachten:
 + **"datei_de.md"** -> Dateien, deren Inhalt aktualisiert wurde. Mindestens "RC1". Ab diesem Status wird die "datei_OLD_de.html" entfernt. 
 + **"datei_de.htm"** -> Dateien die mittels pandoc aus "datei_de.md" erstellt wurden. Siehe im wiki: *howto: pandoc für ".md"  nach ".htm"*
 
-Ende 19.08.2020, aktualisiert 3.12.2020
+Aktualisiert 2020-04-08
 
-[ Liste der zu bearbeitenden Seiten](https://github.com/siduction/sidu-manual/wiki/DE_Status-der-Handbuchseiten)
 
-##### We need someone who can translate this document!
+**We need someone who can translate this document!**
 
 ### Hinweise für Autoren von MarkDown Dokumenten innerhalb des siduction Handbuchs
 #### Das von mir geschriebene Script "html2md.pl" befindet sich im git-repo des Handbuchs im Ordner /sidu/development .
