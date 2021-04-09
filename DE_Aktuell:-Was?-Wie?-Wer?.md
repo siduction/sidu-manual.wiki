@@ -26,7 +26,10 @@
     Pandoc Befehl:  
     pandoc -N --toc -p --pdf-engine=lualatex -V geometry:margin=20mm -V sansfont="Liberation Sans" -V monofont="Liberation Mono" -V fontsize=10pt -V linkcolor=blue ./lamp-apache_de.md -o ../de_pdf/lamp-apache_de.pdf
     
-    Das Ergebnis ist vertretbar, aber noch nicht optimal. Terminal Ein- und Ausgaben sind nicht grau hinterlegt und im Text als solche schlecht erkennbar.
+    Das Ergebnis ist vertretbar, aber noch nicht optimal. Terminal Ein- und Ausgaben sind nicht grau hinterlegt und im Text als solche schlecht erkennbar.  
+    Zusätzliche Hinweise:  
+    latex: \usepackage{framed}  
+    https://pandoc.org/demos.html Nr. 13 + 14
 
 + **Interne Link -> von akli**  
     Anpassung der internen Link auf die Verzeichnisstruktur des zukünftigen Servers.  
