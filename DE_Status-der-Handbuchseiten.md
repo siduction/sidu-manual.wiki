@@ -1,6 +1,6 @@
 ## Status der Handbuchseiten
 
-Aktualisiert: 2021-04-07
+Aktualisiert: 2021-04-10
 
 ---
 
@@ -55,7 +55,6 @@ Wenn eine Datei bearbeitet wird, bitte den NIC eintragen.
 | [sys-admin-grub2_de.md](../blob/WIP/data/de_md/sys-admin-grub2_de.md) | OLD |  |  |  |  |  |
 | [sys-admin-kern-upg_de.md](../blob/WIP/data/de_md/sys-admin-kern-upg_de.md) |  |  | RC1 |  |  |  |
 | [sys-admin-rdiff_de.md](../blob/WIP/data/de_md/sys-admin-rdiff_de.md) | OLD |  |  |  |  |  |
-| [sys-admin-release_de.md](../blob/WIP/data/de_md/sys-admin-release_de.md) | OLD |  |  |  |  |  |
 | [sys-admin-rsync_de.md](../blob/WIP/data/de_md/sys-admin-rsync_de.md) | OLD |  |  |  |  |  |
 | [systemd-journald_de.md](../blob/WIP/data/de_md/systemd-journald_de.md) |  |  |  | RC2 |  |  |
 | [systemd-mount_de.md](../blob/WIP/data/de_md/systemd-mount_de.md) |  |  |  | RC2 |  |  |
