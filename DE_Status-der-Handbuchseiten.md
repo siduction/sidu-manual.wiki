@@ -27,7 +27,7 @@ Wenn eine Datei bearbeitet wird, bitte den NIC eintragen.
 | [help_de.md](../blob/WIP/data/de_md/help_de.md) |  |  |  |  | RC3 |  |
 | [home-move_de.md](../blob/WIP/data/de_md/home-move_de.md) |  |  |  | RC2 |  |  |
 | [inet-iwd_de.md](../blob/WIP/data/de_md/inet-iwd_de.md) |   |  |  |  | RC3 |  |
-| [inet-nm-cli_de.md](../blob/WIP/data/de_md/inet-nm-cli_de.md) |  |  |  | RC2 |  |  |
+| [inet-nm-cli_de.md](../blob/WIP/data/de_md/inet-nm-cli_de.md) |  |  |  |  | RC3 |  |
 | [inet-wpa_de.md](../blob/WIP/data/de_md/inet-wpa_de.md) | checking/usefull? |  | RC1 |  |  | hhl |
 | [lamp-apache_de.md](../blob/WIP/data/de_md/lamp-apache_de.md) |  |  |  | RC2 |  |  |
 | [lamp-php_de.md](../blob/WIP/data/de_md/lamp-php_de.md) |  |  |  | RC2 |  |  |
