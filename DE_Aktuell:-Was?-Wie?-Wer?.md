@@ -83,8 +83,7 @@
     4. Hier gestohlen: https://tex.stackexchange.com/questions/179926/pandoc-markdown-to-pdf-without-cutting-off-code-block-lines-that-  are-too-long
     
     5. Wenn die schrift global serifenfrei wäre, also sans, .... (habe ich noch nicht hinbekmmen)  
-    Lösung: <code>-V mainfont="Liberation Sans"<code>  
-    Es hat zur Folge, dass die Schriftgröße im Codeblock (header.tex) angepasst werden muss!
+Lösung: <code>-V mainfont="Liberation Sans"<code>. (Dies hat zur Folge, dass die Schriftgröße im Codeblock (header.tex) angepasst werden muss!)
     
 
 + **Interne Link -> von akli**  
