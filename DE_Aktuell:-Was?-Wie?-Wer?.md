@@ -84,6 +84,7 @@
     
     5. Wenn die schrift global serifenfrei wäre, also sans, .... (habe ich noch nicht hinbekmmen) (Lösung: -V mainfont="Liberation Sans". Dies hat zur Folge, dass die Schriftgröße im Codeblock (header.tex) angepasst werden muss!)
     
+    6. Ich habe einen **header.tex** unter **de_md/** zur Nutzung und testen abgelegt. 
 
 + **Interne Link -> von akli**  
     Anpassung der internen Link auf die Verzeichnisstruktur des zukünftigen Servers.  
