@@ -39,6 +39,45 @@
     Zusätzliche Hinweise:  
     latex: \usepackage{framed}  
     https://pandoc.org/demos.html Nr. 13 + 14
+    
++ **Lösung code-Blöcke \~~ Grau hinterlegt**
+    1. Header datei anlegen zB. header.tex  
+       Mit folgendem Inhalt
+    ~~~
+    % Contents of header.tex
+    \usepackage{xcolor}
+
+    \lstset{
+        basicstyle=\ttfamily,
+        %numbers=left,
+        %numberstyle=\footnotesize,
+        %stepnumber=1,
+        %numbersep=5pt,
+        framexleftmargin=5pt,
+        framexrightmargin=5pt,
+        framextopmargin=10pt,
+        framexbottommargin=10pt,
+        frame=none,
+        language=C,
+        backgroundcolor=\color{black!10},
+        showspaces=false,
+        showstringspaces=false,
+        showtabs=false,
+        tabsize=2,
+        captionpos=b,
+        breaklines=true,
+        breakatwhitespace=true,
+        breakautoindent=true,
+        linewidth=\textwidth,
+        xleftmargin=10pt
+    }
+    ~~~
+    2. es muß xcolors und texlive-latex-extra installiert sein, was noch wird sich durch Fehlermeldungen herausfinden lassen!
+    3. es muss die Option <code>--listings -H ../Pfad/zu/header.tex</code> dem pandoc Befehl hinzugefügt werden.  
+      
+    **pandoc -N --toc -p --pdf-engine=lualatex --listings -H ./header.tex -V geometry:margin=20mm -V sansfont="Liberation Sans" -V monofont="Liberation Mono" -V fontsize=10pt -V linkcolor=blue ./lamp-apache_de.md -o ../de_pdf/lamp-apache_de.pdf**
+    
+    
 
 + **Interne Link -> von akli**  
     Anpassung der internen Link auf die Verzeichnisstruktur des zukünftigen Servers.  
