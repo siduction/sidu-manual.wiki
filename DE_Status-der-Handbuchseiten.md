@@ -28,7 +28,7 @@ Wenn eine Datei bearbeitet wird, bitte den NIC eintragen.
 | [home-move_de.md](../blob/WIP/data/de_md/home-move_de.md) |  |  |  | RC2 |  |  |
 | [inet-iwd_de.md](../blob/WIP/data/de_md/inet-iwd_de.md) |   |  |  |  | RC3 |  |
 | [inet-nm-cli_de.md](../blob/WIP/data/de_md/inet-nm-cli_de.md) |  |  |  | RC2 |  |  |
-| [inet-wpa_de.md](../blob/WIP/data/de_md/inet-wpa_de.md) | OLD |  |  |  |  |  |
+| [inet-wpa_de.md](../blob/WIP/data/de_md/inet-wpa_de.md) | OLD/usefull? |  |  |  |  |  |
 | [lamp-apache_de.md](../blob/WIP/data/de_md/lamp-apache_de.md) |  |  |  | RC2 |  |  |
 | [lamp-php_de.md](../blob/WIP/data/de_md/lamp-php_de.md) |  |  |  | RC2 |  |  |
 | [lamp-sql_de.md](../blob/WIP/data/de_md/lamp-sql_de.md) |  |  |  | RC2 |  |  |
@@ -37,14 +37,14 @@ Wenn eine Datei bearbeitet wird, bitte den NIC eintragen.
 | [menu_de.md](../blob/WIP/data/de_md/menu_de.md) |  |  | RC1 |  |  |  |
 | [nbdboot_de.md](../blob/WIP/data/de_md/nbdboot_de.md) | OLD |  |  |  |  |  |
 | [nf-firm_de.md](../blob/WIP/data/de_md/nf-firm_de.md) | OLD |  |  |  |  |  |
-| [ntp-server_de.md](../blob/WIP/data/de_md/ntp-server_de.md) | OLD |  |  |  |  |  |
+| [ntp-server_de.md](../blob/WIP/data/de_md/ntp-server_de.md) | OLD/obsolet? |  |  |  |  |  |
 | [part-cfdisk_de.md](../blob/WIP/data/de_md/part-cfdisk_de.md) |  |  |  | RC2 |  |  |
 | [part-gdisk_de.md](../blob/WIP/data/de_md/part-gdisk_de.md) |  |  |  | RC2 |  |  |
 | [part-gparted_de.md](../blob/WIP/data/de_md/part-gparted_de.md) |  |  |  | RC2 |  |  |
 | [part-lvm_de.md](../blob/WIP/data/de_md/part-lvm_de.md) |  |  |  | RC2 |  |  |
 | [part-size-examp_de.md](../blob/WIP/data/de_md/part-size-examp_de.md) |  |  |  | RC2 |  |  |
 | [part-uuid_de.md](../blob/WIP/data/de_md/part-uuid_de.md) |  |  |  | RC2 |  |  |
-| [pdf_de.md](../blob/WIP/data/de_md/pdf_de.md) | OLD |  |  |  |  |  |
+| [pdf_de.md](../blob/WIP/data/de_md/pdf_de.md) | OLD/useless |  |  |  |  |  |
 | [release-notes_de.md](../blob/WIP/data/de_md/release-notes_de.md) |  |  |  | | RC3 |  |
 | [samba_de.md](../blob/WIP/data/de_md/samba_de.md) | OLD |  |  |  |  |  |
 | [search_de.md](../blob/WIP/data/de_md/search_de.md) | OLD |  |  |  |  |  |
@@ -69,5 +69,5 @@ Wenn eine Datei bearbeitet wird, bitte den NIC eintragen.
 | [vir-rkits_de.md](../blob/WIP/data/de_md/vir-rkits_de.md) | OLD |  |  |  |  |  |
 | [welcome_de.md](../blob/WIP/data/de_md/welcome_de.md) |  |  |  | RC2 |  |  |
 | [wel-quickstart_de.md](../blob/WIP/data/de_md/wel-quickstart_de.md) |  |  |  | RC2 |  |  |
-| [wm-dm_de.md](../blob/WIP/data/de_md/wm-dm_de.md) | OLD |  |  |  |  |  |
+| [wm-dm_de.md](../blob/WIP/data/de_md/wm-dm_de.md) | OLD/mostly obsolet |  |  |  |  |  |
 
