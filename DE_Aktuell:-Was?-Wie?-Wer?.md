@@ -80,7 +80,7 @@
         xleftmargin=10pt
     }
     ~~~
-    2. es muß xcolors und texlive-latex-extra installiert sein, was noch wird sich durch Fehlermeldungen herausfinden lassen!
+    2. es muss xcolors und texlive-latex-extra installiert sein, was noch wird sich durch Fehlermeldungen herausfinden lassen!
     3. es muss die Option <code>--listings -H ../Pfad/zu/header.tex</code> dem pandoc Befehl hinzugefügt werden.        
     **pandoc -N --toc -p --pdf-engine=lualatex --listings -H ../../development/pandoc-header-pdf.tex -V geometry:margin=20mm -V mainfont="Liberation Sans" -V sansfont="Liberation Sans" -V monofont="Liberation Mono" -V fontsize=10pt -V linkcolor=blue ./lamp-apache_de.md -o ../de_pdf/lamp-apache_de.pdf**
     
@@ -88,12 +88,12 @@
     https://tex.stackexchange.com/questions/179926/pandoc-markdown-to-pdf-without-cutting-off-code-block-lines-that-are-too-long  
     https://mirror.dogado.de/tex-archive/macros/latex/contrib/listings/listings.pdf
     
-    5. Wenn die schrift global serifenfrei wäre, also sans, .... (habe ich noch nicht hinbekmmen) (Lösung: -V mainfont="Liberation Sans". Dies hat zur Folge, dass die Schriftgröße im Codeblock (header.tex) angepasst werden muss!)
+    5. Wenn die schrift global serifenfrei wäre, also sans, .... (habe ich noch nicht hinbekmmen) (Lösung: -V mainfont="Liberation Sans". Dies hat zur Folge, dass die Schriftgröße im code-Block (header.tex) angepasst werden muss!)
     
     6. ~~Ich habe eine **header.tex** Datei unter **de_md/** zur Nutzung und testen abgelegt.~~  
-    Verschoben nach **decelopment/pandoc-header-pdf.tex**, dies ist zur Zeit der richtige Ort für solche Dateien!  
+    Verschoben nach **development/pandoc-header-pdf.tex**, dies ist zurzeit der richtige Ort für solche Dateien!  
     Bitte Pfad zum header beachten!
 
 + **Interne Link -> von akli**  
-    Anpassung der internen Link auf die Verzeichnisstruktur des zukünftigen Servers.  
+    Anpassung der internen Links auf die Verzeichnisstruktur des zukünftigen Servers.  
     Kann ich erledigen, wenn es denn soweit ist.
