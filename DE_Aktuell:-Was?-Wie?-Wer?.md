@@ -75,13 +75,12 @@
     2. es muß xcolors und texlive-latex-extra installiert sein, was noch wird sich durch Fehlermeldungen herausfinden lassen!
     3. es muss die Option <code>--listings -H ../Pfad/zu/header.tex</code> dem pandoc Befehl hinzugefügt werden.  
       
-    **pandoc -N --toc -p --pdf-engine=lualatex --listings -H ./header.tex -V geometry:margin=20mm -V sansfont="Liberation Sans" -V monofont="Liberation Mono" -V fontsize=10pt -V linkcolor=blue ./lamp-apache_de.md -o ../de_pdf/lamp-apache_de.pdf**
+    **pandoc -N --toc -p --pdf-engine=lualatex --listings -H ./header.tex -V geometry:margin=20mm -V mainfont="Liberation Sans" -V sansfont="Liberation Sans" -V monofont="Liberation Mono" -V fontsize=10pt -V linkcolor=blue ./lamp-apache_de.md -o ../de_pdf/lamp-apache_de.pdf**
     
     4, Hier gestohlen: https://tex.stackexchange.com/questions/179926/pandoc-markdown-to-pdf-without-cutting-off-code-block-lines-that-are-too-long
     
-    5. Wenn die schrift global serifenfrei wäre, also sans, .... (habe ich noch nicht hinbekmmen)
-    
-    
+    5. Wenn die schrift global serifenfrei wäre, also sans, .... (habe ich noch nicht hinbekmmen)  
+    Lösung: <code>-V mainfont="Liberation Sans"<code>
 
 + **Interne Link -> von akli**  
     Anpassung der internen Link auf die Verzeichnisstruktur des zukünftigen Servers.  
