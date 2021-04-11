@@ -80,7 +80,9 @@
     3. es muss die Option <code>--listings -H ../Pfad/zu/header.tex</code> dem pandoc Befehl hinzugefügt werden.        
     **pandoc -N --toc -p --pdf-engine=lualatex --listings -H ./header.tex -V geometry:margin=20mm -V mainfont="Liberation Sans" -V sansfont="Liberation Sans" -V monofont="Liberation Mono" -V fontsize=10pt -V linkcolor=blue ./lamp-apache_de.md -o ../de_pdf/lamp-apache_de.pdf**
     
-    4. Hier gestohlen: https://tex.stackexchange.com/questions/179926/pandoc-markdown-to-pdf-without-cutting-off-code-block-lines-that-  are-too-long
+    4. Hier gestohlen:  
+    https://tex.stackexchange.com/questions/179926/pandoc-markdown-to-pdf-without-cutting-off-code-block-lines-that-are-too-long  
+    https://mirror.dogado.de/tex-archive/macros/latex/contrib/listings/listings.pdf
     
     5. Wenn die schrift global serifenfrei wäre, also sans, .... (habe ich noch nicht hinbekmmen) (Lösung: -V mainfont="Liberation Sans". Dies hat zur Folge, dass die Schriftgröße im Codeblock (header.tex) angepasst werden muss!)
     
