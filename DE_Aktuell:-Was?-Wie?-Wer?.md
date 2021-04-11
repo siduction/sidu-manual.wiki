@@ -44,29 +44,29 @@
     1. Header datei anlegen zB. header.tex  
        Mit folgendem Inhalt
     ~~~
-    % Contents of header.tex
+    % Contents of pandoc-header-pdf.tex
     \usepackage{xcolor}
-
 
     \lstset{
         basicstyle=\ttfamily\footnotesize, 
-        %scriptsize,small,tiny,normalsize,
+        % fontsize definitions scriptsize,small,tiny,normalsize,
+        % codeline numbering
         %numbers=left,
         %numberstyle=\footnotesize,
         %stepnumber=1,
         %numbersep=5pt,
+        % code highlight
+        %language=bash,
         %keywordstyle=\color[rgb]{0.13,0.29,0.53}\bfseries,
         %stringstyle=\color[rgb]{0.31,0.60,0.02},
         %commentstyle=\color[rgb]{0.56,0.35,0.01}\itshape,
+        % wollen wir frames?
+        frame=none,
+        %frame=single,
         framexleftmargin=5pt,
         framexrightmargin=5pt,
         framextopmargin=5pt,
         framexbottommargin=5pt,
-        frame=none,
-        % wollen wir frames?
-        %frame=single,
-        % code highlight
-        %language=bash,
         backgroundcolor=\color[RGB]{248,248,248},
         showspaces=false,
         showstringspaces=false,
@@ -82,7 +82,7 @@
     ~~~
     2. es muß xcolors und texlive-latex-extra installiert sein, was noch wird sich durch Fehlermeldungen herausfinden lassen!
     3. es muss die Option <code>--listings -H ../Pfad/zu/header.tex</code> dem pandoc Befehl hinzugefügt werden.        
-    **pandoc -N --toc -p --pdf-engine=lualatex --listings -H ./header.tex -V geometry:margin=20mm -V mainfont="Liberation Sans" -V sansfont="Liberation Sans" -V monofont="Liberation Mono" -V fontsize=10pt -V linkcolor=blue ./lamp-apache_de.md -o ../de_pdf/lamp-apache_de.pdf**
+    **pandoc -N --toc -p --pdf-engine=lualatex --listings -H ../../development/pandoc-header-pdf.tex -V geometry:margin=20mm -V mainfont="Liberation Sans" -V sansfont="Liberation Sans" -V monofont="Liberation Mono" -V fontsize=10pt -V linkcolor=blue ./lamp-apache_de.md -o ../de_pdf/lamp-apache_de.pdf**
     
     4. Hier gestohlen:  
     https://tex.stackexchange.com/questions/179926/pandoc-markdown-to-pdf-without-cutting-off-code-block-lines-that-are-too-long  
@@ -90,7 +90,9 @@
     
     5. Wenn die schrift global serifenfrei wäre, also sans, .... (habe ich noch nicht hinbekmmen) (Lösung: -V mainfont="Liberation Sans". Dies hat zur Folge, dass die Schriftgröße im Codeblock (header.tex) angepasst werden muss!)
     
-    6. Ich habe einen **header.tex** unter **de_md/** zur Nutzung und testen abgelegt. 
+    6. ~~Ich habe eine **header.tex** Datei unter **de_md/** zur Nutzung und testen abgelegt.~~  
+    Verschoben nach **decelopment/pandoc-header-pdf.tex**, dies ist zur Zeit der richtige Ort für solche Dateien!  
+    Bitte Pfad zum header beachten!
 
 + **Interne Link -> von akli**  
     Anpassung der internen Link auf die Verzeichnisstruktur des zukünftigen Servers.  
