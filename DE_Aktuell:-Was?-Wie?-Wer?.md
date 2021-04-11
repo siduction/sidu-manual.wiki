@@ -77,6 +77,12 @@
       
     **pandoc -N --toc -p --pdf-engine=lualatex --listings -H ./header.tex -V geometry:margin=20mm -V sansfont="Liberation Sans" -V monofont="Liberation Mono" -V fontsize=10pt -V linkcolor=blue ./lamp-apache_de.md -o ../de_pdf/lamp-apache_de.pdf**
     
+    4, Hier gestohlen: https://tex.stackexchange.com/questions/179926/pandoc-markdown-to-pdf-without-cutting-off-code-block-lines-that-are-too-long
+    
+    5. Wenn die schrift global serifenfrei wäre, also sans, .... (habe ich noch nicht hinbekmmen)  
+      
+      hhl
+    
     
 
 + **Interne Link -> von akli**  
