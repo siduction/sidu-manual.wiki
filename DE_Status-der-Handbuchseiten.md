@@ -44,7 +44,7 @@ Wenn eine Datei bearbeitet wird, bitte den NIC eintragen.
 | [part-lvm_de.md](../blob/WIP/data/de_md/part-lvm_de.md) |  |  |  | RC2 |  |  |
 | [part-size-examp_de.md](../blob/WIP/data/de_md/part-size-examp_de.md) |  |  |  | RC2 |  |  |
 | [part-uuid_de.md](../blob/WIP/data/de_md/part-uuid_de.md) |  |  |  | RC2 |  |  |
-| [pdf_de.md](../blob/WIP/data/de_md/pdf_de.md) | OLD/useless |  |  |  |  |  |
+| [pdf_de.md](../blob/WIP/data/de_md/pdf_de.md) | Gelöscht |  |  |  |  |  |
 | [release-notes_de.md](../blob/WIP/data/de_md/release-notes_de.md) |  |  |  | | RC3 |  |
 | [samba_de.md](../blob/WIP/data/de_md/samba_de.md) | OLD |  |  |  |  |  |
 | [search_de.md](../blob/WIP/data/de_md/search_de.md) | OLD |  |  |  |  |  |

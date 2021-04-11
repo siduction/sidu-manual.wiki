@@ -4,15 +4,24 @@
 
 + **hd-install-crypt_de.md**  
     Status: OLD  
-    wegen mangelnder Anwendung bei uns nicht weiter verfolgt.
+    wegen mangelnder Anwendung bei uns nicht weiter verfolgt.  
+    + es sieht so aus. als ob wir die verschlüsselte Installation via Callamares-Installer aktivieren!
 
 + **inet-wpa_de.md**  
     Status: OLD  
-    noch nötig?
+    noch nötig?  
+    + Da bin ich mir unschlüssig, eigentlich obsolet, nur es gibt noch Menschen die gerne ohne Network-Manager arbeiten, 
 
 + **pdf_de.md**  
     Status: OLD  
-    Wozu ist die Seite gut?
+    Wozu ist die Seite gut?  
+    + absolut sinnfrei, es gab mal die Möglichkeit, IIRC, das Handbuch als PDF zu generieren und aus dem Netz als solches zu laden. Kann wech! Es könnte ehemals ein header zum PDF gewesen sein!?
+    + Status. Gelöscht!
+      
++ **ntp-server_de.md**  
+    Status: OLD  
+    nur noch für systemd Gegner interessant!  
+    noch nötig? bzw müssste auf systemd umgeschrieben werden
 
 ### Wie zu ändern
 
