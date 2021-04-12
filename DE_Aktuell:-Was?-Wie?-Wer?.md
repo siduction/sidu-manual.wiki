@@ -62,8 +62,9 @@
         %stringstyle=\color[rgb]{0.31,0.60,0.02},
         %commentstyle=\color[rgb]{0.56,0.35,0.01}\itshape,
         % wollen wir frames?
-        frame=none,
-        %frame=single,
+        %frame=none,
+        frame=single,
+        framerule=0pt,
         framexleftmargin=5pt,
         framexrightmargin=5pt,
         framextopmargin=5pt,
