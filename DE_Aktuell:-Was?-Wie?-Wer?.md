@@ -42,7 +42,7 @@
     
 + **Lösung code-Blöcke \~~ Grau hinterlegt**
     1. Header datei anlegen zB. header.tex  
-       Mit folgendem Inhalt
+       Mit folgendem Inhalt (Ich habe die kommentierten Optionen zu Testzwecken im header belassen, diese sollten in der finalen Version entfernt werden):
     ~~~
     % Contents of pandoc-header-pdf.tex
     \usepackage{xcolor}
