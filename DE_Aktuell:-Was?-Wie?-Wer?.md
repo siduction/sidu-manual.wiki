@@ -8,9 +8,10 @@
     + es sieht so aus. als ob wir die verschlüsselte Installation via Callamares-Installer aktivieren!
 
 + **inet-wpa_de.md**  
-    Status: OLD  
+    Status: OBSOLET
     noch nötig?  
-    + Da bin ich mir unschlüssig, eigentlich obsolet, nur es gibt noch Menschen die gerne ohne Network-Manager arbeiten, 
+    NEIN, ich entferne diese Datei nächste Woche, vorausgesetzt es gibt kein Wiederspruch!  
+    + ~~Da bin ich mir unschlüssig, eigentlich obsolet, nur es gibt noch Menschen die gerne ohne Network-Manager arbeiten,~~ 
 
 + **pdf_de.md**  
     Status: OLD  
