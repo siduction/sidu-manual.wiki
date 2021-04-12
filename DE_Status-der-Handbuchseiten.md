@@ -69,5 +69,5 @@ Wenn eine Datei bearbeitet wird, bitte den NIC eintragen.
 | [vir-rkits_de.md](../blob/WIP/data/de_md/vir-rkits_de.md) | OLD |  |  |  |  |  |
 | [welcome_de.md](../blob/WIP/data/de_md/welcome_de.md) |  |  |  | RC2 |  |  |
 | [wel-quickstart_de.md](../blob/WIP/data/de_md/wel-quickstart_de.md) |  |  |  | RC2 |  |  |
-| [wm-dm_de.md](../blob/WIP/data/de_md/wm-dm_de.md) | OLD/mostly obsolet |  |  |  |  |  |
+| [wm-dm_de.md](../blob/WIP/data/de_md/wm-dm_de.md) | OBSOLET |  |  |  |  |  |
 
