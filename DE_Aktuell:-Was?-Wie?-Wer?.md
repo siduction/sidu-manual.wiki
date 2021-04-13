@@ -51,56 +51,71 @@
     ~~~
     % Contents of pandoc-header-pdf.tex
 
-    % german language support
-    % you need to install texlive-lang-german
-    % comment it out, if compiling for
-    % another languge
-    % maybe you need another lang package
-    % for LANG=C (en) you don't need an aditional package
-    \usepackage[ngerman]{babel}
+        % german language support
+        % you need to install texlive-lang-german
+        % comment it out, if compiling for
+        % another languge
+        % maybe you need another lang package
+        % for LANG=C (en) you don't need an aditional package
+        \usepackage[ngerman]{babel}
 
-    \usepackage{fancyhdr}
-        \pagestyle{fancy}
-        \fancyhead[C]{}
-        \fancyhead[CE,R]{\textbf{siduction Manual}}
-        \fancyfoot[L,R]{}
-        \fancyfoot[C]{\thepage}
-        \renewcommand{\headrulewidth}{0.4pt}
-        \renewcommand{\footrulewidth}{0.4pt}
+        % new '# title', new page
+        \usepackage{titlesec}
+            \newcommand{\sectionbreak}{\clearpage}
 
-    \usepackage{xcolor}
-    \lstset{
-        basicstyle=\ttfamily\footnotesize, 
-        % fontsize definitions: scriptsize,small,tiny,normalsize
-        % codeline numbering
-        %numbers=left,
-        %numberstyle=\scriptsize,
-        %stepnumber=1,
-        %numbersep=5pt,
-        % code highlight
-        %language=bash,
-        %keywordstyle=\color[rgb]{0.13,0.29,0.53}\bfseries,
-        %stringstyle=\color[rgb]{0.31,0.60,0.02},
-        %commentstyle=\color[rgb]{0.56,0.35,0.01}\itshape,
-        frame=single,
-        framerule=0pt,
-        framexleftmargin=5pt,
-        framexrightmargin=5pt,
-        framextopmargin=5pt,
-        framexbottommargin=5pt,
-        backgroundcolor=\color[RGB]{235,238,239},
-        showspaces=false,
-        showstringspaces=false,
-        showtabs=false,
-        tabsize=2,
-        captionpos=b,
-        breaklines=true,
-        breakatwhitespace=true,
-        breakautoindent=true,
-        linewidth=\textwidth,
-        xleftmargin=10pt,
-        xrightmargin=35pt,
-    }
+        % header and footer
+        \usepackage{fancyhdr}
+            % extra side for the table of contents
+            \fancypagestyle{toc}{%
+            \fancyhf{}%
+            \fancyhead[Re]{\thepage}%
+            \fancyhead[Re]{\textsl{TABLE OF CONTENTS}}%
+            \fancyfoot[C]{\thepage}}
+            
+            % define header and footer
+            \pagestyle{fancy}
+            \fancyhead[C]{}
+            \fancyhead[L]{\textsl{\leftmark}}
+            \fancyhead[R]{\textbf{siduction Manual}}
+            \fancyfoot[L,R]{}
+            \fancyfoot[C]{\thepage}
+            \renewcommand{\headrulewidth}{0.4pt}
+            \renewcommand{\footrulewidth}{0.4pt}
+
+        % code-block style
+        \usepackage{xcolor}
+        \lstset{
+            basicstyle=\ttfamily\footnotesize, 
+            % fontsize definitions: scriptsize,small,tiny,normalsize
+            % codeline numbering
+            %numbers=left,
+            %numberstyle=\scriptsize,
+            %stepnumber=1,
+            %numbersep=5pt,
+            % code highlight
+            %language=bash,
+            %keywordstyle=\color[rgb]{0.13,0.29,0.53}\bfseries,
+            %stringstyle=\color[rgb]{0.31,0.60,0.02},
+            %commentstyle=\color[rgb]{0.56,0.35,0.01}\itshape,
+            frame=single,
+            framerule=0pt,
+            framexleftmargin=5pt,
+            framexrightmargin=5pt,
+            framextopmargin=5pt,
+            framexbottommargin=5pt,
+            backgroundcolor=\color[RGB]{235,238,239},
+            showspaces=false,
+            showstringspaces=false,
+            showtabs=false,
+            tabsize=2,
+            captionpos=b,
+            breaklines=true,
+            breakatwhitespace=true,
+            breakautoindent=true,
+            linewidth=\textwidth,
+            xleftmargin=10pt,
+            xrightmargin=35pt,
+        }
     ~~~
 
     2. es muss xcolors und texlive-latex-extra installiert sein, was noch wird sich durch Fehlermeldungen herausfinden lassen!
@@ -121,6 +136,13 @@
     Einfachste Art es zu testen ./md2pdf <infile> -o <oufile>  
     Es kann an die jeweiligen Gegebenheiten angepasst werden, es unterstützt auch die --language Variable.  
     Im Grunde ist der riesige pandoc Befehl da rein-gepackt mit der möglichkeit ihn leicht zu modifizieren.
+    
+    8. im Odner development zum testen folgenden Befehl ausführen, es entsteht dort dann ein test-manual.pdf es kann auch ein anderer
+    Ausgabe Pfad gewählt werden. zB. -o ~/Dokumente/test-manual.pdf oder oder oder, es ist nur ein Test zur Anschaung des Ergebnisses!
+    
+    ~~~
+    ./md2pdf ../data/de_md/welcome_de.md ../data/de_md/wel-quickstart_de.md ../data/de_md/lamp-apache_de.md ../data/de_md/inet-iwd_de.md -o test-manual.pdf
+    ~~~
     
     
 
