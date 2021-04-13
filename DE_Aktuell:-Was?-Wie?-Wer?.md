@@ -46,14 +46,31 @@
        Mit folgendem Inhalt (Ich habe die kommentierten Optionen zu Testzwecken im header belassen, diese sollten in der finalen Version entfernt werden):
     ~~~
     % Contents of pandoc-header-pdf.tex
-    \usepackage{xcolor}
 
+    % german language support
+    % you need to install texlive-lang-german
+    % comment it out, if compiling for
+    % another languge
+    % maybe you need another lang package
+    % for LANG=C (en) you don't need an aditional package
+    \usepackage[ngerman]{babel}
+
+    \usepackage{fancyhdr}
+        \pagestyle{fancy}
+        \fancyhead[C]{}
+        \fancyhead[CE,R]{\textbf{siduction Manual}}
+        \fancyfoot[L,R]{}
+        \fancyfoot[C]{\thepage}
+        \renewcommand{\headrulewidth}{0.4pt}
+        \renewcommand{\footrulewidth}{0.4pt}
+
+    \usepackage{xcolor}
     \lstset{
         basicstyle=\ttfamily\footnotesize, 
-        % fontsize definitions scriptsize,small,tiny,normalsize,
+        % fontsize definitions: scriptsize,small,tiny,normalsize
         % codeline numbering
         %numbers=left,
-        %numberstyle=\footnotesize,
+        %numberstyle=\scriptsize,
         %stepnumber=1,
         %numbersep=5pt,
         % code highlight
@@ -61,15 +78,13 @@
         %keywordstyle=\color[rgb]{0.13,0.29,0.53}\bfseries,
         %stringstyle=\color[rgb]{0.31,0.60,0.02},
         %commentstyle=\color[rgb]{0.56,0.35,0.01}\itshape,
-        % wollen wir frames?
-        %frame=none,
         frame=single,
         framerule=0pt,
         framexleftmargin=5pt,
         framexrightmargin=5pt,
         framextopmargin=5pt,
         framexbottommargin=5pt,
-        backgroundcolor=\color[RGB]{248,248,248},
+        backgroundcolor=\color[RGB]{235,238,239},
         showspaces=false,
         showstringspaces=false,
         showtabs=false,
@@ -79,8 +94,9 @@
         breakatwhitespace=true,
         breakautoindent=true,
         linewidth=\textwidth,
-        xleftmargin=10pt
-    }
+        xleftmargin=10pt,
+        xrightmargin=35pt,
+}
     ~~~
     2. es muss xcolors und texlive-latex-extra installiert sein, was noch wird sich durch Fehlermeldungen herausfinden lassen!
     3. es muss die Option <code>--listings -H ../Pfad/zu/header.tex</code> dem pandoc Befehl hinzugefügt werden.        
@@ -90,11 +106,16 @@
     https://tex.stackexchange.com/questions/179926/pandoc-markdown-to-pdf-without-cutting-off-code-block-lines-that-are-too-long  
     https://mirror.dogado.de/tex-archive/macros/latex/contrib/listings/listings.pdf
     
-    5. Wenn die schrift global serifenfrei wäre, also sans, .... (habe ich noch nicht hinbekmmen) (Lösung: -V mainfont="Liberation Sans". Dies hat zur Folge, dass die Schriftgröße im code-Block (header.tex) angepasst werden muss!)
+    5. Wenn die Schrift global serifenfrei wäre, also sans, .... (habe ich noch nicht hinbekmmen) (Lösung: -V mainfont="Liberation Sans". Dies hat zur Folge, dass die Schriftgröße im code-Block (header.tex) angepasst werden muss!)
     
     6. ~~Ich habe eine **header.tex** Datei unter **de_md/** zur Nutzung und testen abgelegt.~~  
     Verschoben nach **development/pandoc-header-pdf.tex**, dies ist zurzeit der richtige Ort für solche Dateien!  
     Bitte Pfad zum header beachten!
+    
+    7. Auch habe unter develeopment/ ein script abgelegt md2pdf.  
+    Einfachste Art es zu testen ./md2pdf <infile> -o <oufile>  
+    Es kann an die jeweiligen Gegebenheiten angepasst werden, es unterstützt auch die --language Variable.  
+    Im Grunde ist der riesige pandoc Befehl da rein-gepackt mit der möglichkeit ihn leicht zu modifizieren.
 
 + **Interne Link -> von akli**  
     Anpassung der internen Links auf die Verzeichnisstruktur des zukünftigen Servers.  
