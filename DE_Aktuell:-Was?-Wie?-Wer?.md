@@ -55,30 +55,15 @@
     % for LANG=C (en) you don't need an aditional package
     \usepackage[ngerman]{babel}
 
-    % new '# title', new page
-    \usepackage{titlesec}
-        \newcommand{\sectionbreak}{\clearpage}
-
-    % header and footer
     \usepackage{fancyhdr}
-        % extra side for the table of contents
-        \fancypagestyle{toc}{%
-        \fancyhf{}%
-        \fancyhead[Re]{\thepage}%
-        \fancyhead[Re]{\textsl{TABLE OF CONTENTS}}%
-        \fancyfoot[C]{\thepage}}
-        
-        % define header and footer
         \pagestyle{fancy}
         \fancyhead[C]{}
-        \fancyhead[L]{\textsl{\leftmark}}
-        \fancyhead[R]{\textbf{siduction Manual}}
+        \fancyhead[CE,R]{\textbf{siduction Manual}}
         \fancyfoot[L,R]{}
         \fancyfoot[C]{\thepage}
         \renewcommand{\headrulewidth}{0.4pt}
         \renewcommand{\footrulewidth}{0.4pt}
 
-    % code-block style
     \usepackage{xcolor}
     \lstset{
         basicstyle=\ttfamily\footnotesize, 
@@ -111,7 +96,7 @@
         linewidth=\textwidth,
         xleftmargin=10pt,
         xrightmargin=35pt,
-    }
+}
     ~~~
     2. es muss xcolors und texlive-latex-extra installiert sein, was noch wird sich durch Fehlermeldungen herausfinden lassen!
     3. es muss die Option <code>--listings -H ../Pfad/zu/header.tex</code> dem pandoc Befehl hinzugefügt werden.        
@@ -131,13 +116,6 @@
     Einfachste Art es zu testen ./md2pdf <infile> -o <oufile>  
     Es kann an die jeweiligen Gegebenheiten angepasst werden, es unterstützt auch die --language Variable.  
     Im Grunde ist der riesige pandoc Befehl da rein-gepackt mit der möglichkeit ihn leicht zu modifizieren.
-    
-    8. im Odner development zum testen folgenden Befehl ausführen, es entsteht dort dann ein test-manual.pdf es kann auch ein anderer
-    Ausgabe Pfad gewählt werden. zB. -o ~/Dokumente/test-manual.pdf oder oder oder, es ist nur ein Test zur Anschaung des Ergebnisses!
-    
-    ~~~
-    ./md2pdf ../data/de_md/welcome_de.md ../data/de_md/wel-quickstart_de.md ../data/de_md/lamp-apache_de.md ../data/de_md/inet-iwd_de.md -o test-manual.pdf
-    ~~~
 
 + **Interne Link -> von akli**  
     Anpassung der internen Links auf die Verzeichnisstruktur des zukünftigen Servers.  
