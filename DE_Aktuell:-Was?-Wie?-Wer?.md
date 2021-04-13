@@ -16,13 +16,15 @@
 + **pdf_de.md**  
     Status: OLD  
     Wozu ist die Seite gut?  
-    + absolut sinnfrei, es gab mal die Möglichkeit, IIRC, das Handbuch als PDF zu generieren und aus dem Netz als solches zu laden. Kann wech! Es könnte ehemals ein header zum PDF gewesen sein!?
+    + absolut sinnfrei, es gab mal die Möglichkeit, IIRC, das Handbuch als PDF zu generieren und aus dem Netz als solches zu laden. Kann wech! Es könnte ehemals ein header zum PDF gewesen sein!?  
     + Status. Gelöscht!
       
 + **ntp-server_de.md**  
     Status: OLD  
     nur noch für systemd Gegner interessant!  
-    noch nötig? bzw müssste auf systemd umgeschrieben werden
+    ~~noch nötig? bzw müssste auf systemd umgeschrieben werden~~  
+    + siduction ist seit 2013 kein systemd Gegner. Also entfernen.  
+    + Status. Gelöscht!
 
 ### Wie zu ändern
 
@@ -41,9 +43,11 @@
     latex: \usepackage{framed}  
     https://pandoc.org/demos.html Nr. 13 + 14
     
-+ **Lösung code-Blöcke \~~ Grau hinterlegt**
++ **Lösung code-Blöcke \~~ Grau hinterlegt**  
+    (akli: Das Ergebnis sieht sehr gut aus! Danke hhl)
     1. Header datei anlegen zB. header.tex  
        Mit folgendem Inhalt (Ich habe die kommentierten Optionen zu Testzwecken im header belassen, diese sollten in der finalen Version entfernt werden):
+
     ~~~
     % Contents of pandoc-header-pdf.tex
 
@@ -96,8 +100,9 @@
         linewidth=\textwidth,
         xleftmargin=10pt,
         xrightmargin=35pt,
-}
+    }
     ~~~
+
     2. es muss xcolors und texlive-latex-extra installiert sein, was noch wird sich durch Fehlermeldungen herausfinden lassen!
     3. es muss die Option <code>--listings -H ../Pfad/zu/header.tex</code> dem pandoc Befehl hinzugefügt werden.        
     **pandoc -N --toc -p --pdf-engine=lualatex --listings -H ../../development/pandoc-header-pdf.tex -V geometry:margin=20mm -V mainfont="Liberation Sans" -V sansfont="Liberation Sans" -V monofont="Liberation Mono" -V fontsize=10pt -V linkcolor=blue ./lamp-apache_de.md -o ../de_pdf/lamp-apache_de.pdf**
@@ -116,6 +121,8 @@
     Einfachste Art es zu testen ./md2pdf <infile> -o <oufile>  
     Es kann an die jeweiligen Gegebenheiten angepasst werden, es unterstützt auch die --language Variable.  
     Im Grunde ist der riesige pandoc Befehl da rein-gepackt mit der möglichkeit ihn leicht zu modifizieren.
+    
+    
 
 + **Interne Link -> von akli**  
     Anpassung der internen Links auf die Verzeichnisstruktur des zukünftigen Servers.  

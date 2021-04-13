@@ -37,7 +37,7 @@ Wenn eine Datei bearbeitet wird, bitte den NIC eintragen.
 | [menu_de.md](../blob/WIP/data/de_md/menu_de.md) |  |  | RC1 |  |  |  |
 | [nbdboot_de.md](../blob/WIP/data/de_md/nbdboot_de.md) | OLD |  |  |  |  |  |
 | [nf-firm_de.md](../blob/WIP/data/de_md/nf-firm_de.md) | OLD |  |  |  |  |  |
-| [ntp-server_de.md](../blob/WIP/data/de_md/ntp-server_de.md) | OLD/obsolet? |  |  |  |  |  |
+| [ntp-server_de.md](../blob/WIP/data/de_md/ntp-server_de.md) | Gelöscht |  |  |  |  |  |
 | [part-cfdisk_de.md](../blob/WIP/data/de_md/part-cfdisk_de.md) |  |  |  | RC2 |  |  |
 | [part-gdisk_de.md](../blob/WIP/data/de_md/part-gdisk_de.md) |  |  |  | RC2 |  |  |
 | [part-gparted_de.md](../blob/WIP/data/de_md/part-gparted_de.md) |  |  |  | RC2 |  |  |
