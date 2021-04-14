@@ -20,7 +20,7 @@ Wenn eine Datei bearbeitet wird, bitte den NIC eintragen.
 | [credit_de.md](../blob/WIP/data/de_md/credit_de.md) |  |  |  |  | RC3 |  |
 | [gpu_de.md](../blob/WIP/data/de_md/gpu_de.md) |  |  |  |  | RC3 |  |
 | [hd-ins-opts-oos_de.md](../blob/WIP/data/de_md/hd-ins-opts-oos_de.md) |  |  |  |  | RC3 |  |
-| [hd-install-crypt_de.md](../blob/WIP/data/de_md/hd-install-crypt_de.md) | OLD | RC1 |  |  |  |  |
+| [hd-install-crypt_de.md](../blob/WIP/data/de_md/hd-install-crypt_de.md) |  | RC1 |  |  |  |  |
 | [hd-install_de.md](../blob/WIP/data/de_md/hd-install_de.md) |  |  |  |  | RC3 |  |
 | [hd-install-opts_de.md](../blob/WIP/data/de_md/hd-install-opts_de.md) |  | RC1 |  |  |  |  |
 | [hd-install-vmopts_de.md](../blob/WIP/data/de_md/hd-install-vmopts_de.md) | OLD |  |  |  |  |  |
