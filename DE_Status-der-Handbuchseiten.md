@@ -18,10 +18,10 @@ Wenn eine Datei bearbeitet wird, bitte den NIC eintragen.
 | [cd-no-gui-burn_de.md](../blob/WIP/data/de_md/cd-no-gui-burn_de.md) |  |  |  |  | RC3 |  |
 | [cheatcodes_de.md](../blob/WIP/data/de_md/cheatcodes_de.md) |  |  |  |  | RC3 |  |
 | [credit_de.md](../blob/WIP/data/de_md/credit_de.md) |  |  |  |  | RC3 |  |
-| [gpu_de.md](../blob/WIP/data/de_md/gpu_de.md) |  |  |  |  | RC3 | towo2099 |
+| [gpu_de.md](../blob/WIP/data/de_md/gpu_de.md) |  |  |  |  | RC3 |  |
 | [hd-ins-opts-oos_de.md](../blob/WIP/data/de_md/hd-ins-opts-oos_de.md) |  |  |  |  | RC3 |  |
-| [hd-install-crypt_de.md](../blob/WIP/data/de_md/hd-install-crypt_de.md) | OLD |  |  |  |  |  |
-| [hd-install_de.md](../blob/WIP/data/de_md/hd-install_de.md) |  |  |  | RC2 |  | devil |
+| [hd-install-crypt_de.md](../blob/WIP/data/de_md/hd-install-crypt_de.md) | OLD | RC1 |  |  |  |  |
+| [hd-install_de.md](../blob/WIP/data/de_md/hd-install_de.md) |  |  |  |  | RC3 |  |
 | [hd-install-opts_de.md](../blob/WIP/data/de_md/hd-install-opts_de.md) |  | RC1 |  |  |  |  |
 | [hd-install-vmopts_de.md](../blob/WIP/data/de_md/hd-install-vmopts_de.md) | OLD |  |  |  |  |  |
 | [help_de.md](../blob/WIP/data/de_md/help_de.md) |  |  |  |  | RC3 |  |
