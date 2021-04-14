@@ -16,7 +16,7 @@ Wenn eine Datei bearbeitet wird, bitte den NIC eintragen.
 | [cd-content_de.md](../blob/WIP/data/de_md/cd-content_de.md) |  |  |  |  | RC3 |  |
 | [cd-dl-burning_de.md](../blob/WIP/data/de_md/cd-dl-burning_de.md) |  |  |  |  | RC3 |  |
 | [cd-no-gui-burn_de.md](../blob/WIP/data/de_md/cd-no-gui-burn_de.md) |  |  |  |  | RC3 |  |
-| [cheatcodes_de.md](../blob/WIP/data/de_md/cheatcodes_de.md) |  |  |  | RC2 |  |  |
+| [cheatcodes_de.md](../blob/WIP/data/de_md/cheatcodes_de.md) |  |  |  |  | RC3 |  |
 | [credit_de.md](../blob/WIP/data/de_md/credit_de.md) |  |  |  |  | RC3 |  |
 | [gpu_de.md](../blob/WIP/data/de_md/gpu_de.md) |  |  |  |  | RC3 | towo2099 |
 | [hd-ins-opts-oos_de.md](../blob/WIP/data/de_md/hd-ins-opts-oos_de.md) |  |  |  | RC2 |  |  |
