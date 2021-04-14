@@ -93,7 +93,8 @@ Auch innerhalb dieser Bereiche findet kein parsen durch MarkDown statt. Die zus�
 In den Zeilen vor und nach dem Block jeweils drei Tilden an den Zeilenanfang setzen "~~~". Dies hat gegenüber der Einrückung um vier Leerzeichen zwei wichtige Vorteile.
 
 1.  Es ist Syntax Highlighting realisierbar, indem nach den ersten Tilden der Dialekt angegeben wird.  
-z.B.: ~~~ bash
+z.B.: ~~~ bash  
+Hier ist eine Liste der verschiedenen Dialekte https://gist.github.com/vidaaudrey/14b121a491d889af019e
 
     ~~~ bash
     user1@pc1:~$ $TEXT=irgendwas
