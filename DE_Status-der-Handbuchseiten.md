@@ -1,6 +1,6 @@
 ## Status der Handbuchseiten
 
-Aktualisiert: 2021-04-10
+Aktualisiert: 2021-04-22
 
 ---
 
@@ -37,14 +37,12 @@ Wenn eine Datei bearbeitet wird, bitte den NIC eintragen.
 | [menu_de.md](../blob/WIP/data/de_md/menu_de.md) |  |  | RC1 |  |  |  |
 | [nbdboot_de.md](../blob/WIP/data/de_md/nbdboot_de.md) | OLD |  |  |  |  |  |
 | [nf-firm_de.md](../blob/WIP/data/de_md/nf-firm_de.md) | OLD |  |  |  |  |  |
-| [ntp-server_de.md](../blob/WIP/data/de_md/ntp-server_de.md) | Gelöscht |  |  |  |  |  |
 | [part-cfdisk_de.md](../blob/WIP/data/de_md/part-cfdisk_de.md) |  |  |  | RC2 |  |  |
 | [part-gdisk_de.md](../blob/WIP/data/de_md/part-gdisk_de.md) |  |  |  | RC2 |  |  |
 | [part-gparted_de.md](../blob/WIP/data/de_md/part-gparted_de.md) |  |  |  | RC2 |  |  |
 | [part-lvm_de.md](../blob/WIP/data/de_md/part-lvm_de.md) |  |  |  | RC2 |  |  |
 | [part-size-examp_de.md](../blob/WIP/data/de_md/part-size-examp_de.md) |  |  |  | RC2 |  |  |
 | [part-uuid_de.md](../blob/WIP/data/de_md/part-uuid_de.md) |  |  |  | RC2 |  |  |
-| [pdf_de.md](../blob/WIP/data/de_md/pdf_de.md) | Gelöscht |  |  |  |  |  |
 | [release-notes_de.md](../blob/WIP/data/de_md/release-notes_de.md) |  |  |  | | RC3 |  |
 | [samba_de.md](../blob/WIP/data/de_md/samba_de.md) | OLD |  |  |  |  |  |
 | [search_de.md](../blob/WIP/data/de_md/search_de.md) | OLD |  |  |  |  |  |
