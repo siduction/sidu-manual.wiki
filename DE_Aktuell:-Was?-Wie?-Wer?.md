@@ -29,6 +29,7 @@
     
     Unklar ist zur Zeit, ob ein großes PDF-Dokument, oder für jede md-Datei ein PDF-Dokument erstellt wird.  
     Das entscheidet über die Aufbereitung der internen Link. Eventuell müssen die md-Dateien für die Verwendung in der Webseite und als PDF getrennt werden.
+    Siehe: https://github.com/siduction/sidu-manual/issues/8
 
 
 + **Interne Link -> von akli**  
