@@ -134,4 +134,4 @@
         ~~~
 
 + **Script zum Bereinigen der fertigen md-Dateien (RC3) -> von akli**  
-    Datei "md-cleanup.pl" liegt im Verzeichnis /development .
+    Datei "md-cleanup_RC3.pl" liegt im Verzeichnis /development .
