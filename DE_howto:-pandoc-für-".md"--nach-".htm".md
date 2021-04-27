@@ -12,7 +12,7 @@ Sie enthält die vom Standard abweichenden und erweiterten css Formatierungen, d
 ## Verwendung
 
 Der Aufruf zur Erzeugung der .htm-Dateien lautet (in einer Zeile):  
-pandoc -s --template=/<Pfad_zu>/development/pandoc_template.html5 --toc -o /<Pfad_zu>/data/de/<Dateiname>_de.htm /<Pfad_zu>/data/de/<Dateiname>_de.md
+pandoc -s --template=/<Pfad_zu>/development/pandoc_template.html5 --toc --toc-depth=4 -o /<Pfad_zu>/data/de/<Dateiname>_de.htm /<Pfad_zu>/data/de/<Dateiname>_de.md
 
 ### Titel und Überschrift 1. Ordnung (#)
 
@@ -25,14 +25,7 @@ Er ersetzt die bisherigen Überschriften 1. Ordnung (eine #).
 
 ### Überschriften 2., 3., 4. Ordnung (##, ###, ####)
 
-Die Überschriften der 1. bis 3. Ordnung werden für das automatisch erstellte Inhaltsverzeichnis ausgewertet. Da im Text keine Überschrift 1. Ordnung verwendet werden soll, hat das Inhaltsverzeichnis nur zwei Ebenen und wird dadurch nicht übermäßig groß.
+In den .md-Dateien verwenden wir nur Überschriften 2. bis 4. Ordnung.  
+Die Überschriften bis zur 4. Ordnung werden für das automatisch erstellte Inhaltsverzeichnis ausgewertet. 
 
-Für ein gutes Layout vor den Überschriften 2. Ordnung bitte eine horizontale Linie einfügen. Das sieht im Quelltext so aus:
-
-~~~
-Text des vorhergehenden Absatzes ist hier zu Ende.
-  (Leerzeile)
----
-  (Leerzeile)
-## Überschrift 2. Ordnung
-~~~
+~~Für ein gutes Layout vor den Überschriften 2. Ordnung bitte eine horizontale Linie einfügen. Das sieht im Quelltext so aus:~~
