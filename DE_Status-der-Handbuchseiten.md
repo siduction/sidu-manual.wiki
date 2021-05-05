@@ -18,7 +18,7 @@ Wenn eine Datei bearbeitet wird, bitte den NIC eintragen.
 | [cd-no-gui-burn_de.md](../blob/WIP/data/de/cd-no-gui-burn_de.md) |  |  |  |  | RC3 |  |
 | [cheatcodes_de.md](../blob/WIP/data/de/cheatcodes_de.md) |  |  |  |  | RC3 |  |
 | [credit_de.md](../blob/WIP/data/de/credit_de.md) |  |  |  |  | RC3 |  |
-| [gpu_de.md](../blob/WIP/data/de/gpu_de.md) |  |  |  |  | RC3 | ak-li |
+| [gpu_de.md](../blob/WIP/data/de/gpu_de.md) |  |  |  |  | RC3 |  |
 | [hd-ins-opts-oos_de.md](../blob/WIP/data/de/hd-ins-opts-oos_de.md) |  |  |  |  | RC3 |  |
 | [hd-install-crypt_de.md](../blob/WIP/data/de/hd-install-crypt_de.md) |  |  | RC1 |  |  |  |
 | [hd-install_de.md](../blob/WIP/data/de/hd-install_de.md) |  |  |  |  | RC3 |  |
@@ -26,8 +26,8 @@ Wenn eine Datei bearbeitet wird, bitte den NIC eintragen.
 | [hd-install-vmopts_de.md](../blob/WIP/data/de/hd-install-vmopts_de.md) | OLD |  |  |  |  |  |
 | [help_de.md](../blob/WIP/data/de/help_de.md) |  |  |  |  | RC3 |  |
 | [home-move_de.md](../blob/WIP/data/de/home-move_de.md) |  |  |  | RC2 |  |  |
-| [inet-iwd_de.md](../blob/WIP/data/de/inet-iwd_de.md) |   |  |  |  | RC3 | ak-li |
-| [inet-nm-cli_de.md](../blob/WIP/data/de/inet-nm-cli_de.md) |  |  |  |  | RC3 | ak-li |
+| [inet-iwd_de.md](../blob/WIP/data/de/inet-iwd_de.md) |   |  |  |  | RC3 |  |
+| [inet-nm-cli_de.md](../blob/WIP/data/de/inet-nm-cli_de.md) |  |  |  |  | RC3 |  |
 | [lamp-apache_de.md](../blob/WIP/data/de/lamp-apache_de.md) |  |  |  | RC2 |  |  |
 | [lamp-php_de.md](../blob/WIP/data/de/lamp-php_de.md) |  |  |  | RC2 |  |  |
 | [lamp-sql_de.md](../blob/WIP/data/de/lamp-sql_de.md) |  |  |  | RC2 |  |  |
