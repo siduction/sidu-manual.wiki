@@ -18,7 +18,7 @@ Wenn eine Datei bearbeitet wird, bitte den NIC eintragen.
 | [cd-no-gui-burn_de.md](../blob/WIP/data/de/cd-no-gui-burn_de.md) |  |  |  |  | RC3 |  |
 | [cheatcodes_de.md](../blob/WIP/data/de/cheatcodes_de.md) |  |  |  |  | RC3 |  |
 | [credit_de.md](../blob/WIP/data/de/credit_de.md) |  |  |  |  | RC3 |  |
-| [gpu_de.md](../blob/WIP/data/de/gpu_de.md) |  |  |  |  | RC3 |  |
+| [gpu_de.md](../blob/WIP/data/de/gpu_de.md) |  |  |  |  | RC3 | ak-li |
 | [hd-ins-opts-oos_de.md](../blob/WIP/data/de/hd-ins-opts-oos_de.md) |  |  |  |  | RC3 |  |
 | [hd-install-crypt_de.md](../blob/WIP/data/de/hd-install-crypt_de.md) |  |  | RC1 |  |  |  |
 | [hd-install_de.md](../blob/WIP/data/de/hd-install_de.md) |  |  |  |  | RC3 |  |
