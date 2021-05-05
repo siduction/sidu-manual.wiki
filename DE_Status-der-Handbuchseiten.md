@@ -1,6 +1,6 @@
 ## Status der Handbuchseiten
 
-Aktualisiert: 2021-04-27
+Aktualisiert: 2021-05-05
 
 ---
 
@@ -26,8 +26,8 @@ Wenn eine Datei bearbeitet wird, bitte den NIC eintragen.
 | [hd-install-vmopts_de.md](../blob/WIP/data/de/hd-install-vmopts_de.md) | OLD |  |  |  |  |  |
 | [help_de.md](../blob/WIP/data/de/help_de.md) |  |  |  |  | RC3 |  |
 | [home-move_de.md](../blob/WIP/data/de/home-move_de.md) |  |  |  | RC2 |  |  |
-| [inet-iwd_de.md](../blob/WIP/data/de/inet-iwd_de.md) |   |  |  |  | RC3 |  |
-| [inet-nm-cli_de.md](../blob/WIP/data/de/inet-nm-cli_de.md) |  |  |  |  | RC3 |  |
+| [inet-iwd_de.md](../blob/WIP/data/de/inet-iwd_de.md) |   |  |  |  | RC3 | ak-li |
+| [inet-nm-cli_de.md](../blob/WIP/data/de/inet-nm-cli_de.md) |  |  |  |  | RC3 | ak-li |
 | [lamp-apache_de.md](../blob/WIP/data/de/lamp-apache_de.md) |  |  |  | RC2 |  |  |
 | [lamp-php_de.md](../blob/WIP/data/de/lamp-php_de.md) |  |  |  | RC2 |  |  |
 | [lamp-sql_de.md](../blob/WIP/data/de/lamp-sql_de.md) |  |  |  | RC2 |  |  |
