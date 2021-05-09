@@ -1,6 +1,6 @@
 ## Status der Handbuchseiten
 
-Aktualisiert: 2021-05-05
+Aktualisiert: 2021-05-08
 
 ---
 
