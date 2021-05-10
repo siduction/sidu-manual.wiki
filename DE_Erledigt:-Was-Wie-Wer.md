@@ -55,3 +55,6 @@
 
     + Erstellung des PDF im Ordner "data/de/" mit "../../development/md2html5.sh".
        Die Dateien liegen anschließend im Ordner "data/de/html".
+
++ **Interne Link -> von akli**  
+    Anpassung der internen Links auf die Verzeichnisstruktur.
