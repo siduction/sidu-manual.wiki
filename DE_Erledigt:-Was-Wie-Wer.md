@@ -57,4 +57,4 @@
        Die Dateien liegen anschließend im Ordner "data/de/html".
 
 + **Interne Link -> von akli**  
-    Anpassung der internen Links auf die Verzeichnisstruktur.
+    Anpassung der Handbuch internen Link auf die Verzeichnisstruktur.
