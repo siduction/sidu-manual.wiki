@@ -35,7 +35,7 @@ Wenn eine Datei bearbeitet wird, bitte den NIC eintragen.
 | [0201-live-mode_de.md](../blob/WIP/data/de/0201-live-mode_de.md) |  |  |  | RC2 |  |  |
 | [menu_de.md](../blob/WIP/data/de/menu_de.md) |  |  | RC1 |  |  |  |
 | [nbdboot_de.md](../blob/WIP/data/de/nbdboot_de.md) | OLD |  |  |  |  |  |
-| [nf-firm_de.md](../blob/WIP/data/de/nf-firm_de.md) | OLD |  |  |  |  |  |
+| [nf-firm_de.md](../blob/WIP/data/de/nf-firm_de.md) | OLD - noch nötig? |  |  |  |  |  |
 | [0314-part-cfdisk_de.md](../blob/WIP/data/de/0314-part-cfdisk_de.md) |  |  |  | RC2 |  |  |
 | [0313-part-gdisk_de.md](../blob/WIP/data/de/0313-part-gdisk_de.md) |  |  |  | RC2 |  |  |
 | [0312-part-gparted_de.md](../blob/WIP/data/de/0312-part-gparted_de.md) |  |  |  | RC2 |  |  |
@@ -50,7 +50,7 @@ Wenn eine Datei bearbeitet wird, bitte den NIC eintragen.
 | [sys-admin-apt-localrmirr_de.md](../blob/WIP/data/de/sys-admin-apt-localrmirr_de.md) |  |  |  | RC2 |  |  |
 | [0402-sys-admin-gen_de.md](../blob/WIP/data/de/0402-sys-admin-gen_de.md) |  |  |  | RC2 |  |  |
 | [sys-admin-grub2_de.md](../blob/WIP/data/de/sys-admin-grub2_de.md) | OLD |  |  |  |  |  |
-| [sys-admin-kern-upg_de.md](../blob/WIP/data/de/sys-admin-kern-upg_de.md) |  |  | RC1 |  |  |  |
+| [sys-admin-kern-upg_de.md](../blob/WIP/data/de/sys-admin-kern-upg_de.md) |  |  |  |  | RC3 |  |
 | [sys-admin-rdiff_de.md](../blob/WIP/data/de/sys-admin-rdiff_de.md) | OLD |  |  |  |  |  |
 | [sys-admin-rsync_de.md](../blob/WIP/data/de/sys-admin-rsync_de.md) | OLD |  |  |  |  |  |
 | [0417-systemd-journald_de.md](../blob/WIP/data/de/0417-systemd-journald_de.md) |  |  |  | RC2 |  |  |
@@ -61,7 +61,7 @@ Wenn eine Datei bearbeitet wird, bitte den NIC eintragen.
 | [0414-systemd-target_de.md](../blob/WIP/data/de/0414-systemd-target_de.md) |  |  |  | RC2 |  |  |
 | [0416-systemd-timer_de.md](../blob/WIP/data/de/0416-systemd-timer_de.md) |  |  |  |  | RC3 | devil |
 | [0411-systemd-unit-datei_de.md](../blob/WIP/data/de/0411-systemd-unit-datei_de.md) |  |  |  | RC2 |  |  |
-| [0400-term-konsole_de.md](../blob/WIP/data/de/0400-term-konsole_de.md) |  |  |  | RC2 |  |  |
+| [0400-term-konsole_de.md](../blob/WIP/data/de/0400-term-konsole_de.md) |  |  |  |  | RC3 |  |
 | [tor-privoxy_de.md](../blob/WIP/data/de/tor-privoxy_de.md) | OLD |  |  |  |  |  |
 | [vir-rkits_de.md](../blob/WIP/data/de/vir-rkits_de.md) | OLD |  |  |  |  |  |
 | [0000-welcome_de.md](../blob/WIP/data/de/0000-welcome_de.md) |  |  |  | RC2 |  |  |
