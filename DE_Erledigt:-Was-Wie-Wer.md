@@ -24,114 +24,34 @@
 ### Wer machts
 
 + **Vorbereitung zur Veröffentlichung als PDF -> von akli und hhl**  
-    Pandoc Befehl:  
-    pandoc -N --toc -p --pdf-engine=lualatex -V geometry:margin=20mm -V sansfont="Liberation Sans" -V monofont="Liberation Mono" -V fontsize=10pt -V linkcolor=blue ./lamp-apache_de.md -o ../de_pdf/lamp-apache_de.pdf
+    mittels Script **md2pdf** unter Verwendung von Pandoc mit LaTex
     
-    Das Ergebnis ist vertretbar, aber noch nicht optimal. Terminal Ein- und Ausgaben sind nicht grau hinterlegt und im Text als solche schlecht erkennbar.  
-    Zusätzliche Hinweise:  
-    latex: \usepackage{framed}  
-    https://pandoc.org/demos.html Nr. 13 + 14
-    
-    + **Lösung code-Blöcke \~~ Grau hinterlegt**  
-        (akli: Das Ergebnis sieht sehr gut aus! Danke hhl)
-        1. Header datei anlegen zB. header.tex  
-           Mit folgendem Inhalt (Ich habe die kommentierten Optionen zu Testzwecken im header belassen, diese sollten in der finalen Version entfernt werden):
-        
-        ~~~
-        % Contents of pandoc-header-pdf.tex
-        
-            % german language support
-            % you need to install texlive-lang-german
-            % comment it out, if compiling for
-            % another languge
-            % maybe you need another lang package
-            % for LANG=C (en) you don't need an aditional package
-            \usepackage[ngerman]{babel}
-            
-            % new '# title', new page
-            \usepackage{titlesec}
-                \newcommand{\sectionbreak}{\clearpage}
-            
-            % header and footer
-            \usepackage{fancyhdr}
-                % extra side for the table of contents
-                \fancypagestyle{toc}{%
-                \fancyhf{}%
-                \fancyhead[Re]{\thepage}%
-                \fancyhead[Re]{\textsl{TABLE OF CONTENTS}}%
-                \fancyfoot[C]{\thepage}}
-                        
-                % define header and footer
-                \pagestyle{fancy}
-                \fancyhead[C]{}
-                \fancyhead[L]{\textsl{\leftmark}}
-                \fancyhead[R]{\textbf{siduction Manual}}
-                \fancyfoot[L,R]{}
-                \fancyfoot[C]{\thepage}
-                \renewcommand{\headrulewidth}{0.4pt}
-                \renewcommand{\footrulewidth}{0.4pt}
-            
-            % code-block style
-            \usepackage{xcolor}
-            \lstset{
-                basicstyle=\ttfamily\footnotesize, 
-                % fontsize definitions: scriptsize,small,tiny,normalsize
-                % codeline numbering
-                %numbers=left,
-                %numberstyle=\scriptsize,
-                %stepnumber=1,
-                %numbersep=5pt,
-                % code highlight
-                %language=bash,
-                %keywordstyle=\color[rgb]{0.13,0.29,0.53}\bfseries,
-                %stringstyle=\color[rgb]{0.31,0.60,0.02},
-                %commentstyle=\color[rgb]{0.56,0.35,0.01}\itshape,
-                frame=single,
-                framerule=0pt,
-                framexleftmargin=5pt,
-                framexrightmargin=5pt,
-                framextopmargin=5pt,
-                framexbottommargin=5pt,
-                backgroundcolor=\color[RGB]{235,238,239},
-                showspaces=false,
-                showstringspaces=false,
-                showtabs=false,
-                tabsize=2,
-                captionpos=b,
-                breaklines=true,
-                breakatwhitespace=true,
-                breakautoindent=true,
-                linewidth=\textwidth,
-                xleftmargin=10pt,
-                xrightmargin=35pt,
-            }
-        ~~~
+    + **Lösung code-Blöcke "\~~~" Grau hinterlegt**  
+        (von hhl)
+        1. Header Datei angelegt **pandoc-header-pdf.tex**  
+           Inhalt mit diversen, teilweise kommentierten Optionen zu Testzwecken im header belassen.  
+           (Farbige Überschriften, Code highlighting, numerierte Codezeilen, Umbruch von Codezeilen, Umbruch-Pfeile für Codezeilen)  
+           Diese sollten in der finalen Version entfernt werden.  
         
         2. es muss xcolors und texlive-latex-extra installiert sein, was noch wird sich durch Fehlermeldungen herausfinden lassen!
-        3. es muss die Option <code>--listings -H ../Pfad/zu/header.tex</code> dem pandoc Befehl hinzugefügt werden.  
-        **pandoc -N --toc -p --pdf-engine=lualatex --listings -H ../../development/pandoc-header-pdf.tex -V geometry:margin=20mm -V mainfont="Liberation Sans" -V sansfont="Liberation Sans" -V monofont="Liberation Mono" -V fontsize=10pt -V linkcolor=blue ./lamp-apache_de.md -o ../de_pdf/lamp-apache_de.pdf**
-    
-        4. Hier gestohlen:  
+
+        3. Hier gestohlen:  
         https://tex.stackexchange.com/questions/179926/pandoc-markdown-to-pdf-without-cutting-off-code-block-lines-that-are-too-long  
         https://mirror.dogado.de/tex-archive/macros/latex/contrib/listings/listings.pdf
     
-        5. Wenn die Schrift global serifenfrei wäre, also sans, .... (habe ich noch nicht hinbekmmen) (Lösung: -V mainfont="Liberation Sans". Dies hat zur Folge, dass die Schriftgröße im code-Block (header.tex) angepasst werden muss!)
+    + Script **md2pdf** erweitert
     
-        6. ~~Ich habe eine **header.tex** Datei unter **de_md/** zur Nutzung und testen abgelegt.~~  
-        Verschoben nach **development/pandoc-header-pdf.tex**, dies ist zurzeit der richtige Ort für solche Dateien!  
-        Bitte Pfad zum header beachten!
+        1. Ausführung des Scriptes im Ordner "data/de/" mit "../../development/md2pdf". Dazu die Pfade angepasst. Es werden nur die numerierten Dateien verwendet. Das PDF wird im Ordner "data/de/pdf/" abgelegt.
     
-        7. Auch habe unter develeopment/ ein script abgelegt md2pdf.  
-        Einfachste Art es zu testen ./md2pdf <infile> -o <oufile>  
-        Es kann an die jeweiligen Gegebenheiten angepasst werden, es unterstützt auch die --language Variable.  
-        Im Grunde ist der riesige pandoc Befehl da rein-gepackt mit der möglichkeit ihn leicht zu modifizieren.
+        2. Die für die Erzeugung von .html-Dateien notwendige Titelzeile wird automatisch in allen Dateien entfernt und nur in der ersten Datei der Titel, Autor und das Datum eingefügt.
     
-        8. im Odner development zum testen folgenden Befehl ausführen, es entsteht dort dann ein test-manual.pdf es kann auch ein anderer
-        Ausgabe Pfad gewählt werden. zB. -o ~/Dokumente/test-manual.pdf oder oder oder, es ist nur ein Test zur Anschaung des Ergebnisses!
-    
-        ~~~
-        ./md2pdf ../data/de_md/welcome_de.md ../data/de_md/wel-quickstart_de.md ../data/de_md/lamp-apache_de.md ../data/de_md/inet-iwd_de.md -o test-manual.pdf
-        ~~~
-
+    + Zeilenabstände der ersten Seite optimiert.
+       
 + **Script zum Bereinigen der fertigen md-Dateien (RC3) -> von akli**  
     Datei "md-cleanup_RC3.pl" liegt im Verzeichnis /development .
+
++ **Scripte zur Erstellung der .html-Dateien**  
+    Es sind die Scripte **md2html_pre.pl** und **md2html5.sh**. Letzteres ruft intern das erste auf. Die Scripte liegen im  Verzeichnis /development , ebenso wie das notwendige Template "pandoc_template.html5" mit den css-Codes.
+
+    + Erstellung des PDF im Ordner "data/de/" mit "../../development/md2html5.sh".
+       Die Dateien liegen anschließend im Ordner "data/de/html".
