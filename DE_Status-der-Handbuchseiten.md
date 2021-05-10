@@ -25,7 +25,7 @@ Wenn eine Datei bearbeitet wird, bitte den NIC eintragen.
 | [hd-install-opts_de.md](../blob/WIP/data/de/hd-install-opts_de.md) |  |  | RC1 |  |  |  |
 | [hd-install-vmopts_de.md](../blob/WIP/data/de/hd-install-vmopts_de.md) | OLD |  |  |  |  |  |
 | [0003-help_de.md](../blob/WIP/data/de/0003-help_de.md) |  |  |  |  | RC3 |  |
-| [0316-home-move_de.md](../blob/WIP/data/de/0316-home-move_de.md) |  |  |  | RC2 |  |  |
+| [0316-home-move_de.md](../blob/WIP/data/de/0316-home-move_de.md) |  |  |  |  | RC3 |  |
 | [0501-inet-iwd_de.md](../blob/WIP/data/de/0501-inet-iwd_de.md) |   |  |  |  | RC3 |  |
 | [0500-inet-nm-cli_de.md](../blob/WIP/data/de/0500-inet-nm-cli_de.md) |  |  |  |  | RC3 |  |
 | [0521-lamp-apache_de.md](../blob/WIP/data/de/0521-lamp-apache_de.md) |  |  |  | RC2 |  |  |
