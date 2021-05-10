@@ -49,7 +49,7 @@ Wenn eine Datei bearbeitet wird, bitte den NIC eintragen.
 | [0405-sys-admin-apt_de.md](../blob/WIP/data/de/0405-sys-admin-apt_de.md) |  |  |  | | RC3  |  |
 | [sys-admin-apt-localrmirr_de.md](../blob/WIP/data/de/sys-admin-apt-localrmirr_de.md) |  |  |  | RC2 |  |  |
 | [0402-sys-admin-gen_de.md](../blob/WIP/data/de/0402-sys-admin-gen_de.md) |  |  |  | RC2 |  |  |
-| [sys-admin-grub2_de.md](../blob/WIP/data/de/sys-admin-grub2_de.md) | OLD |  |  |  |  |  |
+| [sys-admin-grub2_de.md](../blob/WIP/data/de/sys-admin-grub2_de.md) |  |  |  | RC" |  |  |
 | [sys-admin-kern-upg_de.md](../blob/WIP/data/de/sys-admin-kern-upg_de.md) |  |  |  |  | RC3 |  |
 | [sys-admin-rdiff_de.md](../blob/WIP/data/de/sys-admin-rdiff_de.md) | OLD |  |  |  |  |  |
 | [sys-admin-rsync_de.md](../blob/WIP/data/de/sys-admin-rsync_de.md) | OLD |  |  |  |  |  |
