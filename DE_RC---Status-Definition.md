@@ -1,6 +1,6 @@
 ## Einleitung
 Am Anfang der neu erstellten Markdown-Dateien befindet sich im "INFOBEREICH FÜR DIE AUTOREN" ein Vermerk mit dem RC-Status.  
-Mein Vorschlag: Wir verwenden die Stufen RC1 - RC3.
+Wir verwenden die Stufen RC1 - RC3.
 
 ## RC Definition
 * **RC1:**
@@ -19,10 +19,4 @@ Dies ist der unmittelbare Veröffentlichungskandidat. Fehler entweder sofort ber
     * Abschließend Layout, Rechtschreibung und alle Links prüfen.
 
 ## Sonstiges  
-Der spezielle CSS-Code für die Warnungen, code- und span-Bereiche ist auf github nicht verfügbar. Der Test des Layout sollte daher lokal auf dem eigenen PC mit den im readme beschriebenen Einstellungen erfolgen. 
-
-## 2021-02-08 
-Für die Erstellung der html-Dateien benutze ich pandoc mit dem template  
-https://github.com/siduction/sidu-manual/tree/WIP/development/pandoc_template.html5  
-Befehl wie folgt auf dem eigenen PC im Ordner "/de"  
-pandoc -s --template=/\<your-folder\>/development/pandoc_template.html5 --toc -o ./welcome_de.htm ./welcome_de.md
+Der spezielle CSS-Code für die Warnungen, code- und span-Bereiche ist auf github nicht verfügbar. Der Test des Layout sollte daher lokal auf dem eigenen PC mit den in [DE_Home](https://github.com/siduction/sidu-manual/wiki/DE_Home) beschriebenen Einstellungen erfolgen. 
