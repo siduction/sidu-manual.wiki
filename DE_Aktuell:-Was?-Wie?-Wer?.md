@@ -6,12 +6,14 @@
     Status: OLD  
     wegen mangelnder Anwendung bei uns nicht weiter verfolgt.  
     + es sieht so aus. als ob wir die verschlüsselte Installation via Callamares-Installer aktivieren!
+    + wir haben bluelupo angeschrieben mit der Bitte diese Seite zu überarbeiten, bzw. einen Vorschlag dazu zu machen.
 
 ### Wie zu ändern
 
 + **sys-admin-grub2_de.md**  
-    Status: OLD  
-    Der Bereich mit Bezug zu Grub legacy ist obsolet.
+    Status: RC2  
+    ~~Der Bereich mit Bezug zu Grub legacy ist obsolet.~~  
+   In Arbeit
 
 ### Wer machts
 
