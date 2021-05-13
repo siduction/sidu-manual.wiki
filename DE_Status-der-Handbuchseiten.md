@@ -1,6 +1,6 @@
 ## Status der Handbuchseiten
 
-Aktualisiert: 2021-05-08
+Aktualisiert: 2021-05-13
 
 ---
 
@@ -50,7 +50,7 @@ Wenn eine Datei bearbeitet wird, bitte den NIC eintragen.
 | [sys-admin-apt-localrmirr_de.md](../blob/WIP/data/de/sys-admin-apt-localrmirr_de.md) |  |  |  | RC2 |  |  |
 | [0402-sys-admin-gen_de.md](../blob/WIP/data/de/0402-sys-admin-gen_de.md) |  |  |  | RC2 |  |  |
 | [sys-admin-grub2_de.md](../blob/WIP/data/de/sys-admin-grub2_de.md) |  |  |  | RC2 |  |  |
-| [sys-admin-kern-upg_de.md](../blob/WIP/data/de/sys-admin-kern-upg_de.md) |  |  |  |  | RC3 |  |
+| [0420-sys-admin-kern-upg_de.md](../blob/WIP/data/de/0420-sys-admin-kern-upg_de.md) |  |  |  |  | RC3 |  |
 | [sys-admin-rdiff_de.md](../blob/WIP/data/de/sys-admin-rdiff_de.md) | OLD |  |  |  |  |  |
 | [sys-admin-rsync_de.md](../blob/WIP/data/de/sys-admin-rsync_de.md) | OLD |  |  |  |  |  |
 | [0417-systemd-journald_de.md](../blob/WIP/data/de/0417-systemd-journald_de.md) |  |  |  | RC2 |  |  |
