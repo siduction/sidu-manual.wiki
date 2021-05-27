@@ -1,14 +1,11 @@
 ## Status der Handbuchseiten
 
-Aktualisiert: 2021-05-23
-
----
+Aktualisiert: 2021-05-27
 
 Wenn eine Datei bearbeitet wird, bitte den NIC eintragen.
 
 [Bitte die Statusdefinition lesen!](https://github.com/siduction/sidu-manual/wiki/DE_RC---Status-Definition)
 
----
 
 | Dateiname | OLD | WIP | RC1 | RC2 | RC3 | daran arbeitet |
 |:--- | --- | --- | --- | --- | --- | --- |
@@ -59,7 +56,6 @@ Wenn eine Datei bearbeitet wird, bitte den NIC eintragen.
 | [0717-systemd-journald_de.md](../blob/WIP/data/de/0717-systemd-journald_de.md) |  |  |  | RC2 |  |  |
 | [hd-install-opts_de.md](../blob/WIP/data/de/hd-install-opts_de.md) |  |  | RC1 |  |  |  |
 | [hd-install-vmopts_de.md](../blob/WIP/data/de/hd-install-vmopts_de.md) | OLD |  |  |  |  |  |
-| [menu_de.md](../blob/WIP/data/de/menu_de.md) | OBSOLET |  |  |  |  |  |
 | [nbdboot_de.md](../blob/WIP/data/de/nbdboot_de.md) | OLD |  |  |  |  |  |
 | [nf-firm_de.md](../blob/WIP/data/de/nf-firm_de.md) | OLD - noch nötig? |  |  |  |  |  |
 | [samba_de.md](../blob/WIP/data/de/samba_de.md) | OLD |  |  |  |  |  |
@@ -70,5 +66,3 @@ Wenn eine Datei bearbeitet wird, bitte den NIC eintragen.
 | [sys-admin-rsync_de.md](../blob/WIP/data/de/sys-admin-rsync_de.md) | OLD |  |  |  |  |  |
 | [tor-privoxy_de.md](../blob/WIP/data/de/tor-privoxy_de.md) | OLD |  |  |  |  |  |
 | [vir-rkits_de.md](../blob/WIP/data/de/vir-rkits_de.md) | OLD |  |  |  |  |  |
-| [wm-dm_de.md](../blob/WIP/data/de/wm-dm_de.md) | OBSOLET |  |  |  |  |  |
-
