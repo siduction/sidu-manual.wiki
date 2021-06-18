@@ -47,15 +47,15 @@ Wenn eine Datei bearbeitet wird, bitte den NIC eintragen.
 | [0707-sys-admin-kern-upg_de.md](../blob/WIP/data/de/0707-sys-admin-kern-upg_de.md) |  |  |  |  | RC3 |  |
 | [0708-bios-freedos_de.md](../blob/WIP/data/de/0708-bios-freedos_de.md) |  |  |  | RC2 |  |  |
 | [0710-systemd-start_de.md](../blob/WIP/data/de/0710-systemd-start_de.md) |  |  |  |  | RC3 | devil | 
-| [0711-systemd-unit-datei_de.md](../blob/WIP/data/de/0711-systemd-unit-datei_de.md) |  |  |  | RC2 |  |  |
-| [0712-systemd-service_de.md](../blob/WIP/data/de/0712-systemd-service_de.md) |  |  |  | RC2 |  |  |
-| [0713-systemd-mount_de.md](../blob/WIP/data/de/0713-systemd-mount_de.md) |  |  |  | RC2 |  |  |
-| [0714-systemd-target_de.md](../blob/WIP/data/de/0714-systemd-target_de.md) |  |  |  | RC2 |  |  |
-| [0715-systemd-path_de.md](../blob/WIP/data/de/0715-systemd-path_de.md) |  |  |  | RC2 |  |  |
+| [0711-systemd-unit-datei_de.md](../blob/WIP/data/de/0711-systemd-unit-datei_de.md) |  |  |  | RC2 | devil |  |
+| [0712-systemd-service_de.md](../blob/WIP/data/de/0712-systemd-service_de.md) |  |  |  | RC2 | devil |  |
+| [0713-systemd-mount_de.md](../blob/WIP/data/de/0713-systemd-mount_de.md) |  |  |  | RC2 | devil  |  |
+| [0714-systemd-target_de.md](../blob/WIP/data/de/0714-systemd-target_de.md) |  |  |  | RC2 | devil |  |
+| [0715-systemd-path_de.md](../blob/WIP/data/de/0715-systemd-path_de.md) |  |  |  | RC2 | devil  |  |
 | [0716-systemd-timer_de.md](../blob/WIP/data/de/0716-systemd-timer_de.md) |  |  |  |  | RC3 | devil |
-| [0717-systemd-journald_de.md](../blob/WIP/data/de/0717-systemd-journald_de.md) |  |  |  | RC2 |  |  |
+| [0717-systemd-journald_de.md](../blob/WIP/data/de/0717-systemd-journald_de.md) |  |  |  | RC2 | devil  |  |
 | [hd-install-opts_de.md](../blob/WIP/data/de/hd-install-opts_de.md) |  |  | RC1 |  |  |  |
-| [hd-install-vmopts_de.md](../blob/WIP/data/de/hd-install-vmopts_de.md) | OLD |  |  |  |  |  |
+| [hd-install-vmopts_de.md](../blob/WIP/data/de/hd-install-vmopts_de.md) | OLD | devil |  |  |  |  |
 | [nbdboot_de.md](../blob/WIP/data/de/nbdboot_de.md) | OLD |  |  |  |  |  |
 | [nf-firm_de.md](../blob/WIP/data/de/nf-firm_de.md) | OLD - noch nötig? |  |  |  |  |  |
 | [samba_de.md](../blob/WIP/data/de/samba_de.md) | OLD |  |  |  |  | towo |
