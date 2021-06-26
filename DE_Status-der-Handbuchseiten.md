@@ -49,7 +49,7 @@ Wenn eine Datei bearbeitet wird, bitte den NIC eintragen.
 | [0710-systemd-start_de.md](../blob/WIP/data/de/0710-systemd-start_de.md) |  |  |  |  | RC3 | | 
 | [0711-systemd-unit-datei_de.md](../blob/WIP/data/de/0711-systemd-unit-datei_de.md) |  |  |  |  | RC3 | |
 | [0712-systemd-service_de.md](../blob/WIP/data/de/0712-systemd-service_de.md) |  |  |  | | RC3 |  |
-| [0713-systemd-mount_de.md](../blob/WIP/data/de/0713-systemd-mount_de.md) |  |  |  | RC2 |   | devil  |
+| [0713-systemd-mount_de.md](../blob/WIP/data/de/0713-systemd-mount_de.md) |  |  |  |  | RC3  |  |
 | [0714-systemd-target_de.md](../blob/WIP/data/de/0714-systemd-target_de.md) |  |  |  | RC2 |  | devil |
 | [0715-systemd-path_de.md](../blob/WIP/data/de/0715-systemd-path_de.md) |  |  |  | RC2 |   | devil |
 | [0716-systemd-timer_de.md](../blob/WIP/data/de/0716-systemd-timer_de.md) |  |  |  |  | RC3 | devil |
