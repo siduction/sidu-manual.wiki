@@ -46,7 +46,7 @@ Wenn eine Datei bearbeitet wird, bitte den NIC eintragen.
 | [0706-sys-admin-apt-localrmirr_de.md](../blob/WIP/data/de/0706-sys-admin-apt-localrmirr_de.md) |  |  |  | RC2 |  |  |
 | [0707-sys-admin-kern-upg_de.md](../blob/WIP/data/de/0707-sys-admin-kern-upg_de.md) |  |  |  |  | RC3 |  |
 | [0708-bios-freedos_de.md](../blob/WIP/data/de/0708-bios-freedos_de.md) |  |  |  | RC2 |  |  |
-| [0710-systemd-start_de.md](../blob/WIP/data/de/0710-systemd-start_de.md) |  |  |  |  | RC3 | devil | 
+| [0710-systemd-start_de.md](../blob/WIP/data/de/0710-systemd-start_de.md) |  |  |  |  | RC3 | | 
 | [0711-systemd-unit-datei_de.md](../blob/WIP/data/de/0711-systemd-unit-datei_de.md) |  |  |  | RC2 |  | devil |
 | [0712-systemd-service_de.md](../blob/WIP/data/de/0712-systemd-service_de.md) |  |  |  | RC2 |  | devil  |
 | [0713-systemd-mount_de.md](../blob/WIP/data/de/0713-systemd-mount_de.md) |  |  |  | RC2 |   | devil  |
