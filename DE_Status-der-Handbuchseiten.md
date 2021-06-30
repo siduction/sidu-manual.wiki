@@ -41,7 +41,7 @@ Wenn eine Datei bearbeitet wird, bitte den NIC eintragen.
 | [0600-gpu_de.md](../blob/WIP/data/de/0600-gpu_de.md) |  |  |  |  | RC3 |  |
 | [0700-sys-admin_de.md](../blob/WIP/data/de/0700-sys-admin_de.md) |  |  |  |  | RC3 |  |
 | [0701-term-konsole_de.md](../blob/WIP/data/de/0701-term-konsole_de.md) |  |  |  |  | RC3 |  |
-| [0702-sys-admin-gen_de.md](../blob/WIP/data/de/0702-sys-admin-gen_de.md) |  |  |  | RC2 |  |  |
+| [0702-sys-admin-gen_de.md](../blob/WIP/data/de/0702-sys-admin-gen_de.md) |  |  |  |  | RC3 |  |
 | [0705-sys-admin-apt_de.md](../blob/WIP/data/de/0705-sys-admin-apt_de.md) |  |  |  | | RC3  |  |
 | [0706-sys-admin-apt-localrmirr_de.md](../blob/WIP/data/de/0706-sys-admin-apt-localrmirr_de.md) |  |  |  | RC2 |  |  |
 | [0707-sys-admin-kern-upg_de.md](../blob/WIP/data/de/0707-sys-admin-kern-upg_de.md) |  |  |  |  | RC3 |  |
