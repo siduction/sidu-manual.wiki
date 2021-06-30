@@ -53,7 +53,7 @@ Wenn eine Datei bearbeitet wird, bitte den NIC eintragen.
 | [0714-systemd-target_de.md](../blob/WIP/data/de/0714-systemd-target_de.md) |  |  |  |  | RC3 | |
 | [0715-systemd-path_de.md](../blob/WIP/data/de/0715-systemd-path_de.md) |  |  |  |  | RC3  | |
 | [0716-systemd-timer_de.md](../blob/WIP/data/de/0716-systemd-timer_de.md) |  |  |  |  | RC3 | |
-| [0717-systemd-journald_de.md](../blob/WIP/data/de/0717-systemd-journald_de.md) |  |  |  | RC2 |   | devil |
+| [0717-systemd-journald_de.md](../blob/WIP/data/de/0717-systemd-journald_de.md) |  |  |  | RC2 |   | |
 | [hd-install-opts_de.md](../blob/WIP/data/de/hd-install-opts_de.md) |  |  | RC1 |  |  |  |
 | [hd-install-vmopts_de.md](../blob/WIP/data/de/hd-install-vmopts_de.md) | OLD |  |  |  |  | devil |
 | [nbdboot_de.md](../blob/WIP/data/de/nbdboot_de.md) | OLD |  |  |  |  |  |
