@@ -57,7 +57,7 @@ Wenn eine Datei bearbeitet wird, bitte den NIC eintragen.
 | [hd-install-opts_de.md](../blob/WIP/data/de/hd-install-opts_de.md) |  |  | RC1 |  |  |  |
 | [hd-install-vmopts_de.md](../blob/WIP/data/de/hd-install-vmopts_de.md) | OLD |  |  |  |  | devil |
 | [nbdboot_de.md](../blob/WIP/data/de/nbdboot_de.md) | OLD |  |  |  |  |  |
-| [nf-firm_de.md](../blob/WIP/data/de/nf-firm_de.md) | OLD - noch nötig? |  |  |  |  |  |
+| [nf-firm_de.md](../blob/WIP/data/de/nf-firm_de.md) | nicht mehr nötig |  |  |  |  |  |
 | [samba_de.md](../blob/WIP/data/de/samba_de.md) | würde ich weg lassen |  |  |  |  | towo |
 | [search_de.md](../blob/WIP/data/de/search_de.md) | OLD |  |  |  |  |  |
 | [ssh_de.md](../blob/WIP/data/de/ssh_de.md) | OLD |  |  |  |  | devil  |
