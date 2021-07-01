@@ -35,6 +35,7 @@ Wenn eine Datei bearbeitet wird, bitte den NIC eintragen.
 | [0501-inet-nm-cli_de.md](../blob/WIP/data/de/0501-inet-nm-cli_de.md) |  |  |  |  | RC3 |  |
 | [0502-inet-iwd_de.md](../blob/WIP/data/de/0502-inet-iwd_de.md) |   |  |  |  | RC3 |  |
 | [0510-samba_de.md](../blob/WIP/data/de/0510-samba_de.md) | Kurzform |  |  |  |  | towo |
+| [0513-ssh_de.md](../blob/WIP/data/de/0513-ssh_de.md) | OLD |  |  |  |  | devil  |
 | [0520-lamp-start_de.md](../blob/WIP/data/de/0520-lamp-start_de.md) |  |  |  | RC2 |  |  |
 | [0521-lamp-apache_de.md](../blob/WIP/data/de/0521-lamp-apache_de.md) |  |  |  | RC2 |  |  |
 | [0522-lamp-sql_de.md](../blob/WIP/data/de/0522-lamp-sql_de.md) |  |  |  | RC2 |  |  |
@@ -60,7 +61,6 @@ Wenn eine Datei bearbeitet wird, bitte den NIC eintragen.
 | [nbdboot_de.md](../blob/WIP/data/de/nbdboot_de.md) | OLD |  |  |  |  |  |
 | [nf-firm_de.md](../blob/WIP/data/de/nf-firm_de.md) | nicht mehr nötig |  |  |  |  |  |
 | [search_de.md](../blob/WIP/data/de/search_de.md) | OLD |  |  |  |  |  |
-| [ssh_de.md](../blob/WIP/data/de/ssh_de.md) | OLD |  |  |  |  | devil  |
 | [sys-admin-grub2_de.md](../blob/WIP/data/de/sys-admin-grub2_de.md) |  |  |  | RC2 |  |  |
 | [sys-admin-rdiff_de.md](../blob/WIP/data/de/sys-admin-rdiff_de.md) | OLD |  |  |  |  |  |
 | [sys-admin-rsync_de.md](../blob/WIP/data/de/sys-admin-rsync_de.md) | OLD |  |  |  |  |  |
