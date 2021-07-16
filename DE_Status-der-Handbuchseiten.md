@@ -16,7 +16,7 @@ Wenn eine Datei bearbeitet wird, bitte den NIC eintragen.
 | [0100-wel-quickstart_de.md](../blob/WIP/data/de/0100-wel-quickstart_de.md) |  |  |  |  | RC3 |  |
 | [0200-isos_de.md](../blob/WIP/data/de/0200-isos_de.md) |  |  |  |  | RC3 |  |
 | [0201-cd-content_de.md](../blob/WIP/data/de/0201-cd-content_de.md) |  |  |  |  | RC3 |  |
-| [0202-live-mode_de.md](../blob/WIP/data/de/0202-live-mode_de.md) |  |  |  |  | RC3 | towo |
+| [0202-live-mode_de.md](../blob/WIP/data/de/0202-live-mode_de.md) |  |  |  |  | RC3 |  |
 | [0204-cheatcodes_de.md](../blob/WIP/data/de/0204-cheatcodes_de.md) |  |  |  |  | RC3 |  |
 | [0206-cd-dl-burning_de.md](../blob/WIP/data/de/0206-cd-dl-burning_de.md) |  |  |  |  | RC3 |  |
 | [0207-cd-no-gui-burn_de.md](../blob/WIP/data/de/0207-cd-no-gui-burn_de.md) |  |  |  |  | RC3 |  |
@@ -34,7 +34,7 @@ Wenn eine Datei bearbeitet wird, bitte den NIC eintragen.
 | [0500-network_de.md](../blob/WIP/data/de/0500-network_de.md) |  |  |  |  | RC3 |  |
 | [0501-inet-nm-cli_de.md](../blob/WIP/data/de/0501-inet-nm-cli_de.md) |  |  |  |  | RC3 |  |
 | [0502-inet-iwd_de.md](../blob/WIP/data/de/0502-inet-iwd_de.md) |   |  |  |  | RC3 |  |
-| [0510-samba_de.md](../blob/WIP/data/de/0510-samba_de.md) | Kurzform |  |  |  |  | towo |
+| [0510-samba_de.md](../blob/WIP/data/de/0510-samba_de.md) | Kurzform |  |  |  | RC3 |  |
 | [0513-ssh_de.md](../blob/WIP/data/de/0513-ssh_de.md) |  |  |  |  | RC3 |   |
 | [0520-lamp-start_de.md](../blob/WIP/data/de/0520-lamp-start_de.md) |  |  |  |  | RC3 |  |
 | [0521-lamp-apache_de.md](../blob/WIP/data/de/0521-lamp-apache_de.md) |  |  |  | RC2 |  |  |
