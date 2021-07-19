@@ -9,7 +9,7 @@ Wenn eine Datei bearbeitet wird, bitte den NIC eintragen.
 
 | Dateiname | OLD | WIP | RC1 | RC2 | RC3 | daran arbeitet |
 |:--- | --- | --- | --- | --- | --- | --- |
-| [0000-welcome_de.md](../blob/WIP/data/de/0000-welcome_de.md) |  |  |  | RC2 |  |  |
+| [0000-welcome_de.md](../blob/WIP/data/de/0000-welcome_de.md) |  |  |  |  | RC3 |  |
 | [0001-credit_de.md](../blob/WIP/data/de/0001-credit_de.md) |  |  |  |  | RC3 |  |
 | [0002-release-notes_de.md](../blob/WIP/data/de/0002-release-notes_de.md) |  |  |  | | RC3 |  |
 | [0003-help_de.md](../blob/WIP/data/de/0003-help_de.md) |  |  |  |  | RC3 |  |
