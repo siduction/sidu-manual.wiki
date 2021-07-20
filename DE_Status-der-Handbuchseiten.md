@@ -39,7 +39,7 @@ Wenn eine Datei bearbeitet wird, bitte den NIC eintragen.
 | [0520-lamp-start_de.md](../blob/WIP/data/de/0520-lamp-start_de.md) |  |  |  |  | RC3 |  |
 | [0521-lamp-apache_de.md](../blob/WIP/data/de/0521-lamp-apache_de.md) |  |  |  |  | RC3 |  |
 | [0522-lamp-sql_de.md](../blob/WIP/data/de/0522-lamp-sql_de.md) |  |  |  |  | RC3 |  |
-| [0523-lamp-php_de.md](../blob/WIP/data/de/0523-lamp-php_de.md) |  |  |  | RC2 |  |  |
+| [0523-lamp-php_de.md](../blob/WIP/data/de/0523-lamp-php_de.md) |  |  |  |  | RC3 |  |
 | [0600-gpu_de.md](../blob/WIP/data/de/0600-gpu_de.md) |  |  |  |  | RC3 |  |
 | [0700-sys-admin_de.md](../blob/WIP/data/de/0700-sys-admin_de.md) |  |  |  |  | RC3 |  |
 | [0701-term-konsole_de.md](../blob/WIP/data/de/0701-term-konsole_de.md) |  |  |  |  | RC3 |  |
