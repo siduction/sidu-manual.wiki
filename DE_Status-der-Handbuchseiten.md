@@ -22,7 +22,6 @@ Wenn eine Datei bearbeitet wird, bitte den NIC eintragen.
 | [0207-cd-no-gui-burn_de.md](../blob/WIP/data/de/0207-cd-no-gui-burn_de.md) |  |  |  |  | RC3 |  |
 | [0300-install_de.md](../blob/WIP/data/de/0300-install_de.md) |  |  |  |  | RC3 |  |
 | [0301-hd-install_de.md](../blob/WIP/data/de/0301-hd-install_de.md) |  |  |  |  | RC3 |  |
-| [hd-install-crypt_de.md](../blob/WIP/data/de/hd-install-crypt_de.md) |  |  | RC1 |  |  |  |
 | [0303-hd-ins-opts-oos_de.md](../blob/WIP/data/de/0303-hd-ins-opts-oos_de.md) |  |  |  |  | RC3 |  |
 | [0310-part-size-examp_de.md](../blob/WIP/data/de/0310-part-size-examp_de.md) |  |  |  | RC2 |  |  |
 | [0311-part-uuid_de.md](../blob/WIP/data/de/0311-part-uuid_de.md) |  |  |  | RC2 |  |  |
@@ -56,6 +55,7 @@ Wenn eine Datei bearbeitet wird, bitte den NIC eintragen.
 | [0716-systemd-timer_de.md](../blob/WIP/data/de/0716-systemd-timer_de.md) |  |  |  |  | RC3 | |
 | [0717-systemd-journald_de.md](../blob/WIP/data/de/0717-systemd-journald_de.md) |  |  |  |  | RC3 | |
 | [bios-freedos_de.md](../blob/WIP/data/de/bios-freedos_de.md) |  |  |  | RC2 |  |  |
+| [hd-install-crypt_de.md](../blob/WIP/data/de/hd-install-crypt_de.md) |  |  | RC1 |  |  |  |
 | [hd-install-opts_de.md](../blob/WIP/data/de/hd-install-opts_de.md) |  |  | RC1 |  |  | towo |
 | [hd-install-vmopts_de.md](../blob/WIP/data/de/hd-install-vmopts_de.md) | OLD |  |  |  |  | devil |
 | [nbdboot_de.md](../blob/WIP/data/de/nbdboot_de.md) | OLD |  |  |  |  |  |
