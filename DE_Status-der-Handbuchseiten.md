@@ -1,6 +1,6 @@
 ## Status der Handbuchseiten
 
-Aktualisiert: 2021-05-27
+Aktualisiert: 2021-07-20
 
 Wenn eine Datei bearbeitet wird, bitte den NIC eintragen.
 
@@ -34,7 +34,7 @@ Wenn eine Datei bearbeitet wird, bitte den NIC eintragen.
 | [0500-network_de.md](../blob/WIP/data/de/0500-network_de.md) |  |  |  |  | RC3 |  |
 | [0501-inet-nm-cli_de.md](../blob/WIP/data/de/0501-inet-nm-cli_de.md) |  |  |  |  | RC3 |  |
 | [0502-inet-iwd_de.md](../blob/WIP/data/de/0502-inet-iwd_de.md) |   |  |  |  | RC3 |  |
-| [0510-samba_de.md](../blob/WIP/data/de/0510-samba_de.md)https://linuxnews.de/2021/07/devuan-4-0-alpha-basiert-auf-debian-11/ | Kurzform |  |  |  | RC3 |  |
+| [0510-samba_de.md](../blob/WIP/data/de/0510-samba_de.md) | Kurzform |  |  |  | RC3 |  |
 | [0513-ssh_de.md](../blob/WIP/data/de/0513-ssh_de.md) |  |  |  |  | RC3 |   |
 | [0520-lamp-start_de.md](../blob/WIP/data/de/0520-lamp-start_de.md) |  |  |  |  | RC3 |  |
 | [0521-lamp-apache_de.md](../blob/WIP/data/de/0521-lamp-apache_de.md) |  |  |  |  | RC3 |  |
