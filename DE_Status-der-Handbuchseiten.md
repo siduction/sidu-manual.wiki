@@ -23,7 +23,7 @@ Wenn eine Datei bearbeitet wird, bitte den NIC eintragen.
 | [0300-install_de.md](../blob/WIP/data/de/0300-install_de.md) |  |  |  |  | RC3 |  |
 | [0301-hd-install_de.md](../blob/WIP/data/de/0301-hd-install_de.md) |  |  |  |  | RC3 |  |
 | [0303-hd-ins-opts-oos_de.md](../blob/WIP/data/de/0303-hd-ins-opts-oos_de.md) |  |  |  |  | RC3 |  |
-| [0310-part-size-examp_de.md](../blob/WIP/data/de/0310-part-size-examp_de.md) |  |  |  | RC2 |  |  |
+| [0310-part-size-examp_de.md](../blob/WIP/data/de/0310-part-size-examp_de.md) |  |  |  |  | RC3 |  |
 | [0311-part-uuid_de.md](../blob/WIP/data/de/0311-part-uuid_de.md) |  |  |  | RC2 |  |  |
 | [0312-part-gparted_de.md](../blob/WIP/data/de/0312-part-gparted_de.md) |  |  |  | RC2 |  |  |
 | [0313-part-gdisk_de.md](../blob/WIP/data/de/0313-part-gdisk_de.md) |  |  |  | RC2 |  |  |
