@@ -27,7 +27,7 @@ Wenn eine Datei bearbeitet wird, bitte den NIC eintragen.
 | [0311-part-uuid_de.md](../blob/WIP/data/de/0311-part-uuid_de.md) |  |  |  |  | RC3 |  |
 | [0312-part-gparted_de.md](../blob/WIP/data/de/0312-part-gparted_de.md) |  |  |  |  | RC3 |  |
 | [0313-part-gdisk_de.md](../blob/WIP/data/de/0313-part-gdisk_de.md) |  |  |  |  | RC3 |  |
-| [0314-part-cfdisk_de.md](../blob/WIP/data/de/0314-part-cfdisk_de.md) |  |  |  | RC2 |  |  |
+| [0314-part-cfdisk_de.md](../blob/WIP/data/de/0314-part-cfdisk_de.md) |  |  |  |  | RC3 |  |
 | [0315-part-lvm_de.md](../blob/WIP/data/de/0315-part-lvm_de.md) |  |  |  | RC2 |  |  |
 | [0316-home-move_de.md](../blob/WIP/data/de/0316-home-move_de.md) |  |  |  |  | RC3 |  |
 | [0500-network_de.md](../blob/WIP/data/de/0500-network_de.md) |  |  |  |  | RC3 |  |
