@@ -56,7 +56,7 @@ Wenn eine Datei bearbeitet wird, bitte den NIC eintragen.
 | [0717-systemd-journald_de.md](../blob/WIP/data/de/0717-systemd-journald_de.md) |  |  |  |  | RC3 | |
 | [bios-freedos_de.md](../blob/WIP/data/de/bios-freedos_de.md) |  |  |  | RC2 |  |  |
 | [hd-install-crypt_de.md](../blob/WIP/data/de/hd-install-crypt_de.md) |  |  | RC1 |  |  |  |
-| [hd-install-opts_de.md](../blob/WIP/data/de/hd-install-opts_de.md) |  |  | RC1 |  |  | towo |
+| [hd-install-opts_de.md](../blob/WIP/data/de/hd-install-opts_de.md) |  |  |  |  | RC3 |  |
 | [hd-install-vmopts_de.md](../blob/WIP/data/de/hd-install-vmopts_de.md) | OLD |  |  |  |  | devil |
 | [nbdboot_de.md](../blob/WIP/data/de/nbdboot_de.md) | OLD |  |  |  |  |  |
 | [nf-firm_de.md](../blob/WIP/data/de/nf-firm_de.md) | nicht mehr nötig |  |  |  |  |  |
