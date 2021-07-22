@@ -44,7 +44,7 @@ Wenn eine Datei bearbeitet wird, bitte den NIC eintragen.
 | [0701-term-konsole_de.md](../blob/WIP/data/de/0701-term-konsole_de.md) |  |  |  |  | RC3 |  |
 | [0702-sys-admin-gen_de.md](../blob/WIP/data/de/0702-sys-admin-gen_de.md) |  |  |  |  | RC3 |  |
 | [0705-sys-admin-apt_de.md](../blob/WIP/data/de/0705-sys-admin-apt_de.md) |  |  |  | | RC3  |  |
-| [0706-sys-admin-apt-localmirr_de.md](../blob/WIP/data/de/0706-sys-admin-apt-localmirr_de.md) |  |  |  | RC2 |  |  |
+| [0706-sys-admin-apt-localmirr_de.md](../blob/WIP/data/de/0706-sys-admin-apt-localmirr_de.md) |  |  |  |  | RC3 |  |
 | [0707-sys-admin-kern-upg_de.md](../blob/WIP/data/de/0707-sys-admin-kern-upg_de.md) |  |  |  |  | RC3 |  |
 | [0710-systemd-start_de.md](../blob/WIP/data/de/0710-systemd-start_de.md) |  |  |  |  | RC3 | | 
 | [0711-systemd-unit-datei_de.md](../blob/WIP/data/de/0711-systemd-unit-datei_de.md) |  |  |  |  | RC3 | |
@@ -54,10 +54,10 @@ Wenn eine Datei bearbeitet wird, bitte den NIC eintragen.
 | [0715-systemd-path_de.md](../blob/WIP/data/de/0715-systemd-path_de.md) |  |  |  |  | RC3  | |
 | [0716-systemd-timer_de.md](../blob/WIP/data/de/0716-systemd-timer_de.md) |  |  |  |  | RC3 | |
 | [0717-systemd-journald_de.md](../blob/WIP/data/de/0717-systemd-journald_de.md) |  |  |  |  | RC3 | |
-| [bios-freedos_de.md](../blob/WIP/data/de/bios-freedos_de.md) |  |  |  | RC2 |  |  |
+| [bios-freedos_de.md](../blob/WIP/data/de/bios-freedos_de.md) |  | OLD |  |  |  |  |
 | [hd-install-crypt_de.md](../blob/WIP/data/de/hd-install-crypt_de.md) |  |  | RC1 |  |  |  |
 | [hd-install-opts_de.md](../blob/WIP/data/de/hd-install-opts_de.md) |  |  |  |  | RC3 |  |
-| [hd-install-vmopts_de.md](../blob/WIP/data/de/hd-install-vmopts_de.md) | OLD |  |  |  |  | devil |
+| [hd-install-vmopts_de.md](../blob/WIP/data/de/hd-install-vmopts_de.md) | OLD |  |  |  |  | |
 | [nbdboot_de.md](../blob/WIP/data/de/nbdboot_de.md) | OLD |  |  |  |  |  |
 | [nf-firm_de.md](../blob/WIP/data/de/nf-firm_de.md) | nicht mehr nötig |  |  |  |  |  |
 | [search_de.md](../blob/WIP/data/de/search_de.md) | OLD |  |  |  |  |  |
