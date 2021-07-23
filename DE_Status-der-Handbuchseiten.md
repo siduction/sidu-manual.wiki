@@ -61,7 +61,7 @@ Wenn eine Datei bearbeitet wird, bitte den NIC eintragen.
 | [nbdboot_de.md](../blob/WIP/data/de/nbdboot_de.md) | OLD |  |  |  |  |  |
 | [nf-firm_de.md](../blob/WIP/data/de/nf-firm_de.md) | nicht mehr nötig |  |  |  |  |  |
 | [search_de.md](../blob/WIP/data/de/search_de.md) | OLD |  |  |  |  |  |
-| [sys-admin-grub2_de.md](../blob/WIP/data/de/sys-admin-grub2_de.md) |  |  |  |  | RC3 |  |
+| [sys-admin-grub2_de.md](../blob/WIP/data/de/sys-admin-grub2_de.md) |  |  | RC1 |  |  |  |
 | [sys-admin-rdiff_de.md](../blob/WIP/data/de/sys-admin-rdiff_de.md) | OLD |  |  |  |  |  |
 | [sys-admin-rsync_de.md](../blob/WIP/data/de/sys-admin-rsync_de.md) | OLD |  |  |  |  |  |
 | [tor-privoxy_de.md](../blob/WIP/data/de/tor-privoxy_de.md) | OLD |  |  |  |  |  |
