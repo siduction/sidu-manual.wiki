@@ -1,6 +1,6 @@
 ## Status of the manual pages
 
-### At the moment, ass of mid-July 2021, the German translation work is done, and we will start the EN part. If you want to help,please talk to us at the IRC on oftc (irc.oftc.net #siduction or #siduction-de) before diving in!
+### At the moment, as of mid-July 2021, the German translation work is done, and we will start the EN part. If you want to help, please talk to us at the IRC on oftc (irc.oftc.net #siduction or #siduction-de) before diving in!
 
 Updated: 2021-07-24
 
