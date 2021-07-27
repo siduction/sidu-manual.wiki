@@ -7,7 +7,7 @@ Wir verwenden die Stufen RC1 - RC3.
     * Inhalte aktualisiert, veraltete entfernt, neue hinzugefügt, Reihenfolge ggf. angepasst.
     * Externe Links geprüft und aktualisiert.
     * Interne Links auf "datei_de.md" aktualisiert (keine Verwendung von "\_OLD\_" oder "\_WIP\_"). Das ist zum testen wichtig. Sie werden bei der Veröffentlichung mittels Script auf ".html" umgestellt.
-    * Layout bearbeiten. Überschriftenhirarchie, Verwendung der drei inline span-Bereiche, Inhaltsverzeichnis, Listen, Tabellen, horizontale Linien z. B. um Kapitel abzutrennen.
+    * Layout bearbeiten. Titel, Überschriftenhirarchie, Verwendung der drei inline span-Bereiche, Inhaltsverzeichnis, Listen, Tabellen.
 * **RC2:**  
 Der Status wird erreicht wenn die nachfolgenden Punkte erfolgreich durchlaufen wurden. Bei Verbesserungsbedarf im "INFOBEREICH FÜR DIE AUTOREN" einen entsprechenden Vermerk mit Datum eintragen und in RC1 belassen.
     * Inhalte durch eine sachkundige Person prüfen.
@@ -19,4 +19,4 @@ Dies ist der unmittelbare Veröffentlichungskandidat. Fehler entweder sofort ber
     * Abschließend Layout, Rechtschreibung und alle Links prüfen.
 
 ## Sonstiges  
-Der spezielle CSS-Code für die Warnungen, code- und span-Bereiche ist auf github nicht verfügbar. Der Test des Layout sollte daher lokal auf dem eigenen PC mit den in [DE_Home](https://github.com/siduction/sidu-manual/wiki/DE_Home) beschriebenen Einstellungen erfolgen. 
+Der spezielle CSS-Code für code- und span-Bereiche ist auf github nicht verfügbar. Der Test des Layout sollte daher lokal auf dem eigenen PC mit den in [DE_Home](https://github.com/siduction/sidu-manual/wiki/DE_Home) beschriebenen Einstellungen erfolgen. 
