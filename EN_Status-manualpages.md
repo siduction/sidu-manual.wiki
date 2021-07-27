@@ -2,7 +2,7 @@
 
 ### At the moment, as of mid-July 2021, the German translation work is done, and we will start the EN part. If you want to help, please talk to us at the IRC on oftc (irc.oftc.net #siduction or #siduction-de) before diving in!
 
-Updated: 2021-07-24
+Updated: 2021-07-27
 
 ---
 
@@ -28,6 +28,7 @@ If a file is being edited, please enter the NIC.
 | [hd-install-vmopts_de.md](../blob/WIP/data/de_md/hd-install-vmopts_de.md) | OLD |  |  |  |  |  |
 | [help_de.md](../blob/WIP/data/de_md/help_de.md) |  |  |  |  | RC3 |  |
 | [home-move_de.md](../blob/WIP/data/de_md/home-move_de.md) |  |  |  | RC2 |  |  |
+| [hw-dev-mon_de.md](../blob/WIP/data/de/hw-dev-mon_de.md) | still OLD |  |  |  |  |  |
 | [inet-iwd_de.md](../blob/WIP/data/de_md/inet-iwd_de.md) |   |  |  |  | RC3 |  |
 | [inet-nm-cli_de.md](../blob/WIP/data/de_md/inet-nm-cli_de.md) |  |  |  | RC2 |  |  |
 | [inet-wpa_de.md](../blob/WIP/data/de_md/inet-wpa_de.md) | OLD |  |  |  |  |  |

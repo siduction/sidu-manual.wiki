@@ -1,6 +1,6 @@
 ## Status der Handbuchseiten
 
-Aktualisiert: 2021-07-23
+Aktualisiert: 2021-07-27
 
 Wenn eine Datei bearbeitet wird, bitte den NIC eintragen.
 
@@ -58,6 +58,7 @@ Wenn eine Datei bearbeitet wird, bitte den NIC eintragen.
 | [bios-freedos_de.md](../blob/WIP/data/de/bios-freedos_de.md) | OLD  |  |  |  |  |  |
 | [hd-install-crypt_de.md](../blob/WIP/data/de/hd-install-crypt_de.md) |  |  | RC1 |  |  |  |
 | [hd-install-vmopts_de.md](../blob/WIP/data/de/hd-install-vmopts_de.md) | OLD |  |  |  |  | |
+| [hw-dev-mon_de.md](../blob/WIP/data/de/hw-dev-mon_de.md) | noch OLD |  |  |  |  |  |
 | [nbdboot_de.md](../blob/WIP/data/de/nbdboot_de.md) | OLD |  |  |  |  |  |
 | [nf-firm_de.md](../blob/WIP/data/de/nf-firm_de.md) | nicht mehr nötig |  |  |  |  |  |
 | [search_de.md](../blob/WIP/data/de/search_de.md) | OLD |  |  |  |  |  |
