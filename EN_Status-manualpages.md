@@ -37,8 +37,8 @@ If a file is being edited, please enter the NIC.
 | [0316-home-move_en.md](../blob/WIP/data/en/0316-home-move_en.md) | RC1 |  |  |  |
 | [0500-network_en.md](../blob/WIP/data/en/0500-network_en.md) | RC1 |  |  |  |
 | [0501-inet-nm-cli_en.md](../blob/WIP/data/en/0501-inet-nm-cli_en.md) | RC1 |  |  |  |
-| [0502-inet-iwd_en.md](../blob/WIP/data/en/0502-inet-iwd_en.md) |   | RC1 |  |  |
-| [0510-samba_en.md](../blob/WIP/data/en/0510-samba_en.md) | Kurzform | RC1 |  |  |
+| [0502-inet-iwd_en.md](../blob/WIP/data/en/0502-inet-iwd_en.md) | RC1  |  |  |  |
+| [0510-samba_en.md](../blob/WIP/data/en/0510-samba_en.md) | RC1 |  |  |  |
 | [0513-ssh_en.md](../blob/WIP/data/en/0513-ssh_en.md) | RC1 |  |  |   |
 | [0520-lamp-start_en.md](../blob/WIP/data/en/0520-lamp-start_en.md) | RC1 |  |  |  |
 | [0521-lamp-apache_en.md](../blob/WIP/data/en/0521-lamp-apache_en.md) | RC1 |  |  |  |
