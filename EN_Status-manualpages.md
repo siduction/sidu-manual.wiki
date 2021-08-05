@@ -16,7 +16,6 @@ If a file is being edited, please enter the NIC.
 |:--- | --- | --- | --- | --- | --- | --- |
 | [0000-welcome_en.md](../blob/WIP/data/en/0000-welcome_en.md) |  |  |  |  | RC3 |  |
 | [0001-credit_en.md](../blob/WIP/data/en/0001-credit_en.md) |  |  |  |  | RC3 |  |
-| [0002-release-notes_en.md](../blob/WIP/data/en/0002-release-notes_en.md) |  |  |  | | RC3 |  |
 | [0003-help_en.md](../blob/WIP/data/en/0003-help_en.md) |  |  |  |  | RC3 |  |
 | [0100-wel-quickstart_en.md](../blob/WIP/data/en/0100-wel-quickstart_en.md) |  |  |  |  | RC3 |  |
 | [0200-isos_en.md](../blob/WIP/data/en/0200-isos_en.md) |  |  |  |  | RC3 |  |

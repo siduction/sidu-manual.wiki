@@ -11,7 +11,6 @@ Wenn eine Datei bearbeitet wird, bitte den NIC eintragen.
 |:--- | --- | --- | --- | --- | --- | --- |
 | [0000-welcome_de.md](../blob/WIP/data/de/0000-welcome_de.md) |  |  |  |  | RC3 |  |
 | [0001-credit_de.md](../blob/WIP/data/de/0001-credit_de.md) |  |  |  |  | RC3 |  |
-| [0002-release-notes_de.md](../blob/WIP/data/de/0002-release-notes_de.md) |  |  |  | | RC3 |  |
 | [0003-help_de.md](../blob/WIP/data/de/0003-help_de.md) |  |  |  |  | RC3 |  |
 | [0100-wel-quickstart_de.md](../blob/WIP/data/de/0100-wel-quickstart_de.md) |  |  |  |  | RC3 |  |
 | [0200-isos_de.md](../blob/WIP/data/de/0200-isos_de.md) |  |  |  |  | RC3 |  |
