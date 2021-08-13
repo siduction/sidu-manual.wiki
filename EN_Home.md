@@ -1,180 +1,159 @@
 # Welcome to the sidu-manual wiki!
 
-"files.md" should be marked as **"files_WIP_.md "** (Work In Progress) as long as they are being edited!
+We have the branch "WIP". Please work on the manual only in it.   
+If you prefer to work online, use the [list of pages to work on](https://github.com/siduction/sidu-manual/wiki/EN_Status-manualpages) and click on a file.
 
-(Alternatively, you could create a **branch WIP** and work in that, merging with the **master branch** every now and then).
+**We need someone who can translate this document!**
 
-19.08.2020, updated 3.12.2020:  
-We have the branch "WIP". Please only work on the manual in it. As long as there is no md file with status "RC1" or higher, the original html files remain.
+## Notes for authors
 
-Please observe the following file naming convention:
-+ **"file_OLD_en.htm "** -> Original (old) files of the manual.
-+ **"file_OLD_en.md "** -> Files converted from html but not yet edited.
-+ **"file_WIP_en.md "** -> Files that are edited.
-+ **"file_en.md "** -> Files whose content has been updated. At least "RC1". As of this status, the "file_OLD_en.html" is removed. 
-+ **"file_en.htm "** -> Files that were created from "file_en.md" using pandoc. See in the wiki: *howto: pandoc for ".md" to ".htm "*.
+of the MarkDown documents within the siduction manual.
 
-End 19.08.2020, updated 3.12.2020
-
-[ List of pages to be edited](https://github.com/siduction/sidu-manual/wiki/EN_Status-manualpages)
-
-### Notes for authors of MarkDown documents within the siduction manual
-#### The script "html2md.pl" written by me is located in the git-repo of the manual in the folder /sidu/development .
-During the conversion of the German manual pages to md, some peculiarities occurred that should certainly be of interest to authors.
-
-I followed the [GitHub Flavored Markdown Spec](https://github.github.com/gfm/) and tested the result with the **Markdown Viewer Webext** plug-in for Firefox.  
-I used the following settings:  
+I followed the [GitHub Flavored Markdown Spec](https://github.github.com/gfm/) and tested the result with the **Markdown Viewer Webext** plugin for Firefox. The settings used are in the file [/development/css_FF_Plugin_Markdown-Viewer-Webext](https://github.com/siduction/sidu-manual/blob/WIP/development/css_FF_Plugin_Markdown-Viewer-Webext).  
+The plugin settings are:  
 markdown "github"  
-code style "default  
-and the additional css code
+code style "default"
 
-~~~ css
-code {
-    display: block;
-    background-color: #E8E8E8;
-    padding: 0.5em;
-}
-p code, li code {
-    display: inline;
-    colour: #C00;
-    padding: 0.15em;
-}
-hr {
-    height: 0.2em;
-    background-color: darkgrey;
-    border: 0;
-    margin-bottom: 2em;
-}
-warning {
-    display: block;
-    background-color: yellow;
-    line-height: 1.3em;
-    font-size: 1em;
-    padding: 10px;
-}
-~~~
+## File names
 
-Here is a brief overview.
+The file names of the new manual start with a four-digit number followed by a hyphen.  
+The first two digits assign the file to the main group, e.g. "03XX-" for the main group "Installation".  
+Digits three and four rank the file within the main group.  
+Gaps in the sequence of digits are harmless for the generation of the .html files and the PDF and are useful for files that may be added in the future.
 
------
-#### Highlighted text
+Files with the same name without a preceding four-digit number are used to improve and update previously published chapters.  
+Other files without a preceding four-digit number are for chapters that will be added to the manual in the future.
 
-Annotation:  
-No parsing by MarkDown takes place within these areas. The additional text markings *, **, ` and ~~ have no effect on the text, but are displayed literal.
+## Overview MD code
 
-The **inline span-areas** are marked with  
-Backtick \` `(normal text)`,  
-asterisk and backtick \*\` *`(italic text)`*  
-double asterisk and backtick \*\*\` **`(bold text)`**  
-are displayed before and in reverse order after the text to be marked and without spaces.
-~~~
-Example:
-**`(bold text)`**
-~~~
+### Title
 
-The following standardisations have been made:
+Every .md file needs a title in the first line in the notation **`% My Title`**. The text of the title may be different from the first title used in the document. It is necessary for the creation of the .html files and will be displayed in the title line or tab in the web browser.
 
-`<span class="highlight-1">` (formerly green text).  
-`<span class="highlight-3">` (formerly magenta text, similar to visited links)  
-`<span class="highlight-4">` (formerly brown text)  
-`<span class="highlight-5">` (formerly light blue text)  
-Conversion to `pattern text` (inline area, light grey background, text red)
+### Headings
 
-`<span class="highlight-2">` (formerly red text)  
-Conversion to **`Sample text`** (inline area, light grey background, text red and bold)
++ Heading classes:  
+  + **#**  
+    Use only for main groups and only once in the first file of the main group.  
+    Main groups are for example: "Installation", "System Administration" or "Network".  
+  + **##** and **##**  
+    Default in .md files.  
+  + **####**  
+    Rare to not encountered in .md files.  
+    These headings are integrated by pandoc (LaTex) as bold text in the first line of the following paragraph. This leads to unexpected and undesired effects especially with following lists or tables. Most of the time a line with bold text makes more sense.  
++ Special characters  
+  Allowed are the **space**, the **dot** and the **hyphen** or the minus sign.  
+  Prohibited are these, and many more characters, because linking to headings with these characters is not possible:  
+  
+  ~~~
+  , ; : ! ? ^ " ' ` ' " " § $ % & / \  
+  ( ) { } [ ] + * ~ # | < > " " &#8482 &gth;
+  ~~~
+  
++ headings unique, concise and short  
+  + Headings that may be linked to must be unique.  
+  + Headings should be short.  
++ Use headings sparingly.  
+  + Please use headings sparingly.  
+    A headline, then a paragraph of two or three lines, then another headline is nonsense.
 
----
+### Link to headings
 
-#### Qellcode, highlighted paragraphs
+If you want to link to manual internal pages, **the link **always** has to contain an anchor (#name-of-heading).
 
-In HTML: `<pre>` and `<code>`
++ Correct spelling of the link  
+  The file name is always followed by the hash "#" and the target heading (jump address or anchor).  
+  Complete lower case applies and spaces are to be replaced by "-".  
+  The following example refers to the heading "### Copyright legal and license information" in the .md document "0000-welcome_en.md".
+  
+  ~~~
+  [See Copyright](0000-welcome_en.md#copyright-rights--and-license-notices).
+  ~~~
 
-Remark:  
-No parsing by MarkDown takes place within these areas either. The additional text markings *, **, ` and ~~ have no effect on the text, but are displayed literal. The same applies to the characters <, > and &. The notation \&gt; etc. is not necessary!
++ headline lists  
+  The files [en-headline-by-file](https://github.com/siduction/sidu-manual/blob/WIP/development/en-headline-by-file) and [en-headline-by-text](https://github.com/siduction/sidu-manual/blob/WIP/development/en-headline-by-text) support you when linking to manual internal pages.
 
-In the lines before and after the block, place three tildes at the beginning of each line "~~~". This has two important advantages over indenting by four spaces.
+### Highlighted text
 
-1. syntax highlighting can be realised by specifying the dialect after the first tildes.  
-e.g.: ~~~ bash
+No parsing by MarkDown takes place within these areas. The additional text markups **\***, **\*\***, **\`** and **\~~** have no effect on the text and are represented literal, just like coded characters **`&gth;`**.
 
-    ~~~ bash
-    user1@pc1:~$ $TEXT=something
-    user1@pc1:~$ print "\t$TEXT\n"
-        something
-    ~~~
++ **inline areas** are indicated with  
+  Backtick \` `(normal text)`,  
+  asterisk and backtick \*\` *`(italic text)`*  
+  double asterisk and backtick \*\*\` **`(bold text)`**  
+  are displayed before and in reverse order after the text to be marked and without spaces.
+  
+  ~~~
+  Example:
+  **`(bold text)`**
+  ~~~
 
-2. indentation within lists is the same for code blocks and text when using the tildes. If only space indentation is used for both functions, the overview and thus the readability is completely lost from the second level at the latest.
-
-    In the example below, the indentations for both levels and functions are identical. Source code and screen display are the same except for the tildes that are not visible on the screen.
-* Text
-* ~~~
-    Code_Block
-    ~~~
++ **paragraphs, Qellcode**.  
+  Insert a blank line before and after each block. The first and the last line consists of three tildes "\~~~". This has two important advantages over indenting by four spaces.  
+  + Syntax highlighting can be realized by specifying the dialect after the first tildes. e.g.: \~\~sh  
+  + Indentation within lists is the same for code blocks and text when using the tildes. If only space indentation is used for both functions, at the latest from the second level the overview and thus the readability is completely lost.  
+    In the example below (with tildes), the indentations for both levels and functions are identical. Source code and screen display are the same except for the tildes which are not visible on the screen.  
+    
     * Text
 
-    * ~~~
-        Code_Block_2
-        ~~~
-* Text
-* Text
+      ~~~     
+      Code_Block  
+      ~~~  
 
----
-This is what the md code looks like:
+      * Text  
+
+        ~~~  
+        Code_Block_2  
+        ~~~  
+
+    This is what the md code looks like:
 
 ~~~
-* Text
-* ~~~
-    Code_Block
-    ~~~
     * Text
 
-    * ~~~
+      ~~~
+      Code_Block
+      ~~~
+
+      * Text
+
+        ~~~
         Code_Block_2
         ~~~
-* Text
-* Text
 ~~~
 
------
+### Warnings
 
-#### Warnings
+For particularly important notes, quote the lines: "> "  
+This creates a quote (an indent with a gray vertical bar and grayed-out font) in MD, and a color-coded block element with padding in PDF and .html documents.
 
-Use `<warning>` as HTML tag for particularly important notes!  
-This creates a block element with a yellow background and padding.  
-For the title as a one-liner within the md emphasis bold `**` and for the content the HTML tag each on a separate line.
++ **Line breaks** within warnings:  
+    Lines **must** end with **two spaces**!  
+    Example:
+    
+    > **caution.  
+    > All data will be lost!
 
-**<warning>Caution:</warning>**
-<warning>
-This will cause all data to be lost!
-</warning>
+    This is how the Qulltext looks like:
+    
+    ~~~
+    > **Attention  
+    > All data will be lost!
+    ~~~
 
-This is what the Qulltext looks like:
-~~~
-<warning>**caution**</warning>
-<warning>
-This will cause all data to be lost!
-</warning>
-~~~
+### Footer in the new files
 
------
-#### Anchors
-
-when creating .htm files with pandoc (with table of contents), anchors are created for all headings.  
-Following the pattern:
+The last line of the .md files contains the editing note in HTML notation:
 
 ~~~
-<h2 id="the-heading">The heading</h2>.
+<div id="rev">Last edited: 2021-05-04</div>
 ~~~
 
-The links in the .md files are then to be included accordingly.
+It is right-aligned, scaled down and grayed out in .md files (local in FF only) and .html files.
 
-~~`<div class="divider" id="pkill"></div>`~~
-~~and~~
-~~`<a name="paragraph_3">` (This is obsolete since HTML5)~~
+### Tables, lists , link, other.
 
-~~The link to an anchor is possible in md without any problems, the anchor itself only in HTML!~~
-~~This means that the anchors must be retained in the md document or written in HTML format during conversion.~~
+Everything else follows [GitHub Flavored Markdown Spec](https://github.github.com/gfm/), but with one exception.  
+**Do not use horizontal lines**.
 
-----
-
-Status 2020-12-04, Author: akli, 2021-24-03 translated: hhl, reviewed 2021-24-03. devil
+As of 2021-08-13, Author: akli

@@ -21,6 +21,9 @@ Die ersten zwei Ziffern ordnen die Datei der Hauptgruppe zu, z.B. "03XX-" für d
 Ziffer drei und vier reiht die Datei innerhalb der Hauptgruppe ein.  
 Lücken in der Ziffernfolge sind für die Erzeugung der .html-Dateien und des PDF unschädlich und für eventuell zukünftig hinzukommende Dateien sinnvoll.
 
+Gleichnamige Dateien ohne vorangestellte vierstellige Ziffer dienen der Verbesserung und Aktualisierung bereits veröffentlichter Kapitel.  
+Andere Dateien ohne vorangestellte vierstellige Ziffer betreffen Kapitel, die in Zukunft in das Handbuch eingehen.
+
 ## Überblick MD-Code
 
 ### Titel
@@ -59,9 +62,9 @@ Jede .md-Datei benötigt in der ersten Zeile einen Titel in der Notation **`% Me
 Soll auf Handbuch interne Seiten verlinkt werden, **muss** der Link **immer** einen Anker (#name-der-überschrift) enthalten.
 
 + Richtige Schreibweise des Link  
-  Nach dem Dateinamen folgt immer die Raute "#" und die Zielüberschrift (Sprungadresse bzw. Anker).    
-  Es gilt vollständige Kleinschreibung und Leerzeichen sind durch "-" zu ersetzen.
-  Die Schreibweise bezieht sich auf die Überschrift "### Copyright Rechts- und Lizenzhinweise" im .md-Dokument "0000-welcome_de.md".
+  Nach dem Dateinamen folgt immer die Raute "#" und die Zielüberschrift (Sprungadresse bzw. Anker).  
+  Es gilt vollständige Kleinschreibung und Leerzeichen sind durch "-" zu ersetzen.  
+  Das folgende Beispiel bezieht sich auf die Überschrift "### Copyright Rechts- und Lizenzhinweise" im .md-Dokument "0000-welcome_de.md".
   
   ~~~
   [Siehe Copyright](0000-welcome_de.md#copyright-rechts--und-lizenzhinweise)
@@ -72,13 +75,14 @@ Soll auf Handbuch interne Seiten verlinkt werden, **muss** der Link **immer** ei
 
 ### Hervorgehobener Text
 
-Innerhalb dieser Bereiche findet kein parsen durch MarkDown statt. Die zusätzlichen Textauszeichnungen **\***, **\*\***, **\`** und **\~~** haben keine Wirkung auf den Text und codierte Zeichen **`&gth;`** werden literal dargestellt.
+Innerhalb dieser Bereiche findet kein parsen durch MarkDown statt. Die zusätzlichen Textauszeichnungen **\***, **\*\***, **\`** und **\~~** haben keine Wirkung auf den Text und werden, ebenso wie codierte Zeichen **`&gth;`**, literal dargestellt.
 
 + **inline Bereiche** werden mit  
   Backtick \` `(normaler Text)`,  
   Asterisk und Backtick \*\` *`(kursiver Text)`*  
   doppeltem Asterisk und Backtick \*\*\` **`(fetter Text)`**  
   vor und in umgedrehter Reihenfolge hinter dem zu markierenden Text  und ohne Leerzeichen dargestellt.
+  
   ~~~
   Beispiel:
   **`(fetter Text)`**
@@ -131,6 +135,7 @@ Das erzeugt in MD ein Zitat (einen Einzug mit grauem, senkrechten Balken und aus
     > Damit gehen alle Daten verloren!
 
     So sieht der Qulltext aus:
+    
     ~~~
     > **Achtung**  
     > Damit gehen alle Daten verloren!
@@ -151,5 +156,5 @@ Er wird in .md-Dateien (nur lokal im FF) und .html-Dateien rechtsbündig, verkle
 Alles weitere richtet sich nach [GitHub Flavored Markdown Spec](https://github.github.com/gfm/), allerdings mit einer Ausnahme.  
 **Keine horizontalen Linen** verwenden.
 
-Stand 2021-05-11, Autor: akli
+Stand 2021-08-13, Autor: akli
 
