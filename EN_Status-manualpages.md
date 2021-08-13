@@ -27,8 +27,8 @@ If a file is being edited, please enter the NIC.
 ---
 
 | filename | DE | RC1 | RC2 | RC3 | working on |
-|:--- | --- | --- | --- | --- |
-| [0000-welcome_en.md](../blob/WIP/data/en/0000-welcome_en.md) | DE | RC1 |  |  | hhl |
+|:--- | --- | --- | --- | --- | --- |
+| [0000-welcome_en.md](../blob/WIP/data/en/0000-welcome_en.md) |  | RC1 |  |  | hhl |
 | [0001-credit_en.md](../blob/WIP/data/en/0001-credit_en.md) | DE |  |  |  |  |
 | [0003-help_en.md](../blob/WIP/data/en/0003-help_en.md) | DE |  |  |  |  |
 | [0100-wel-quickstart_en.md](../blob/WIP/data/en/0100-wel-quickstart_en.md) | DE |  |  |  |  |
@@ -51,7 +51,7 @@ If a file is being edited, please enter the NIC.
 | [0316-home-move_en.md](../blob/WIP/data/en/0316-home-move_en.md) | DE |  |  |  |  |
 | [0500-network_en.md](../blob/WIP/data/en/0500-network_en.md) | DE |  |  |  |  |
 | [0501-inet-nm-cli_en.md](../blob/WIP/data/en/0501-inet-nm-cli_en.md) | DE |  |  |  |  |
-| [0502-inet-iwd_en.md](../blob/WIP/data/en/0502-inet-iwd_en.md) | RC1  |  |  |  |
+| [0502-inet-iwd_en.md](../blob/WIP/data/en/0502-inet-iwd_en.md) |   | RC1 |  |  |
 | [0510-samba_en.md](../blob/WIP/data/en/0510-samba_en.md) | DE |  |  |  |  |
 | [0513-ssh_en.md](../blob/WIP/data/en/0513-ssh_en.md) | DE |  |  |  |   |
 | [0520-lamp-start_en.md](../blob/WIP/data/en/0520-lamp-start_en.md) | DE |  |  |  |  |
