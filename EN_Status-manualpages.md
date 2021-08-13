@@ -75,4 +75,4 @@ If a file is being edited, please enter the NIC.
 | [0717-systemd-journald_en.md](../blob/WIP/data/en/0717-systemd-journald_en.md) | DE |  |  |  |  |
 
 ---
-Status Author: akli, 2021-24-03 translated: hhl, 2021-25-03 review: devil
+Status Author: akli, 2021-13-08
