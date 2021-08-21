@@ -18,7 +18,7 @@ At the moment, as of mid-July 2021, the German translation work is done, and we 
 ## Other  
 The special CSS code for the warnings, code and span areas is not available on github. The test of the layout should therefore be done locally on your own PC with the settings described in the readme. 
 
-Updated: 2021-08-14
+Updated: 2021-08-21
 
 ---
 
@@ -62,8 +62,8 @@ If a file is being edited, please enter the NIC.
 | [0700-sys-admin_en.md](../blob/WIP/data/en/0700-sys-admin_en.md) |  | RC1 |  |  |  |
 | [0701-term-konsole_en.md](../blob/WIP/data/en/0701-term-konsole_en.md) |  | RC1 |  |  |  |
 | [0702-sys-admin-gen_en.md](../blob/WIP/data/en/0702-sys-admin-gen_en.md) |  | RC1 |  |  |  |
-| [0705-sys-admin-apt_en.md](../blob/WIP/data/en/0705-sys-admin-apt_en.md) |  | RC1 |  |   |  |
-| [0706-sys-admin-apt-localmirr_en.md](../blob/WIP/data/en/0706-sys-admin-apt-localmirr_en.md) |  | RC1 |  |  |  |
+| [0705-sys-admin-apt_en.md](../blob/WIP/data/en/0705-sys-admin-apt_en.md) |  | RC1 |  |   | akli |
+| [0706-sys-admin-apt-localmirr_en.md](../blob/WIP/data/en/0706-sys-admin-apt-localmirr_en.md) |  | RC1 |  |  | akli |
 | [0707-sys-admin-kern-upg_en.md](../blob/WIP/data/en/0707-sys-admin-kern-upg_en.md) |  | RC1 |  |  |  |
 | [0710-systemd-start_en.md](../blob/WIP/data/en/0710-systemd-start_en.md) |  | RC1 |  |  | | 
 | [0711-systemd-unit-datei_en.md](../blob/WIP/data/en/0711-systemd-unit-datei_en.md) |  | RC1 |  |  |  |
