@@ -11,14 +11,15 @@ At the moment, as of mid-July 2021, the German translation work is done, and we 
 * **RC1:**  
     * Translation made with a program.
 * **RC2:**  
-    * Finally, check layout, spelling and all links.
+    * In progress. Some changes done. Please note the file header  
+      Finally, check layout, spelling and all links.  
 * **RC3:**  
     * Ready for publication after review by other person.
 
 ## Other  
 The special CSS code for the warnings, code and span areas is not available on github. The test of the layout should therefore be done locally on your own PC with the settings described in the readme. 
 
-Updated: 2021-08-21
+Updated: 2021/22/08
 
 ---
 
@@ -44,9 +45,9 @@ If a file is being edited, please enter the NIC.
 | [0303-hd-ins-opts-oos_en.md](../blob/WIP/data/en/0303-hd-ins-opts-oos_en.md) |  | RC1 |  |  |  |
 | [0310-part-size-examp_en.md](../blob/WIP/data/en/0310-part-size-examp_en.md) |  | RC1 |  |  |  |
 | [0311-part-uuid_en.md](../blob/WIP/data/en/0311-part-uuid_en.md) |  | RC1 |  |  |  |
-| [0312-part-gparted_en.md](../blob/WIP/data/en/0312-part-gparted_en.md) |  | RC1 |  |  |  |
-| [0313-part-gdisk_en.md](../blob/WIP/data/en/0313-part-gdisk_en.md) |  | RC1 |  |  |  |
-| [0314-part-cfdisk_en.md](../blob/WIP/data/en/0314-part-cfdisk_en.md) |  | RC1 |  |  |  |
+| [0312-part-gparted_en.md](../blob/WIP/data/en/0312-part-gparted_en.md) |  |  | RC2 |  |  |
+| [0313-part-gdisk_en.md](../blob/WIP/data/en/0313-part-gdisk_en.md) |  |  | RC2 |  |  |
+| [0314-part-cfdisk_en.md](../blob/WIP/data/en/0314-part-cfdisk_en.md) |  |  | RC2 |  |  |
 | [0315-part-lvm_en.md](../blob/WIP/data/en/0315-part-lvm_en.md) |  | RC1 |  |  |  |
 | [0316-home-move_en.md](../blob/WIP/data/en/0316-home-move_en.md) |  | RC1 |  |  |  |
 | [0500-network_en.md](../blob/WIP/data/en/0500-network_en.md) |  | RC1 |  |  |  |
@@ -62,9 +63,9 @@ If a file is being edited, please enter the NIC.
 | [0700-sys-admin_en.md](../blob/WIP/data/en/0700-sys-admin_en.md) |  | RC1 |  |  |  |
 | [0701-term-konsole_en.md](../blob/WIP/data/en/0701-term-konsole_en.md) |  | RC1 |  |  |  |
 | [0702-sys-admin-gen_en.md](../blob/WIP/data/en/0702-sys-admin-gen_en.md) |  | RC1 |  |  |  |
-| [0705-sys-admin-apt_en.md](../blob/WIP/data/en/0705-sys-admin-apt_en.md) |  | RC1 |  |   | akli |
-| [0706-sys-admin-apt-localmirr_en.md](../blob/WIP/data/en/0706-sys-admin-apt-localmirr_en.md) |  | RC1 |  |  | akli |
-| [0707-sys-admin-kern-upg_en.md](../blob/WIP/data/en/0707-sys-admin-kern-upg_en.md) |  | RC1 |  |  |  |
+| [0705-sys-admin-apt_en.md](../blob/WIP/data/en/0705-sys-admin-apt_en.md) |  |  | RC2 |   |  |
+| [0706-sys-admin-apt-localmirr_en.md](../blob/WIP/data/en/0706-sys-admin-apt-localmirr_en.md) |  |  | RC2 |  |  |
+| [0707-sys-admin-kern-upg_en.md](../blob/WIP/data/en/0707-sys-admin-kern-upg_en.md) |  |  | RC2 |  |  |
 | [0710-systemd-start_en.md](../blob/WIP/data/en/0710-systemd-start_en.md) |  | RC1 |  |  | | 
 | [0711-systemd-unit-datei_en.md](../blob/WIP/data/en/0711-systemd-unit-datei_en.md) |  | RC1 |  |  |  |
 | [0712-systemd-service_en.md](../blob/WIP/data/en/0712-systemd-service_en.md) |  | RC1 | |  |  |
