@@ -30,11 +30,11 @@ If a file is being edited, please enter the NIC.
 | filename | DE | RC1 | RC2 | RC3 | working on |
 |:--- | --- | --- | --- | --- | --- |
 | [0000-welcome_en.md](../blob/WIP/data/en/0000-welcome_en.md) |  | RC1 |  |  | hhl |
-| [0001-credit_en.md](../blob/WIP/data/en/0001-credit_en.md) |  | RC1 |  |  |  |
-| [0003-help_en.md](../blob/WIP/data/en/0003-help_en.md) |  | RC1 |  |  |  |
-| [0100-wel-quickstart_en.md](../blob/WIP/data/en/0100-wel-quickstart_en.md) |  | RC1 |  |  |  |
-| [0200-isos_en.md](../blob/WIP/data/en/0200-isos_en.md) |  | RC1 |  |  |  |
-| [0201-cd-content_en.md](../blob/WIP/data/en/0201-cd-content_en.md) |  | RC1 |  |  |  |
+| [0001-credit_en.md](../blob/WIP/data/en/0001-credit_en.md) |  |  | RC2 |  |  |
+| [0003-help_en.md](../blob/WIP/data/en/0003-help_en.md) |  |  | RC2 |  |  |
+| [0100-wel-quickstart_en.md](../blob/WIP/data/en/0100-wel-quickstart_en.md) |  |  | RC2 |  |  |
+| [0200-isos_en.md](../blob/WIP/data/en/0200-isos_en.md) |  |  | RC2 |  |  |
+| [0201-cd-content_en.md](../blob/WIP/data/en/0201-cd-content_en.md) |  |  | RC2 |  |  |
 | [0202-live-mode_en.md](../blob/WIP/data/en/0202-live-mode_en.md) |  | RC1 |  |  |  |
 | [0204-cheatcodes_en.md](../blob/WIP/data/en/0204-cheatcodes_en.md) |  | RC1 |  |  |  |
 | [0206-cd-dl-burning_en.md](../blob/WIP/data/en/0206-cd-dl-burning_en.md) |  | RC1 |  |  |  |
