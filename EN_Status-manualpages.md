@@ -19,7 +19,7 @@ At the moment, as of mid-July 2021, the German translation work is done, and we 
 ## Other  
 The special CSS code for the warnings, code and span areas is not available on github. The test of the layout should therefore be done locally on your own PC with the settings described in the readme. 
 
-Updated: 2021/23/08
+Updated: 2021/25/08
 
 ---
 
@@ -66,11 +66,11 @@ If a file is being edited, please enter the NIC.
 | [0705-sys-admin-apt_en.md](../blob/WIP/data/en/0705-sys-admin-apt_en.md) |  |  | RC2 |   |  |
 | [0706-sys-admin-apt-localmirr_en.md](../blob/WIP/data/en/0706-sys-admin-apt-localmirr_en.md) |  |  | RC2 |  |  |
 | [0707-sys-admin-kern-upg_en.md](../blob/WIP/data/en/0707-sys-admin-kern-upg_en.md) |  |  | RC2 |  |  |
-| [0710-systemd-start_en.md](../blob/WIP/data/en/0710-systemd-start_en.md) |  | RC1 |  |  | | 
-| [0711-systemd-unit-datei_en.md](../blob/WIP/data/en/0711-systemd-unit-datei_en.md) |  | RC1 |  |  |  |
-| [0712-systemd-service_en.md](../blob/WIP/data/en/0712-systemd-service_en.md) |  | RC1 | |  |  |
-| [0713-systemd-mount_en.md](../blob/WIP/data/en/0713-systemd-mount_en.md) |  | RC1 |  |   |  |
-| [0714-systemd-target_en.md](../blob/WIP/data/en/0714-systemd-target_en.md) |  | RC1 |  |  |  |
+| [0710-systemd-start_en.md](../blob/WIP/data/en/0710-systemd-start_en.md) |  |  | RC2 |  | | 
+| [0711-systemd-unit-datei_en.md](../blob/WIP/data/en/0711-systemd-unit-datei_en.md) |  |  | RC2 |  |  |
+| [0712-systemd-service_en.md](../blob/WIP/data/en/0712-systemd-service_en.md) |  |  | RC2 |  |  |
+| [0713-systemd-mount_en.md](../blob/WIP/data/en/0713-systemd-mount_en.md) |  |  | RC2 |   |  |
+| [0714-systemd-target_en.md](../blob/WIP/data/en/0714-systemd-target_en.md) |  |  | RC2 |  |  |
 | [0715-systemd-path_en.md](../blob/WIP/data/en/0715-systemd-path_en.md) |  |  | RC2 |   |  |
-| [0716-systemd-timer_en.md](../blob/WIP/data/en/0716-systemd-timer_en.md) |  | RC1 |  |  |  |
-| [0717-systemd-journald_en.md](../blob/WIP/data/en/0717-systemd-journald_en.md) |  | RC1 |  |  |  |
+| [0716-systemd-timer_en.md](../blob/WIP/data/en/0716-systemd-timer_en.md) |  |  | RC2 |  |  |
+| [0717-systemd-journald_en.md](../blob/WIP/data/en/0717-systemd-journald_en.md) |  |  | RC2 |  |  |
