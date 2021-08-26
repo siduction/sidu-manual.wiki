@@ -19,7 +19,7 @@ At the moment, as of mid-July 2021, the German translation work is done, and we 
 ## Other  
 The special CSS code for the warnings, code and span areas is not available on github. The test of the layout should therefore be done locally on your own PC with the settings described in the readme. 
 
-Updated: 2021/25/08
+Updated: 2021/26/08
 
 ---
 
@@ -53,16 +53,16 @@ If a file is being edited, please enter the NIC.
 | [0500-network_en.md](../blob/WIP/data/en/0500-network_en.md) |  |  |  | RC3 |  |
 | [0501-inet-nm-cli_en.md](../blob/WIP/data/en/0501-inet-nm-cli_en.md) |  |  | RC2 |  |  |
 | [0502-inet-iwd_en.md](../blob/WIP/data/en/0502-inet-iwd_en.md) |  |  | RC2 |  |
-| [0510-samba_en.md](../blob/WIP/data/en/0510-samba_en.md) |  | RC1 |  |  |  |
-| [0513-ssh_en.md](../blob/WIP/data/en/0513-ssh_en.md) |  | RC1 |  |  |   |
+| [0510-samba_en.md](../blob/WIP/data/en/0510-samba_en.md) |  |  | RC2 |  |  |
+| [0513-ssh_en.md](../blob/WIP/data/en/0513-ssh_en.md) |  |  | RC2 |  |   |
 | [0520-lamp-start_en.md](../blob/WIP/data/en/0520-lamp-start_en.md) |  |  | RC2 |  |  |
 | [0521-lamp-apache_en.md](../blob/WIP/data/en/0521-lamp-apache_en.md) |  |  | RC2 |  |  |
 | [0522-lamp-sql_en.md](../blob/WIP/data/en/0522-lamp-sql_en.md) |  |  | RC2 |  |  |
-| [0523-lamp-php_en.md](../blob/WIP/data/en/0523-lamp-php_en.md) |  | RC1 |  |  |  |
-| [0600-gpu_en.md](../blob/WIP/data/en/0600-gpu_en.md) |  | RC1 |  |  |  |
+| [0523-lamp-php_en.md](../blob/WIP/data/en/0523-lamp-php_en.md) |  |  | RC2 |  |  |
+| [0600-gpu_en.md](../blob/WIP/data/en/0600-gpu_en.md) |  |  | RC2 |  |  |
 | [0700-sys-admin_en.md](../blob/WIP/data/en/0700-sys-admin_en.md) |  |  |  | RC3 |  |
 | [0701-term-konsole_en.md](../blob/WIP/data/en/0701-term-konsole_en.md) |  |  | RC2 |  |  |
-| [0702-sys-admin-gen_en.md](../blob/WIP/data/en/0702-sys-admin-gen_en.md) |  | RC1 |  |  |  |
+| [0702-sys-admin-gen_en.md](../blob/WIP/data/en/0702-sys-admin-gen_en.md) |  |  | RC2 |  |  |
 | [0705-sys-admin-apt_en.md](../blob/WIP/data/en/0705-sys-admin-apt_en.md) |  |  | RC2 |   |  |
 | [0706-sys-admin-apt-localmirr_en.md](../blob/WIP/data/en/0706-sys-admin-apt-localmirr_en.md) |  |  | RC2 |  |  |
 | [0707-sys-admin-kern-upg_en.md](../blob/WIP/data/en/0707-sys-admin-kern-upg_en.md) |  |  | RC2 |  |  |
