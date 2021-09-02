@@ -10,11 +10,6 @@
 
 ### Wie zu ändern
 
-+ **sys-admin-grub2_de.md**  
-    Status: RC2  
-    ~~Der Bereich mit Bezug zu Grub legacy ist obsolet.~~  
-   In Arbeit
-
 ### Wer machts
 
 + **Mehrsprachigkeit!** (von hhl)  
