@@ -21,6 +21,10 @@
 
 ### Wie zu ändern
 
++ **sys-admin-grub2_de.md**  
+    Status: RC1  
+    Der Bereich mit Bezug zu Grub legacy wurde entfernt.
+
 ### Wer machts
 
 + **Vorbereitung zur Veröffentlichung als PDF -> von akli und hhl**  
