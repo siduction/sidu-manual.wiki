@@ -27,7 +27,7 @@ Der spezielle CSS-Code für code- und span-Bereiche ist auf github nicht verfüg
 
 ---
 
-Aktualisiert: 2021-08-13
+Aktualisiert: 2021-09-05
 
 Wenn eine Datei bearbeitet wird, bitte den NIC eintragen.
 
@@ -44,7 +44,7 @@ Wenn eine Datei bearbeitet wird, bitte den NIC eintragen.
 | [0206-cd-dl-burning_de.md](../blob/WIP/data/de/0206-cd-dl-burning_de.md) |  |  |  |  | RC3 |  |
 | [0207-cd-no-gui-burn_de.md](../blob/WIP/data/de/0207-cd-no-gui-burn_de.md) |  |  |  |  | RC3 |  |
 | [0300-install_de.md](../blob/WIP/data/de/0300-install_de.md) |  |  |  |  | RC3 |  |
-| [0301-hd-install_de.md](../blob/WIP/data/de/0301-hd-install_de.md) |  |  |  | RC2 |  | ak-li |
+| [0301-hd-install_de.md](../blob/WIP/data/de/0301-hd-install_de.md) |  |  |  |  | RC3 |  |
 | [0302-hd-ins-fromiso_de.md](../blob/WIP/data/de/0302-hd-ins-fromiso_de.md) |  |  |  |  | RC3 |  |
 | [0303-hd-ins-opts-oos_de.md](../blob/WIP/data/de/0303-hd-ins-opts-oos_de.md) |  |  |  |  | RC3 |  |
 | [0310-part-size-examp_de.md](../blob/WIP/data/de/0310-part-size-examp_de.md) |  |  |  |  | RC3 |  |
