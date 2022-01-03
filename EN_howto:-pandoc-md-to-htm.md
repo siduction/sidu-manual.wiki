@@ -19,7 +19,7 @@ pandoc -s --template=/<path_to>/development/pandoc_template.html5 --toc -o /<pat
 The title that appears later in the .htm **must be in the first line of the .md file**.  
 The notation is:
 
-% \<my title**.
+% \<my title\>
 
 It replaces the previous 1st order headings (a #).
 
