@@ -27,7 +27,7 @@ Der spezielle CSS-Code für code- und span-Bereiche ist auf github nicht verfüg
 
 ---
 
-Aktualisiert: 2021-09-05
+Aktualisiert: 2022-01-05
 
 Wenn eine Datei bearbeitet wird, bitte den NIC eintragen.
 
@@ -56,7 +56,7 @@ Wenn eine Datei bearbeitet wird, bitte den NIC eintragen.
 | [0316-home-move_de.md](../blob/WIP/data/de/0316-home-move_de.md) |  |  |  |  | RC3 |  |
 | [0500-network_de.md](../blob/WIP/data/de/0500-network_de.md) |  |  |  |  | RC3 |  |
 | [0501-inet-nm-cli_de.md](../blob/WIP/data/de/0501-inet-nm-cli_de.md) |  |  |  |  | RC3 |  |
-| [0502-inet-iwd_de.md](../blob/WIP/data/de/0502-inet-iwd_de.md) |  |  | RC1 |  |  | akli |
+| [0502-inet-iwd_de.md](../blob/WIP/data/de/0502-inet-iwd_de.md) |  |  |  | RC2 |  | akli |
 | [0510-samba_de.md](../blob/WIP/data/de/0510-samba_de.md) |  |  |  |  | RC3 |  |
 | [0513-ssh_de.md](../blob/WIP/data/de/0513-ssh_de.md) |  |  |  |  | RC3 |   |
 | [0520-lamp-start_de.md](../blob/WIP/data/de/0520-lamp-start_de.md) |  |  |  |  | RC3 |  |
