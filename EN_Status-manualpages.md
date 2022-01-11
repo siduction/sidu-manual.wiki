@@ -34,11 +34,11 @@ If a file is being edited, please enter the NIC.
 | [0003-help_en.md](../blob/WIP/data/en/0003-help_en.md) |  |  |  | RC3 |  |
 | [0100-wel-quickstart_en.md](../blob/WIP/data/en/0100-wel-quickstart_en.md) |  |  |  | RC3 |  |
 | [0200-isos_en.md](../blob/WIP/data/en/0200-isos_en.md) |  |  |  | RC3 |  |
-| [0201-cd-content_en.md](../blob/WIP/data/en/0201-cd-content_en.md) |  |  | RC2 |  | davydych |
-| [0202-live-mode_en.md](../blob/WIP/data/en/0202-live-mode_en.md) |  |  | RC2 |  | davydych |
-| [0204-cheatcodes_en.md](../blob/WIP/data/en/0204-cheatcodes_en.md) |  |  | RC2 |  | davydych |
-| [0206-cd-dl-burning_en.md](../blob/WIP/data/en/0206-cd-dl-burning_en.md) |  |  | RC2 |  |  |
-| [0207-cd-no-gui-burn_en.md](../blob/WIP/data/en/0207-cd-no-gui-burn_en.md) |  |  | RC2 |  |  |
+| [0201-cd-content_en.md](../blob/WIP/data/en/0201-cd-content_en.md) |  |  |  | RC3 |  |
+| [0202-live-mode_en.md](../blob/WIP/data/en/0202-live-mode_en.md) |  |  |  | RC3 |  |
+| [0204-cheatcodes_en.md](../blob/WIP/data/en/0204-cheatcodes_en.md) |  |  |  | RC3 |  |
+| [0206-cd-dl-burning_en.md](../blob/WIP/data/en/0206-cd-dl-burning_en.md) |  |  | RC2 |  | davydych |
+| [0207-cd-no-gui-burn_en.md](../blob/WIP/data/en/0207-cd-no-gui-burn_en.md) |  |  | RC2 |  | davydych |
 | [0300-install_en.md](../blob/WIP/data/en/0300-install_en.md) |  |  |  | RC3 |  |
 | [0301-hd-install_en.md](../blob/WIP/data/en/0301-hd-install_en.md) |  |  | RC2 |  |  |
 | [0302-hd-ins-fromiso_en.md](../blob/WIP/data/en/0302-hd-ins-fromiso_en.md) |  |  | RC2 |  |  |
