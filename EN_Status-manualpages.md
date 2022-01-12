@@ -37,11 +37,11 @@ If a file is being edited, please enter the NIC.
 | [0201-cd-content_en.md](../blob/WIP/data/en/0201-cd-content_en.md) |  |  |  | RC3 |  |
 | [0202-live-mode_en.md](../blob/WIP/data/en/0202-live-mode_en.md) |  |  |  | RC3 |  |
 | [0204-cheatcodes_en.md](../blob/WIP/data/en/0204-cheatcodes_en.md) |  |  |  | RC3 |  |
-| [0206-cd-dl-burning_en.md](../blob/WIP/data/en/0206-cd-dl-burning_en.md) |  |  | RC2 |  | davydych |
-| [0207-cd-no-gui-burn_en.md](../blob/WIP/data/en/0207-cd-no-gui-burn_en.md) |  |  | RC2 |  | davydych |
+| [0206-cd-dl-burning_en.md](../blob/WIP/data/en/0206-cd-dl-burning_en.md) |  |  |  |  | RC3 |
+| [0207-cd-no-gui-burn_en.md](../blob/WIP/data/en/0207-cd-no-gui-burn_en.md) |  |  |  | RC3 |  |
 | [0300-install_en.md](../blob/WIP/data/en/0300-install_en.md) |  |  |  | RC3 |  |
-| [0301-hd-install_en.md](../blob/WIP/data/en/0301-hd-install_en.md) |  |  | RC2 |  |  |
-| [0302-hd-ins-fromiso_en.md](../blob/WIP/data/en/0302-hd-ins-fromiso_en.md) |  |  | RC2 |  |  |
+| [0301-hd-install_en.md](../blob/WIP/data/en/0301-hd-install_en.md) |  |  | RC2 |  | davydych |
+| [0302-hd-ins-fromiso_en.md](../blob/WIP/data/en/0302-hd-ins-fromiso_en.md) |  |  | RC2 |  | davydych |
 | [0303-hd-ins-opts-oos_en.md](../blob/WIP/data/en/0303-hd-ins-opts-oos_en.md) |  |  | RC2 |  |  |
 | [0310-part-size-examp_en.md](../blob/WIP/data/en/0310-part-size-examp_en.md) |  |  | RC2 |  |  |
 | [0311-part-uuid_en.md](../blob/WIP/data/en/0311-part-uuid_en.md) |  |  | RC2 |  |  |
