@@ -88,7 +88,7 @@ No parsing by MarkDown takes place within these areas. The additional text marku
   **`(bold text)`**
   ~~~
 
-+ **paragraphs, Qellcode**.  
++ **paragraphs, source code**.  
   Insert a blank line before and after each block. The first and the last line consists of three tildes "\~~~". This has two important advantages over indenting by four spaces.  
   + Syntax highlighting can be realized by specifying the dialect after the first tildes. e.g.: \~\~sh  
   + Indentation within lists is the same for code blocks and text when using the tildes. If only space indentation is used for both functions, at the latest from the second level the overview and thus the readability is completely lost.  
