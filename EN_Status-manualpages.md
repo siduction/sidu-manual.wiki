@@ -42,14 +42,14 @@ If a file is being edited, please enter the NIC.
 | [0300-install_en.md](../blob/WIP/data/en/0300-install_en.md) |  |  |  | RC3 |  |
 | [0301-hd-install_en.md](../blob/WIP/data/en/0301-hd-install_en.md) |  |  |  | RC3 |  |
 | [0302-hd-ins-fromiso_en.md](../blob/WIP/data/en/0302-hd-ins-fromiso_en.md) |  |  |  | RC3 |  |
-| [0303-hd-ins-opts-oos_en.md](../blob/WIP/data/en/0303-hd-ins-opts-oos_en.md) |  |  | RC2 |  | davydych |
-| [0310-part-size-examp_en.md](../blob/WIP/data/en/0310-part-size-examp_en.md) |  |  | RC2 |  | davydych |
-| [0311-part-uuid_en.md](../blob/WIP/data/en/0311-part-uuid_en.md) |  |  | RC2 |  |  |
-| [0312-part-gparted_en.md](../blob/WIP/data/en/0312-part-gparted_en.md) |  |  | RC2 |  |  |
-| [0313-part-gdisk_en.md](../blob/WIP/data/en/0313-part-gdisk_en.md) |  |  | RC2 |  |  |
-| [0314-part-cfdisk_en.md](../blob/WIP/data/en/0314-part-cfdisk_en.md) |  |  | RC2 |  |  |
-| [0315-part-lvm_en.md](../blob/WIP/data/en/0315-part-lvm_en.md) |  |  | RC2 |  |  |
-| [0316-home-move_en.md](../blob/WIP/data/en/0316-home-move_en.md) |  |  | RC2 |  |  |
+| [0303-hd-ins-opts-oos_en.md](../blob/WIP/data/en/0303-hd-ins-opts-oos_en.md) |  |  |  | RC3 |  |
+| [0310-part-size-examp_en.md](../blob/WIP/data/en/0310-part-size-examp_en.md) |  |  |  | RC3 |  |
+| [0311-part-uuid_en.md](../blob/WIP/data/en/0311-part-uuid_en.md) |  |  |  | RC3 |  |
+| [0312-part-gparted_en.md](../blob/WIP/data/en/0312-part-gparted_en.md) |  |  | RC2 |  | davydych |
+| [0313-part-gdisk_en.md](../blob/WIP/data/en/0313-part-gdisk_en.md) |  |  | RC2 |  | davydych |
+| [0314-part-cfdisk_en.md](../blob/WIP/data/en/0314-part-cfdisk_en.md) |  |  | RC2 |  | davydych |
+| [0315-part-lvm_en.md](../blob/WIP/data/en/0315-part-lvm_en.md) |  |  | RC2 |  | davydych |
+| [0316-home-move_en.md](../blob/WIP/data/en/0316-home-move_en.md) |  |  | RC2 |  | davydych |
 | [0500-network_en.md](../blob/WIP/data/en/0500-network_en.md) |  |  |  | RC3 |  |
 | [0501-inet-nm-cli_en.md](../blob/WIP/data/en/0501-inet-nm-cli_en.md) |  |  | RC2 |  |  |
 | [0502-inet-iwd_en.md](../blob/WIP/data/en/0502-inet-iwd_en.md) |  |  | RC2 |  |
