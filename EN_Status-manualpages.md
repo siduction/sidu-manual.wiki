@@ -55,10 +55,10 @@ If a file is being edited, please enter the NIC.
 | [0502-inet-iwd_en.md](../blob/WIP/data/en/0502-inet-iwd_en.md) |  |  |  | RC3 |  |
 | [0510-samba_en.md](../blob/WIP/data/en/0510-samba_en.md) |  |  |  | RC3 |  |
 | [0513-ssh_en.md](../blob/WIP/data/en/0513-ssh_en.md) |  |  |  | RC3 |   |
-| [0520-lamp-start_en.md](../blob/WIP/data/en/0520-lamp-start_en.md) |  |  | RC2 |  | davydych |
-| [0521-lamp-apache_en.md](../blob/WIP/data/en/0521-lamp-apache_en.md) |  |  | RC2 |  | davydych |
-| [0522-lamp-sql_en.md](../blob/WIP/data/en/0522-lamp-sql_en.md) |  |  | RC2 |  |  |
-| [0523-lamp-php_en.md](../blob/WIP/data/en/0523-lamp-php_en.md) |  |  | RC2 |  |  |
+| [0520-lamp-start_en.md](../blob/WIP/data/en/0520-lamp-start_en.md) |  |  |  | RC3 |  |
+| [0521-lamp-apache_en.md](../blob/WIP/data/en/0521-lamp-apache_en.md) |  |  |  | RC3 |  |
+| [0522-lamp-sql_en.md](../blob/WIP/data/en/0522-lamp-sql_en.md) |  |  | RC2 |  | davydych |
+| [0523-lamp-php_en.md](../blob/WIP/data/en/0523-lamp-php_en.md) |  |  | RC2 |  | davydych |
 | [0600-gpu_en.md](../blob/WIP/data/en/0600-gpu_en.md) |  |  | RC2 |  |  |
 | [0700-sys-admin_en.md](../blob/WIP/data/en/0700-sys-admin_en.md) |  |  |  | RC3 |  |
 | [0701-term-konsole_en.md](../blob/WIP/data/en/0701-term-konsole_en.md) |  |  | RC2 |  |  |
