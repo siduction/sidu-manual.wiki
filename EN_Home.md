@@ -71,7 +71,7 @@ If you want to link to manual internal pages, **the link **always** has to conta
   ~~~
 
 + headline lists  
-  The files [en-headline-by-file](https://github.com/siduction/sidu-manual/blob/WIP/development/en-headline-by-file) and [en-headline-by-text](https://github.com/siduction/sidu-manual/blob/WIP/development/en-headline-by-text) support you when linking to manual internal pages.
+  The files [headinglinks-en-by-file](https://github.com/siduction/sidu-manual/blob/WIP/development/headinglinks-en-by-file) and [headinglinks-en-by-text](https://github.com/siduction/sidu-manual/blob/WIP/development/headinglinks-en-by-text) support you when linking to manual internal pages.
 
 ### Highlighted text
 
@@ -146,7 +146,7 @@ This creates a quote (an indent with a gray vertical bar and grayed-out font) in
 The last line of the .md files contains the editing note in HTML notation:
 
 ~~~
-<div id="rev">Last edited: 2021-05-04</div>
+<div id="rev">Last edited: 2021/05/04</div>        # year/month/day
 ~~~
 
 It is right-aligned, scaled down and grayed out in .md files (local in FF only) and .html files.
@@ -156,4 +156,4 @@ It is right-aligned, scaled down and grayed out in .md files (local in FF only) 
 Everything else follows [GitHub Flavored Markdown Spec](https://github.github.com/gfm/), but with one exception.  
 **Do not use horizontal lines**.
 
-As of 2021-08-13, Author: akli
+As of 2022/02/19, Author: akli
