@@ -36,7 +36,7 @@ Every .md file needs a title in the first line in the notation **`% My Title`**.
   + **#**  
     Use only for main groups and only once in the first file of the main group.  
     Main groups are for example: "Installation", "System Administration" or "Network".  
-  + **##** and **##**  
+  + **##** and **###**  
     Default in .md files.  
   + **####**  
     Rare to not encountered in .md files.  
