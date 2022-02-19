@@ -71,7 +71,7 @@ Soll auf Handbuch interne Seiten verlinkt werden, **muss** der Link **immer** ei
   ~~~
 
 + Überschriftenlisten  
-  Die Dateien [headline-by-file](https://github.com/siduction/sidu-manual/blob/WIP/development/headline-by-file) und [headline-by-text](https://github.com/siduction/sidu-manual/blob/WIP/development/headline-by-text) unterstützen dich beim Verlinken auf Handbuch internen Seiten.
+  Die Dateien [headinglinks-de-by-file](https://github.com/siduction/sidu-manual/blob/WIP/development/headinglinks-de-by-file) und [headinglinks-de-by-text](https://github.com/siduction/sidu-manual/blob/WIP/development/headinglinks-de-by-text) unterstützen dich beim Verlinken auf Handbuch internen Seiten.
 
 ### Hervorgehobener Text
 
@@ -156,5 +156,5 @@ Er wird in .md-Dateien (nur lokal im FF) und .html-Dateien rechtsbündig, verkle
 Alles weitere richtet sich nach [GitHub Flavored Markdown Spec](https://github.github.com/gfm/), allerdings mit einer Ausnahme.  
 **Keine horizontalen Linen** verwenden.
 
-Stand 2021-08-13, Autor: akli
+Stand 2022-02-19, Autor: akli
 
