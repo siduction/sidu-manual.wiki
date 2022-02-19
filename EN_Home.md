@@ -131,13 +131,13 @@ This creates a quote (an indent with a gray vertical bar and grayed-out font) in
     Lines **must** end with **two spaces**!  
     Example:
     
-    > **caution.  
+    > **Attention**  
     > All data will be lost!
 
     This is how the Qulltext looks like:
     
     ~~~
-    > **Attention  
+    > **Attention**  
     > All data will be lost!
     ~~~
 
