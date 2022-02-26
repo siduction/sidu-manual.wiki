@@ -27,7 +27,7 @@ Der spezielle CSS-Code für code- und span-Bereiche ist auf github nicht verfüg
 
 ---
 
-Aktualisiert: 2022-02-20
+Aktualisiert: 2022-02-26
 
 Wenn eine Datei bearbeitet wird, bitte den NIC eintragen.
 
@@ -67,7 +67,7 @@ Wenn eine Datei bearbeitet wird, bitte den NIC eintragen.
 | [0700-sys-admin_de.md](../blob/WIP/data/de/0700-sys-admin_de.md) |  |  |  |  | RC3 |  |
 | [0701-term-konsole_de.md](../blob/WIP/data/de/0701-term-konsole_de.md) |  |  |  |  | RC3 |  |
 | [0702-sys-admin-gen_de.md](../blob/WIP/data/de/0702-sys-admin-gen_de.md) |  |  |  |  | RC3 |  |
-| [0703-doas_de.md](../blob/WIP/data/de/0703-doas_de.md) |  |  | RC1 |  |  |  |
+| [0703-doas_de.md](../blob/WIP/data/de/0703-doas_de.md) |  |  |  |  | RC3 |  |
 | [0705-sys-admin-apt_de.md](../blob/WIP/data/de/0705-sys-admin-apt_de.md) |  |  |  | | RC3  |  |
 | [0706-sys-admin-apt-localmirr_de.md](../blob/WIP/data/de/0706-sys-admin-apt-localmirr_de.md) |  |  |  |  | RC3 |  |
 | [0707-sys-admin-kern-upg_de.md](../blob/WIP/data/de/0707-sys-admin-kern-upg_de.md) |  |  |  |  | RC3 |  |
