@@ -63,10 +63,10 @@ If a file is being edited, please enter the NIC.
 | [0700-sys-admin_en.md](../blob/WIP/data/en/0700-sys-admin_en.md) |  |  |  | RC3 |  |
 | [0701-term-konsole_en.md](../blob/WIP/data/en/0701-term-konsole_en.md) |  |  |  | RC3 |  |
 | [0702-sys-admin-gen_en.md](../blob/WIP/data/en/0702-sys-admin-gen_en.md) |  |  |  | RC3 |  |
-| [0703-doas_en.md](../blob/WIP/data/en/0703-doas_en.md)|  |  | RC2 | | |
-| [0705-sys-admin-apt_en.md](../blob/WIP/data/en/0705-sys-admin-apt_en.md) |  |  | RC2 |   | davydych  |
-| [0706-sys-admin-apt-localmirr_en.md](../blob/WIP/data/en/0706-sys-admin-apt-localmirr_en.md) |  |  | RC2 |  | davydych |
-| [0707-sys-admin-kern-upg_en.md](../blob/WIP/data/en/0707-sys-admin-kern-upg_en.md) |  |  | RC2 |  |  |
+| [0703-sys-admin-doas_en.md](../blob/WIP/data/en/0703-doas_en.md)|  |  | RC2 | | davydych |
+| [0705-sys-admin-apt_en.md](../blob/WIP/data/en/0705-sys-admin-apt_en.md) |  |  |  | RC3  |  |
+| [0706-sys-admin-apt-localmirr_en.md](../blob/WIP/data/en/0706-sys-admin-apt-localmirr_en.md) |  |  |  | RC3 |  |
+| [0707-sys-admin-kern-upg_en.md](../blob/WIP/data/en/0707-sys-admin-kern-upg_en.md) |  |  | RC2 |  | davydych |
 | [0710-systemd-start_en.md](../blob/WIP/data/en/0710-systemd-start_en.md) |  |  | RC2 |  | | 
 | [0711-systemd-unit-datei_en.md](../blob/WIP/data/en/0711-systemd-unit-datei_en.md) |  |  | RC2 |  |  |
 | [0712-systemd-service_en.md](../blob/WIP/data/en/0712-systemd-service_en.md) |  |  | RC2 |  |  |
