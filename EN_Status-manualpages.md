@@ -19,7 +19,7 @@ At the moment, as of mid-July 2021, the German translation work is done, and we 
 ## Other  
 The special CSS code for the warnings, code and span areas is not available on github. The test of the layout should therefore be done locally on your own PC with the settings described in the readme. 
 
-Updated: 2022/26/02
+Updated: 2022/04/03
 
 ---
 
@@ -29,7 +29,7 @@ If a file is being edited, please enter the NIC.
 
 | filename | DE | RC1 | RC2 | RC3 | working on |
 |:--- | --- | --- | --- | --- | --- |
-| [0000-welcome_en.md](../blob/WIP/data/en/0000-welcome_en.md) |  | RC1 |  |  | hhl |
+| [0000-welcome_en.md](../blob/WIP/data/en/0000-welcome_en.md) |  | RC1 |  |  | akli |
 | [0001-credit_en.md](../blob/WIP/data/en/0001-credit_en.md) |  |  |  | RC3 |  |
 | [0003-help_en.md](../blob/WIP/data/en/0003-help_en.md) |  |  |  | RC3 |  |
 | [0100-wel-quickstart_en.md](../blob/WIP/data/en/0100-wel-quickstart_en.md) |  |  |  | RC3 |  |
