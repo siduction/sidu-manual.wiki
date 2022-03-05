@@ -27,7 +27,7 @@ Der spezielle CSS-Code für code- und span-Bereiche ist auf github nicht verfüg
 
 ---
 
-Aktualisiert: 2022-02-26
+Aktualisiert: 2022-03-05
 
 Wenn eine Datei bearbeitet wird, bitte den NIC eintragen.
 
@@ -37,16 +37,16 @@ Wenn eine Datei bearbeitet wird, bitte den NIC eintragen.
 | [0001-credit_de.md](../blob/WIP/data/de/0001-credit_de.md) |  |  |  |  | RC3 |  |
 | [0003-help_de.md](../blob/WIP/data/de/0003-help_de.md) |  |  |  |  | RC3 |  |
 | [0100-wel-quickstart_de.md](../blob/WIP/data/de/0100-wel-quickstart_de.md) |  |  |  |  | RC3 |  |
-| [0200-isos_de.md](../blob/WIP/data/de/0200-isos_de.md) |  |  |  |  | RC3 |  |
+| [0200-isos_de.md](../blob/WIP/data/de/0200-isos_de.md) |  |  |  | RC2 |  | akli |
 | [0201-cd-content_de.md](../blob/WIP/data/de/0201-cd-content_de.md) |  |  |  |  | RC3 |  |
 | [0202-live-mode_de.md](../blob/WIP/data/de/0202-live-mode_de.md) |  |  |  |  | RC3 |  |
 | [0204-cheatcodes_de.md](../blob/WIP/data/de/0204-cheatcodes_de.md) |  |  |  |  | RC3 |  |
-| [0206-cd-dl-burning_de.md](../blob/WIP/data/de/0206-cd-dl-burning_de.md) |  |  |  |  | RC3 |  |
-| [0207-cd-no-gui-burn_de.md](../blob/WIP/data/de/0207-cd-no-gui-burn_de.md) |  |  |  |  | RC3 |  |
-| [0300-install_de.md](../blob/WIP/data/de/0300-install_de.md) |  |  |  |  | RC3 |  |
+| [0206-cd-dl-burning_de.md](../blob/WIP/data/de/0206-cd-dl-burning_de.md) |  |  | RC1 |  |  | akli |
+| [0207-cd-no-gui-burn_de.md](../blob/WIP/data/de/0207-cd-no-gui-burn_de.md) |  |  | RC1 |  |  | akli |
+| [0300-install_de.md](../blob/WIP/data/de/0300-install_de.md) |  |  |  | RC2 |  | akli |
 | [0301-hd-install_de.md](../blob/WIP/data/de/0301-hd-install_de.md) |  |  |  |  | RC3 |  |
 | [0302-hd-ins-fromiso_de.md](../blob/WIP/data/de/0302-hd-ins-fromiso_de.md) |  |  |  |  | RC3 |  |
-| [0303-hd-ins-opts-oos_de.md](../blob/WIP/data/de/0303-hd-ins-opts-oos_de.md) |  |  |  |  | RC3 |  |
+| [0303-hd-ins-opts-oos_de.md](../blob/WIP/data/de/0303-hd-ins-opts-oos_de.md) | wird zu 0207-iso-to-usb-sd |  |  |  |  |  |
 | [0310-part-size-examp_de.md](../blob/WIP/data/de/0310-part-size-examp_de.md) |  |  |  |  | RC3 |  |
 | [0311-part-uuid_de.md](../blob/WIP/data/de/0311-part-uuid_de.md) |  |  |  |  | RC3 |  |
 | [0312-part-gparted_de.md](../blob/WIP/data/de/0312-part-gparted_de.md) |  |  |  |  | RC3 |  |
