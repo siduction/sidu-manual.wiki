@@ -66,7 +66,7 @@ Wenn eine Datei bearbeitet wird, bitte den NIC eintragen.
 | [0523-lamp-php_de.md](../blob/WIP/data/de/0523-lamp-php_de.md) |  |  |  |  | RC3 |  |
 | [0600-gpu_de.md](../blob/WIP/data/de/0600-gpu_de.md) |  |  |  |  | RC3 |  |
 | [0700-sys-admin_de.md](../blob/WIP/data/de/0700-sys-admin_de.md) |  |  |  |  | RC3 |  |
-| [0701-term-konsole_de.md](../blob/WIP/data/de/0701-term-konsole_de.md) |  |  |  |  | RC3 |  |
+| [0701-term-konsole_de.md](../blob/WIP/data/de/0701-term-konsole_de.md) |  |  |  | RC2 |  |  |
 | [0702-sys-admin-gen_de.md](../blob/WIP/data/de/0702-sys-admin-gen_de.md) |  |  |  |  | RC3 |  |
 | [0703-doas_de.md](../blob/WIP/data/de/0703-doas_de.md) |  |  |  |  | RC3 |  |
 | [0705-sys-admin-apt_de.md](../blob/WIP/data/de/0705-sys-admin-apt_de.md) |  |  |  | | RC3  |  |
