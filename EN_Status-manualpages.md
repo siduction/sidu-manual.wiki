@@ -71,7 +71,7 @@ If a file is being edited, please enter the NIC.
 | [0711-systemd-unit-datei_en.md](../blob/WIP/data/en/0711-systemd-unit-datei_en.md) |  |  |  | RC3  |  |
 | [0712-systemd-service_en.md](../blob/WIP/data/en/0712-systemd-service_en.md) |  |  |  | RC3 |  |
 | [0713-systemd-mount_en.md](../blob/WIP/data/en/0713-systemd-mount_en.md) |  |  |  | RC3  |  |
-| [0714-systemd-target_en.md](../blob/WIP/data/en/0714-systemd-target_en.md) |  |  | RC2 |  | davydych |
-| [0715-systemd-path_en.md](../blob/WIP/data/en/0715-systemd-path_en.md) |  |  | RC2 |   | davydych |
-| [0716-systemd-timer_en.md](../blob/WIP/data/en/0716-systemd-timer_en.md) |  |  | RC2 |  |  |
-| [0717-systemd-journald_en.md](../blob/WIP/data/en/0717-systemd-journald_en.md) |  |  | RC2 |  |  |
+| [0714-systemd-target_en.md](../blob/WIP/data/en/0714-systemd-target_en.md) |  |  |  | RC3 |  |
+| [0715-systemd-path_en.md](../blob/WIP/data/en/0715-systemd-path_en.md) |  |  |  | RC3  |  |
+| [0716-systemd-timer_en.md](../blob/WIP/data/en/0716-systemd-timer_en.md) |  |  | RC2 |  | davydych |
+| [0717-systemd-journald_en.md](../blob/WIP/data/en/0717-systemd-journald_en.md) |  |  | RC2 |  | davydych |
