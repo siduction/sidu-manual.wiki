@@ -33,13 +33,13 @@ If a file is being edited, please enter the NIC.
 | [0001-credit_en.md](../blob/WIP/data/en/0001-credit_en.md) |  |  |  | RC3 |  |
 | [0003-help_en.md](../blob/WIP/data/en/0003-help_en.md) |  |  |  | RC3 |  |
 | [0100-wel-quickstart_en.md](../blob/WIP/data/en/0100-wel-quickstart_en.md) |  |  |  | RC3 |  |
-| [0200-isos_en.md](../blob/WIP/data/en/0200-isos_en.md) |  |  |  | RC3 | davydych |
+| [0200-isos_en.md](../blob/WIP/data/en/0200-isos_en.md) |  |  |  | RC3 |  |
 | [0201-cd-content_en.md](../blob/WIP/data/en/0201-cd-content_en.md) |  |  |  | RC3 |  |
 | [0202-live-mode_en.md](../blob/WIP/data/en/0202-live-mode_en.md) |  |  |  | RC3 |  |
 | [0204-cheatcodes_en.md](../blob/WIP/data/en/0204-cheatcodes_en.md) |  |  |  | RC3 |  |
 | [0206-cd-dl-burning_en.md](../blob/WIP/data/en/0206-cd-dl-burning_en.md) |  |  |  | RC3 |  |
 | [0207-cd-no-gui-burn_en.md](../blob/WIP/data/en/0207-cd-no-gui-burn_en.md) |  |  |  | RC3 |  |
-| [0300-install_en.md](../blob/WIP/data/en/0300-install_en.md) |  |  |  | RC3 | davydych |
+| [0300-install_en.md](../blob/WIP/data/en/0300-install_en.md) |  |  |  | RC3 |  |
 | [0301-hd-install_en.md](../blob/WIP/data/en/0301-hd-install_en.md) |  |  |  | RC3 |  |
 | [0302-hd-ins-fromiso_en.md](../blob/WIP/data/en/0302-hd-ins-fromiso_en.md) |  |  |  | RC3 |  |
 | [0303-hd-ins-opts-oos_en.md](../blob/WIP/data/en/0303-hd-ins-opts-oos_en.md) |  |  |  | RC3 |  |
@@ -50,7 +50,7 @@ If a file is being edited, please enter the NIC.
 | [0314-part-cfdisk_en.md](../blob/WIP/data/en/0314-part-cfdisk_en.md) |  |  |  | RC3 |  |
 | [0315-part-lvm_en.md](../blob/WIP/data/en/0315-part-lvm_en.md) |  |  |  | RC3 |  |
 | [0316-home-move_en.md](../blob/WIP/data/en/0316-home-move_en.md) |  |  |  | RC3 |  |
-| [0500-network_en.md](../blob/WIP/data/en/0500-network_en.md) |  |  |  | RC3 | davydych |
+| [0500-network_en.md](../blob/WIP/data/en/0500-network_en.md) |  |  |  | RC3 |  |
 | [0501-inet-nm-cli_en.md](../blob/WIP/data/en/0501-inet-nm-cli_en.md) |  |  |  | RC3 |  |
 | [0502-inet-iwd_en.md](../blob/WIP/data/en/0502-inet-iwd_en.md) |  |  |  | RC3 |  |
 | [0510-samba_en.md](../blob/WIP/data/en/0510-samba_en.md) |  |  |  | RC3 |  |
@@ -60,7 +60,7 @@ If a file is being edited, please enter the NIC.
 | [0522-lamp-sql_en.md](../blob/WIP/data/en/0522-lamp-sql_en.md) |  |  |  | RC3 |  |
 | [0523-lamp-php_en.md](../blob/WIP/data/en/0523-lamp-php_en.md) |  |  |  | RC3 |  |
 | [0600-gpu_en.md](../blob/WIP/data/en/0600-gpu_en.md) |  |  |  | RC3 |  |
-| [0700-sys-admin_en.md](../blob/WIP/data/en/0700-sys-admin_en.md) |  |  |  | RC3 | davydych |
+| [0700-sys-admin_en.md](../blob/WIP/data/en/0700-sys-admin_en.md) |  |  |  | RC3 |  |
 | [0701-term-konsole_en.md](../blob/WIP/data/en/0701-term-konsole_en.md) |  |  |  | RC3 |  |
 | [0702-sys-admin-gen_en.md](../blob/WIP/data/en/0702-sys-admin-gen_en.md) |  |  |  | RC3 |  |
 | [0703-sys-admin-doas_en.md](../blob/WIP/data/en/0703-sys-admin-doas_en.md)|  |  |  | RC3 |  |
