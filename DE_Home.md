@@ -55,8 +55,8 @@ Andere Dateien ohne vorangestellte vierstellige Ziffer betreffen Kapitel, die in
      + Überschriften, auf die eventuell verlinkt wird, müssen einzigartig sein.  
      + Überschriften sollen kurz sein.  
    + Sparsam mit Überschriften umgehen  
-     + Bitte Überschriften sparsam einsetzen.  
-       Eine Überschrift, dann ein Absatz mit zwei oder drei Zeilen und wieder eine Überschrift ist Unsinn.
+     Bitte Überschriften sparsam einsetzen.  
+     Eine Überschrift, dann ein Absatz mit zwei oder drei Zeilen und wieder eine Überschrift ist Unsinn.
 
 3. Link zu Überschriften  
    Soll auf Handbuch interne Seiten verlinkt werden, muss der Link immer den Dateinamen und einen Anker enthalten.
