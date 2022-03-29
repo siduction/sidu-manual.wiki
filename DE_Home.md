@@ -160,26 +160,27 @@ Andere Dateien ohne vorangestellte vierstellige Ziffer betreffen Kapitel, die in
      Zum Beispiel `IFS`  
 
 3. fett  
-   - bei Verwendung in technischem Kontext:  
-     - Benutzernamen, Gruppennamen  
-       Zum Beispiel **root** oder **user1** oder **www-data.developer**  
-     - Dateisystemtypen  
-       Zum Beispiel **ext4**  
-   - bei Verwendung in textlichem Kontext:  
-     - Starke Betonung von Textstellen. (Bitte sparsam verwenden.)  
-     - Gelegentlich Ersatz für Überschriften 4. Ordnung (####).  
+   bei Verwendung in technischem Kontext:  
+   - Benutzernamen, Gruppennamen  
+     Zum Beispiel **root** oder **user1** oder **www-data.developer**  
+   - Dateisystemtypen  
+     Zum Beispiel **ext4**  
+
+   bei Verwendung in textlichem Kontext:  
+   - Starke Betonung von Textstellen. (Bitte sparsam verwenden.)  
+   - Gelegentlich Ersatz für Überschriften 4. Ordnung (####).  
 
 4. kursiv und Anführungszeichen  
-   - Alle zuvor genannten Elemente, wenn diese im Kontext als Zitat erscheinen.  
-     Zum Beispiel folgt auf einen Codeblock mit Befehlen Text mit Erklärungen. Der im Text zitierte Befehl und seine Optionen werden entsprechend formatiert.  
-     Bitte Kodierungsreihenfolge beachten: \*"Beispiel"\* ergibt *"Beispiel"*, "\*schlechtes Beispiel\*" ergibt "*schlechtes Beispiel*". (Das "l" läuft in das schließende Anführungszeichen.)  
+   Alle zuvor genannten Elemente, wenn diese im Kontext als Zitat erscheinen.  
+   Zum Beispiel folgt auf einen Codeblock mit Befehlen Text mit Erklärungen. Der im Text zitierte Befehl und seine Optionen werden entsprechend formatiert.  
+   Bitte Kodierungsreihenfolge beachten: \*"Beispiel"\* ergibt *"Beispiel"*, "\*schlechtes Beispiel\*" ergibt "*schlechtes Beispiel*". (Das "l" läuft in das schließende Anführungszeichen.)  
 
 5. kursiv  
-   - bei Verwendung in textlichem Kontext:  
-     Dezente Betonung von Textstellen. (Bitte sparsam verwenden.)  
+   bei Verwendung in textlichem Kontext:  
+   Dezente Betonung von Textstellen. (Bitte sparsam verwenden.)  
 
 6. kursiv und hervorgehoben  
-   - Zur Zeit nicht verwendet.
+   Zur Zeit nicht verwendet.
 
 ## Sonstiger MD-Code
 
