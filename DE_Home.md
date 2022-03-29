@@ -176,7 +176,7 @@ Andere Dateien ohne vorangestellte vierstellige Ziffer betreffen Kapitel, die in
 
 5. kursiv  
    - bei Verwendung in textlichem Kontext:  
-     - Dezente Betonung von Textstellen. (Bitte sparsam verwenden.)  
+     Dezente Betonung von Textstellen. (Bitte sparsam verwenden.)  
 
 6. kursiv und hervorgehoben  
    - Zur Zeit nicht verwendet.
