@@ -29,12 +29,10 @@ Andere Dateien ohne vorangestellte vierstellige Ziffer betreffen Kapitel, die in
 
 ## MD-Code für Blockelemente
 
-1. Titel
-
+1. Titel  
    Jede .md-Datei benötigt in der ersten Zeile einen Titel in der Notation **`% Mein Titel`**. Der Text des Titels darf ruhig von der ersten im Dokument verwendeten Überschrift abweichen. Er ist für die Erstellung der .html-Dateien notwendig und wird im Webbrowser in der Titelzeile oder dem Tab angezeigt.
 
-2. Überschriften
-
+2. Überschriften  
    + Überschriftenklassen:  
      + **#**  
        Nur für Hauptgruppen und nur einmal in der ersten Datei der Hauptgruppe verwenden.  
@@ -60,8 +58,7 @@ Andere Dateien ohne vorangestellte vierstellige Ziffer betreffen Kapitel, die in
      + Bitte Überschriften sparsam einsetzen.  
        Eine Überschrift, dann ein Absatz mit zwei oder drei Zeilen und wieder eine Überschrift ist Unsinn.
 
-3. Link zu Überschriften
-
+3. Link zu Überschriften  
    Soll auf Handbuch interne Seiten verlinkt werden, muss der Link immer den Dateinamen und einen Anker enthalten.
 
    + Richtige Schreibweise des Link  
@@ -76,8 +73,7 @@ Andere Dateien ohne vorangestellte vierstellige Ziffer betreffen Kapitel, die in
 4. Überschriftenlisten  
    Die Dateien [headinglinks-de-by-file](https://github.com/siduction/sidu-manual/blob/WIP/development/headinglinks-de-by-file) und [headinglinks-de-by-text](https://github.com/siduction/sidu-manual/blob/WIP/development/headinglinks-de-by-text) unterstützen dich beim Verlinken auf Handbuch internen Seiten.
 
-5. Warnungen
-
+5. Warnungen  
    Bei besonders wichtigen Hinweisen die Zeilen quoten: "> "  
    Das erzeugt in MD ein Zitat (einen Einzug mit grauem, senkrechten Balken und ausgegrauter Schrift), in PDF- und .html-Dokumenten ein farblich hinterlegtes Blockelement mit Padding.
 
@@ -95,8 +91,7 @@ Andere Dateien ohne vorangestellte vierstellige Ziffer betreffen Kapitel, die in
        > Damit gehen alle Daten verloren!
        ~~~
 
-6. Footer in den neuen Dateien
-
+6. Footer in den neuen Dateien  
    Die letzte Zeile der .md-Dateien enthält den Bearbeitungshinweis in HTML-Notation:
 
    ~~~
@@ -105,8 +100,7 @@ Andere Dateien ohne vorangestellte vierstellige Ziffer betreffen Kapitel, die in
 
    Er wird in .md-Dateien (nur lokal im FF) und .html-Dateien rechtsbündig, verkleinert und ausgegraut dargestellt.
 
-7. Quellcode Block
-
+7. Quellcode Block  
    Innerhalb dieses Bereiches findet kein parsen durch MarkDown statt. Die zusätzlichen Textauszeichnungen **\***, **\*\***, **\`** und **\~~** haben keine Wirkung auf den Text und werden, ebenso wie codierte Zeichen **`&gth;`**, literal dargestellt.
 
    + **Absätze, Qellcode**  
@@ -129,19 +123,19 @@ Andere Dateien ohne vorangestellte vierstellige Ziffer betreffen Kapitel, die in
 
     So sieht der md-Code aus:
 
-~~~
-    * Text
+    ~~~
+        * Text
 
-      ~~~
-      Code_Block
-      ~~~
+          ~~~
+          Code_Block
+          ~~~
 
-      * Text
+          * Text
 
-        ~~~
-        Code_Block_2
-        ~~~
-~~~
+            ~~~
+            Code_Block_2
+            ~~~
+    ~~~
 
 ## MD-Code für Inline Elemente
 
@@ -154,6 +148,7 @@ Andere Dateien ohne vorangestellte vierstellige Ziffer betreffen Kapitel, die in
    - Bezeichnung von Tasten  
      Zum Beispiel **`ALT`**+**`CTRL`**+**`F2`** oder **`Enter`**  
      Bitte keine Leerzeichen vor und hinter dem "+".  
+
 2. hervorgehoben  
    In Anlehnung an 1. bei Verwendung in technischem Kontext.  
    Die Codierung erfolgt mit einfachem Asterisk und Backtick \*\` unmittelbar vor und in umgedrehter Reihenfolge unmittelbar hinter dem zu markierenden Text.  
@@ -163,6 +158,7 @@ Andere Dateien ohne vorangestellte vierstellige Ziffer betreffen Kapitel, die in
      Zum Beispiel `dev wifi show`, vergleiche unter 1. den vollständigen Befehl.  
    - Variablen  
      Zum Beispiel `IFS`  
+
 3. fett  
    - bei Verwendung in technischem Kontext:  
      - Benutzernamen, Gruppennamen  
@@ -172,13 +168,16 @@ Andere Dateien ohne vorangestellte vierstellige Ziffer betreffen Kapitel, die in
    - bei Verwendung in textlichem Kontext:  
      - Starke Betonung von Textstellen. (Bitte sparsam verwenden.)  
      - Gelegentlich Ersatz für Überschriften 4. Ordnung (####).  
+
 4. kursiv und Anführungszeichen  
    - Alle zuvor genannten Elemente, wenn diese im Kontext als Zitat erscheinen.  
      Zum Beispiel folgt auf einen Codeblock mit Befehlen Text mit Erklärungen. Der im Text zitierte Befehl und seine Optionen werden entsprechend formatiert.  
      Bitte Kodierungsreihenfolge beachten: \*"Beispiel"\* ergibt *"Beispiel"*, "\*schlechtes Beispiel\*" ergibt "*schlechtes Beispiel*". (Das "l" läuft in das schließende Anführungszeichen.)  
+
 5. kursiv  
    - bei Verwendung in textlichem Kontext:  
      - Dezente Betonung von Textstellen. (Bitte sparsam verwenden.)  
+
 6. kursiv und hervorgehoben  
    - Zur Zeit nicht verwendet.
 
