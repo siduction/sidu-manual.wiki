@@ -77,19 +77,19 @@ Andere Dateien ohne vorangestellte vierstellige Ziffer betreffen Kapitel, die in
    Bei besonders wichtigen Hinweisen die Zeilen quoten: "> "  
    Das erzeugt in MD ein Zitat (einen Einzug mit grauem, senkrechten Balken und ausgegrauter Schrift), in PDF- und .html-Dokumenten ein farblich hinterlegtes Blockelement mit Padding.
 
-   + **Zeilenumbruch** innerhalb der Warnungen:  
-       Die Zeilen müssen mit zwei Leerzeichen enden!  
-       Beispiel:
+   + Zeilenumbruch innerhalb der Warnungen:  
+     Die Zeilen müssen mit zwei Leerzeichen enden!  
+     Beispiel:
     
-       > **Achtung:**  
-       > Damit gehen alle Daten verloren!
+     > **Achtung:**  
+     > Damit gehen alle Daten verloren!
 
-       So sieht der Qulltext aus:
+     So sieht der Qulltext aus:
     
-       ~~~
-       > **Achtung**  
-       > Damit gehen alle Daten verloren!
-       ~~~
+     ~~~
+     > **Achtung**  
+     > Damit gehen alle Daten verloren!
+     ~~~
 
 6. Footer in den neuen Dateien  
    Die letzte Zeile der .md-Dateien enthält den Bearbeitungshinweis in HTML-Notation:
@@ -103,7 +103,7 @@ Andere Dateien ohne vorangestellte vierstellige Ziffer betreffen Kapitel, die in
 7. Quellcode Block  
    Innerhalb dieses Bereiches findet kein parsen durch MarkDown statt. Die zusätzlichen Textauszeichnungen **\***, **\*\***, **\`** und **\~~** haben keine Wirkung auf den Text und werden, ebenso wie codierte Zeichen **`&gth;`**, literal dargestellt.
 
-   + **Absätze, Qellcode**  
+   + Absätze, Qellcode  
      Vor und nach dem Block jeweils eine Leerzeile einfügen. Die erste und die letzte Zeile besteht aus drei Tilden "\~\~\~". Dies hat gegenüber der Einrückung um vier Leerzeichen zwei wichtige Vorteile.  
      + Es ist Syntax Highlighting realisierbar, indem nach den ersten Tilden der Dialekt angegeben wird. z.B.: \~\~\~sh  
      + Die Einrückungen innerhalb von Listen sind für Code-Blöcke und Text bei Verwendung der Tilden gleich. Wenn nur Leerzeicheneinrückung für beide Funktionen vorgenommen wird, geht spätestens ab der zweiten Ebene die Übersicht und damit die Lesbarkeit komplett verloren.  
