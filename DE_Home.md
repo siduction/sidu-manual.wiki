@@ -6,7 +6,7 @@ Wir haben den Branch "WIP". Bitte nur darin am Handbuch arbeiten.
 
 ## Hinweise für Autoren
 
-Eine Übersicht und den Status der MarkDown Dokumente innerhalb des siduction Handbuchs enthält die Wiki-Seite [DE_Status-der-Handbuchseiten](https://github.com/siduction/sidu-manual/wiki/DE_Status-der-Handbuchseiten).
+Eine Übersicht und den Status der MarkDown Dokumente innerhalb des siduction Handbuchs enthält die Wiki-Seite [DE_Status-der-Handbuchseiten](https://github.com/siduction/sidu-manual/wiki/DE_Status-der-Handbuchseiten). Wenn eine neue Seite erstellt wird, bitte ein Issue anlegen und die Statusseite erweitern.
 
 Um Handbuchseiten online zu bearbeiten einfach in der Statusseite die Dateinamen auswählen oder in den Ordner https://github.com/siduction/sidu-manual/tree/WIP/data/de wechseln und dort die Datei auswählen.
 
@@ -15,7 +15,7 @@ Die Einstellungen des Plugin lauten:
 markdown "github"  
 code style "default"
 
-In Bezug auf Markdown halten wir uns an die [GitHub Flavored Markdown Spec](https://github.github.com/gfm/) und die hier unter *Überblick MD-Code* genannten Spezifikationen.
+In Bezug auf Markdown halten wir uns an die [GitHub Flavored Markdown Spec](https://github.github.com/gfm/) und die nachfolgend genannten Spezifikationen.
 
 ## Dateinamen
 
@@ -27,7 +27,7 @@ Lücken in der Ziffernfolge sind für die Erzeugung der .html-Dateien und des PD
 Gleichnamige Dateien ohne vorangestellte vierstellige Ziffer dienen der Verbesserung und Aktualisierung bereits veröffentlichter Kapitel.  
 Andere Dateien ohne vorangestellte vierstellige Ziffer betreffen Kapitel, die in Zukunft in das Handbuch eingehen.
 
-## Überblick MD-Code
+## MD-Code für Blockelemente
 
 ### Titel
 
@@ -62,7 +62,7 @@ Jede .md-Datei benötigt in der ersten Zeile einen Titel in der Notation **`% Me
 
 ### Link zu Überschriften
 
-Soll auf Handbuch interne Seiten verlinkt werden, **muss** der Link **immer** einen Anker (#name-der-überschrift) enthalten.
+Soll auf Handbuch interne Seiten verlinkt werden, muss der Link immer den Dateinamen und einen Anker enthalten.
 
 + Richtige Schreibweise des Link  
   Nach dem Dateinamen folgt immer die Raute "#" und die Zielüberschrift (Sprungadresse bzw. Anker).  
@@ -76,20 +76,38 @@ Soll auf Handbuch interne Seiten verlinkt werden, **muss** der Link **immer** ei
 + Überschriftenlisten  
   Die Dateien [headinglinks-de-by-file](https://github.com/siduction/sidu-manual/blob/WIP/development/headinglinks-de-by-file) und [headinglinks-de-by-text](https://github.com/siduction/sidu-manual/blob/WIP/development/headinglinks-de-by-text) unterstützen dich beim Verlinken auf Handbuch internen Seiten.
 
-### Hervorgehobener Text
+### Warnungen
 
-Innerhalb dieser Bereiche findet kein parsen durch MarkDown statt. Die zusätzlichen Textauszeichnungen **\***, **\*\***, **\`** und **\~~** haben keine Wirkung auf den Text und werden, ebenso wie codierte Zeichen **`&gth;`**, literal dargestellt.
+Bei besonders wichtigen Hinweisen die Zeilen quoten: "> "  
+Das erzeugt in MD ein Zitat (einen Einzug mit grauem, senkrechten Balken und ausgegrauter Schrift), in PDF- und .html-Dokumenten ein farblich hinterlegtes Blockelement mit Padding.
 
-+ **inline Bereiche** werden mit  
-  Backtick \` `(normaler Text)`,  
-  Asterisk und Backtick \*\` *`(kursiver Text)`*  
-  doppeltem Asterisk und Backtick \*\*\` **`(fetter Text)`**  
-  vor und in umgedrehter Reihenfolge hinter dem zu markierenden Text  und ohne Leerzeichen dargestellt.
-  
-  ~~~
-  Beispiel:
-  **`(fetter Text)`**
-  ~~~
++ **Zeilenumbruch** innerhalb der Warnungen:  
+    Die Zeilen müssen mit zwei Leerzeichen enden!  
+    Beispiel:
+    
+    > **Achtung:**  
+    > Damit gehen alle Daten verloren!
+
+    So sieht der Qulltext aus:
+    
+    ~~~
+    > **Achtung**  
+    > Damit gehen alle Daten verloren!
+    ~~~
+
+### Footer in den neuen Dateien
+
+Die letzte Zeile der .md-Dateien enthält den Bearbeitungshinweis in HTML-Notation:
+
+~~~
+<div id="rev">Zuletzt bearbeitet: 2021-05-04</div>
+~~~
+
+Er wird in .md-Dateien (nur lokal im FF) und .html-Dateien rechtsbündig, verkleinert und ausgegraut dargestellt.
+
+### Quellcode Block
+
+Innerhalb dieses Bereiches findet kein parsen durch MarkDown statt. Die zusätzlichen Textauszeichnungen **\***, **\*\***, **\`** und **\~~** haben keine Wirkung auf den Text und werden, ebenso wie codierte Zeichen **`&gth;`**, literal dargestellt.
 
 + **Absätze, Qellcode**  
   Vor und nach dem Block jeweils eine Leerzeile einfügen. Die erste und die letzte Zeile besteht aus drei Tilden "\~\~\~". Dies hat gegenüber der Einrückung um vier Leerzeichen zwei wichtige Vorteile.  
@@ -125,39 +143,48 @@ Innerhalb dieser Bereiche findet kein parsen durch MarkDown statt. Die zusätzli
         ~~~
 ~~~
 
-### Warnungen
+## MD-Code für Inline Elemente
 
-Bei besonders wichtigen Hinweisen die Zeilen quoten: "> "  
-Das erzeugt in MD ein Zitat (einen Einzug mit grauem, senkrechten Balken und ausgegrauter Schrift), in PDF- und .html-Dokumenten ein farblich hinterlegtes Blockelement mit Padding.
+1. fett und hervorgehoben  
+   Nur zur Verwendung in technischem Kontext für Text, der in dieser Form direkt in ein Terminal eingegeben werden kann, oder eine Ausgabe des Terminals darstellt.  
+   Innerhalb des hervorgehobenen Bereiches findet kein parsen durch MarkDown statt. Die zusätzlichen Textauszeichnungen **\***, **\*\***, **\`** und **\~~** haben keine Wirkung auf den Text und werden, ebenso wie codierte Zeichen **`&gth;`**, literal dargestellt.  
+   Die Darstellung wird mit doppeltem Asterisk und Backtick \*\*\` unmittelbar vor und in umgedrehter Reihenfolge unmittelbar hinter dem zu markierenden Text erzeugt.  
+   - Inline Code, analog zu Quellcodeblöcken.  
+     Zum Beispiel **`nmcli dev wifi show`**  
+   - Bezeichnung von Tasten  
+     Zum Beispiel **`ALT`**+**`CTRL`**+**`F2`** oder **`Enter`**  
+     Bitte keine Leerzeichen vor und hinter dem "+".  
+2. hervorgehoben  
+   In Anlehnung an 1. bei Verwendung in technischem Kontext.  
+   Die Codierung erfolgt mit einfachem Asterisk und Backtick \*\` unmittelbar vor und in umgedrehter Reihenfolge unmittelbar hinter dem zu markierenden Text.  
+    - Alle Dateinamen, Programmnamen (sind ja auch Dateien) und Pfade  
+     Zum Beispiel `/home/user/filename` `Inkscape`  
+   - Befehlsoptionen und deren Werte  
+     Zum Beispiel `dev wifi show`, vergleiche unter 1. den vollständigen Befehl.  
+   - Variablen  
+     Zum Beispiel `IFS`  
+3. fett  
+   - bei Verwendung in technischem Kontext:  
+     - Benutzernamen, Gruppennamen  
+       Zum Beispiel **root** oder **user1** oder **www-data.developer**  
+     - Dateisystemtypen  
+       Zum Beispiel **ext4**  
+   - bei Verwendung in textlichem Kontext:  
+     - Starke Betonung von Textstellen. (Bitte sparsam verwenden.)  
+     - Gelegentlich Ersatz für Überschriften 4. Ordnung (####).  
+4. kursiv und Anführungszeichen  
+   - Alle zuvor genannten Elemente, wenn diese im Kontext als Zitat erscheinen.  
+     Zum Beispiel folgt auf einen Codeblock mit Befehlen Text mit Erklärungen. Der im Text zitierte Befehl und seine Optionen werden entsprechend formatiert.  
+     Bitte Kodierungsreihenfolge beachten: \*"Beispiel"\* ergibt *"Beispiel"*, "\*schlechtes Beispiel\*" ergibt "*schlechtes Beispiel*". (Das "l" läuft in das schließende Anführungszeichen.)  
+5. kursiv  
+   - bei Verwendung in textlichem Kontext:  
+     - Dezente Betonung von Textstellen. (Bitte sparsam verwenden.)  
+6. kursiv und hervorgehoben  
+   - Zur Zeit nicht verwendet.
 
-+ **Zeilenumbruch** innerhalb der Warnungen:  
-    Die Zeilen **müssen** mit **zwei Leerzeichen** enden!  
-    Beispiel:
-    
-    > **Achtung:**  
-    > Damit gehen alle Daten verloren!
+## Sonstiger MD-Code
 
-    So sieht der Qulltext aus:
-    
-    ~~~
-    > **Achtung**  
-    > Damit gehen alle Daten verloren!
-    ~~~
-
-### Footer in den neuen Dateien
-
-Die letzte Zeile der .md-Dateien enthält den Bearbeitungshinweis in HTML-Notation:
-
-~~~
-<div id="rev">Zuletzt bearbeitet: 2021-05-04</div>
-~~~
-
-Er wird in .md-Dateien (nur lokal im FF) und .html-Dateien rechtsbündig, verkleinert und ausgegraut dargestellt.
-
-### Tabellen, Listen , Link, sonstiges
-
-Alles weitere richtet sich nach [GitHub Flavored Markdown Spec](https://github.github.com/gfm/), allerdings mit einer Ausnahme.  
+Alles weitere, zum Beispiel Tabellen, Listen oder Link, richtet sich nach [GitHub Flavored Markdown Spec](https://github.github.com/gfm/), allerdings mit einer Ausnahme.  
 **Keine horizontalen Linen** verwenden.
 
-Stand 2022-02-19, Autor: akli
-
+Stand 2022-03-29, Autor: ak-li
