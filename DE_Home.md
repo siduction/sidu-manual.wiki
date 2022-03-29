@@ -1,18 +1,21 @@
 # Willkommen zum sidu-manual wiki!
 
 Wir haben den Branch "WIP". Bitte nur darin am Handbuch arbeiten.   
-Wer lieber online arbeitet, benutzt die [Liste der zu bearbeitenden Seiten](https://github.com/siduction/sidu-manual/wiki/DE_Status-der-Handbuchseiten) und klickt einen Datei an.
 
-**We need someone who can translate this document!**
+**Wir würden uns freuen, wenn du bei der Übersetzung in eine Sprache deiner Wahl helfen könntest.**
 
 ## Hinweise für Autoren
 
-der MarkDown Dokumente innerhalb des siduction Handbuchs.
+Eine Übersicht und den Status der MarkDown Dokumente innerhalb des siduction Handbuchs enthält die Wiki-Seite [DE_Status-der-Handbuchseiten](https://github.com/siduction/sidu-manual/wiki/DE_Status-der-Handbuchseiten).
 
-Ich habe mich an die [GitHub Flavored Markdown Spec](https://github.github.com/gfm/) gehalten und das Ergebnis mit dem **Markdown Viewer Webext** PlugIn für Firefox getestet. Die dabei verwendeten Einstellungen stehen in der Datei [/development/css_FF_Plugin_Markdown-Viewer-Webext](https://github.com/siduction/sidu-manual/blob/WIP/development/css_FF_Plugin_Markdown-Viewer-Webext).  
+Um Handbuchseiten online zu bearbeiten einfach in der Statusseite die Dateinamen auswählen oder in den Ordner https://github.com/siduction/sidu-manual/tree/WIP/data/de wechseln und dort die Datei auswählen.
+
+Um auf dem lokalen Rechner zu arbeiten einfach das Git-Repository des siduction Handbuchs klonen oder einen *Pull Request* durchführen. Damit das Ergebnis lokal annähernd vergleichbar dargestellt wird, verwenden wir Firefox mit dem *Markdown Viewer Webext* PlugIn. Die dabei verwendeten Einstellungen stehen in der Datei [/development/css_FF_Plugin_Markdown-Viewer-Webext](https://github.com/siduction/sidu-manual/blob/WIP/development/css_FF_Plugin_Markdown-Viewer-Webext).  
 Die Einstellungen des Plugin lauten:  
 markdown "github"  
 code style "default"
+
+In Bezug auf Markdown halten wir uns an die [GitHub Flavored Markdown Spec](https://github.github.com/gfm/) und die hier unter *Überblick MD-Code* genannten Spezifikationen.
 
 ## Dateinamen
 
