@@ -141,9 +141,9 @@ Andere Dateien ohne vorangestellte vierstellige Ziffer betreffen Kapitel, die in
 
 1. fett und hervorgehoben  
    Nur zur Verwendung in technischem Kontext für Text, der in dieser Form direkt in ein Terminal eingegeben werden kann, oder eine Ausgabe des Terminals darstellt.  
-   Innerhalb des hervorgehobenen Bereiches findet kein parsen durch MarkDown statt. Die zusätzlichen Textauszeichnungen **\***, **\*\***, **\`** und **\~~** haben keine Wirkung auf den Text und werden, ebenso wie codierte Zeichen **`&gth;`**, literal dargestellt.  
+   Innerhalb des hervorgehobenen Bereiches findet kein Parsen durch MarkDown statt. Die zusätzlichen Textauszeichnungen **\***, **\*\***, **\`** und **\~~** haben keine Wirkung auf den Text und werden, ebenso wie codierte Zeichen **`&gth;`**, literal dargestellt.  
    Die Darstellung wird mit doppeltem Asterisk und Backtick \*\*\` unmittelbar vor und in umgedrehter Reihenfolge unmittelbar hinter dem zu markierenden Text erzeugt.  
-   - Inline Code, analog zu Quellcodeblöcken.  
+   - Inline-Code, analog zu Quellcodeblöcken  
      Zum Beispiel **`nmcli dev wifi show`**  
    - Bezeichnung von Tasten  
      Zum Beispiel **`ALT`**+**`CTRL`**+**`F2`** oder **`Enter`**  
@@ -153,9 +153,9 @@ Andere Dateien ohne vorangestellte vierstellige Ziffer betreffen Kapitel, die in
    In Anlehnung an 1. bei Verwendung in technischem Kontext.  
    Die Codierung erfolgt mit einfachem Asterisk und Backtick \*\` unmittelbar vor und in umgedrehter Reihenfolge unmittelbar hinter dem zu markierenden Text.  
     - Alle Dateinamen, Programmnamen (sind ja auch Dateien) und Pfade  
-     Zum Beispiel `/home/user/filename` `Inkscape`  
+     Zum Beispiel `/home/user/filename`, `Inkscape`  
    - Befehlsoptionen und deren Werte  
-     Zum Beispiel `dev wifi show`, vergleiche unter 1. den vollständigen Befehl.  
+     Zum Beispiel `dev wifi show`; vergleiche unter 1. den vollständigen Befehl  
    - Variablen  
      Zum Beispiel `IFS`  
 
@@ -167,8 +167,8 @@ Andere Dateien ohne vorangestellte vierstellige Ziffer betreffen Kapitel, die in
      Zum Beispiel **ext4**  
 
    bei Verwendung in textlichem Kontext:  
-   - Starke Betonung von Textstellen. (Bitte sparsam verwenden.)  
-   - Gelegentlich Ersatz für Überschriften 4. Ordnung (####).  
+   - starke Betonung von Textstellen (Bitte sparsam verwenden.)  
+   - gelegentlich Ersatz für Überschriften 4. Ordnung (####)  
 
 4. kursiv und Anführungszeichen  
    Alle zuvor genannten Elemente, wenn diese im Kontext als Zitat erscheinen.  
@@ -177,14 +177,14 @@ Andere Dateien ohne vorangestellte vierstellige Ziffer betreffen Kapitel, die in
 
 5. kursiv  
    bei Verwendung in textlichem Kontext:  
-   Dezente Betonung von Textstellen. (Bitte sparsam verwenden.)  
+   dezente Betonung von Textstellen (Bitte sparsam verwenden.)  
 
 6. kursiv und hervorgehoben  
-   Zur Zeit nicht verwendet.
+   zur Zeit nicht verwendet
 
 ## Sonstiger MD-Code
 
 Alles weitere, zum Beispiel Tabellen, Listen oder Link, richtet sich nach [GitHub Flavored Markdown Spec](https://github.github.com/gfm/), allerdings mit einer Ausnahme.  
 **Keine horizontalen Linen** verwenden.
 
-Stand 2022-03-29, Autor: ak-li
+Stand 2022-03-30, Autor: davydych
