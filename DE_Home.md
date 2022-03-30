@@ -151,7 +151,7 @@ Andere Dateien ohne vorangestellte vierstellige Ziffer betreffen Kapitel, die in
 
 2. hervorgehoben  
    In Anlehnung an 1. bei Verwendung in technischem Kontext.  
-   Die Codierung erfolgt mit einfachem Asterisk und Backtick \*\` unmittelbar vor und in umgedrehter Reihenfolge unmittelbar hinter dem zu markierenden Text.  
+   Die Codierung erfolgt mit einem Backtick \` unmittelbar vor und unmittelbar hinter dem zu markierenden Text.  
     - Alle Dateinamen, Programmnamen (sind ja auch Dateien) und Pfade  
      zum Beispiel `/home/user/filename`, `Inkscape`  
    - Befehlsoptionen und deren Werte  
