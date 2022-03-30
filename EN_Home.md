@@ -141,49 +141,49 @@ Every .md file needs a title in the first line in the notation **`% My Title`**.
 
 ## MD code for inline elements
 
-1. Bold and highlighted  
+1. bold and highlighted  
    Only for use in a technical context for text that can be entered directly into a terminal in this form, or is an output of the terminal.  
-   No parsing by MarkDown takes place within these areas. The additional text markups **\***, **\*\***, **\`** and **\~~** have no effect on the text and are represented literal, just like coded characters **`&gth;`**.
+   No parsing by MarkDown takes place within these areas. The additional text markups **\***, **\*\***, **\`**, and **\~~** have no effect on the text and are represented literally, just like coded characters **`&gth;`**.
    The display is created with double asterisk and backtick \*\*\` immediately before and in reverse order immediately after the text to be marked.  
-   - Inline code, analogous to source code blocks.
-     For example **`nmcli dev wifi show`**.
-   - Designation of keys  
-     For example **`ALT`**+**`CTRL`**+**`F2`** or **`Enter`**.
+   - inline code, analogous to source code blocks
+     for example **`nmcli dev wifi show`**
+   - designation of keys  
+     for example **`ALT`**+**`CTRL`**+**`F2`** or **`Enter`**
 
-2. Highlighted  
+2. highlighted  
    Following 1. when used in the technical context.
    The display is created with single asterisk and backtick \*\*\` immediately before and in reverse order immediately after the text to be marked.  
-   - All file names, program names (they are also files) and paths  
-     For example `/home/user/filename` `Inkscape`
-   - Command options and their values  
-     For example `dev wifi show`, compare under 1. the complete command.
-   - Variables  
-     For example `IFS`.  
+   - all file names, program names (they are also files), and paths  
+     for example `/home/user/filename`, `Inkscape`
+   - command options and their values  
+     for example `dev wifi show`; cf. the complete command under 1.
+   - variables  
+     for example `IFS`  
 
-3. Bold  
+3. bold  
    when used in a technical context:
-   - User names, group names  
-     For example **root** or **user1** or **www-data.developer**.
-   - File system types  
-     For example **ext4**  
+   - user names, group names  
+     for example **root** or **user1** or **www-data.developer**
+   - file system types  
+     for example **ext4**  
 
    when used in a textual context:
-   - Strong emphasis on text passages. (Please use sparingly).
-   - Occasionally substitute for 4th order headings (####).  
+   - strong emphasis on text passages (Please use sparingly.)
+   - occasionally substitute for 4th order headings (####)  
 
-4. Italic and quotation marks  
-   All of the previously mentioned elements when they appear in context as a quote.  
+4. italic and quotation marks  
+   All of the previously mentioned elements when they appear as a quote in the respective context.  
    For example, a code block with commands is followed by text with explanations. The command quoted in the text and its options are formatted accordingly.
-   Please note coding order: \*"command"\* gives *"command"*, "\*bad command\*" gives "*bad command*". (The "d" runs into the closing quotation mark).
+   Please note coding order: \*"command"\* gives *"command"*, "\*bad command\*" gives "*bad command*". (The "d" runs into the closing quotation mark.)
 5. italic  
    when used in textual context:  
-   Discreet emphasis of text passages. (Please use sparingly).
-6. Italic and highlighted  
-   Currently not used.
+   discreet emphasis of text passages (Please use sparingly.)
+6. italic and highlighted  
+   currently not used
 
 ## Other MD code
 
 Everything else, for example tables, lists or link, is based on [GitHub Flavored Markdown Spec](https://github.github.com/gfm/), but with one exception.  
 **Do not use horizontal lines**.
 
-As of 2022/03/29, Author: ak-li
+As of 2022/03/30, Author: davydych
