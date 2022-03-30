@@ -144,27 +144,27 @@ Andere Dateien ohne vorangestellte vierstellige Ziffer betreffen Kapitel, die in
    Innerhalb des hervorgehobenen Bereiches findet kein Parsen durch MarkDown statt. Die zusätzlichen Textauszeichnungen **\***, **\*\***, **\`** und **\~~** haben keine Wirkung auf den Text und werden, ebenso wie codierte Zeichen **`&gth;`**, literal dargestellt.  
    Die Darstellung wird mit doppeltem Asterisk und Backtick \*\*\` unmittelbar vor und in umgedrehter Reihenfolge unmittelbar hinter dem zu markierenden Text erzeugt.  
    - Inline-Code, analog zu Quellcodeblöcken  
-     Zum Beispiel **`nmcli dev wifi show`**  
+     zum Beispiel **`nmcli dev wifi show`**  
    - Bezeichnung von Tasten  
-     Zum Beispiel **`ALT`**+**`CTRL`**+**`F2`** oder **`Enter`**  
+     zum Beispiel **`ALT`**+**`CTRL`**+**`F2`** oder **`Enter`**  
      Bitte keine Leerzeichen vor und hinter dem "+".  
 
 2. hervorgehoben  
    In Anlehnung an 1. bei Verwendung in technischem Kontext.  
    Die Codierung erfolgt mit einfachem Asterisk und Backtick \*\` unmittelbar vor und in umgedrehter Reihenfolge unmittelbar hinter dem zu markierenden Text.  
     - Alle Dateinamen, Programmnamen (sind ja auch Dateien) und Pfade  
-     Zum Beispiel `/home/user/filename`, `Inkscape`  
+     zum Beispiel `/home/user/filename`, `Inkscape`  
    - Befehlsoptionen und deren Werte  
-     Zum Beispiel `dev wifi show`; vergleiche unter 1. den vollständigen Befehl  
+     zum Beispiel `dev wifi show`; vergleiche unter 1. den vollständigen Befehl  
    - Variablen  
-     Zum Beispiel `IFS`  
+     zum Beispiel `IFS`  
 
 3. fett  
    bei Verwendung in technischem Kontext:  
    - Benutzernamen, Gruppennamen  
-     Zum Beispiel **root** oder **user1** oder **www-data.developer**  
+     zum Beispiel **root** oder **user1** oder **www-data.developer**  
    - Dateisystemtypen  
-     Zum Beispiel **ext4**  
+     zum Beispiel **ext4**  
 
    bei Verwendung in textlichem Kontext:  
    - starke Betonung von Textstellen (Bitte sparsam verwenden.)  
