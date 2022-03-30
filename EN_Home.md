@@ -52,11 +52,11 @@ Every .md file needs a title in the first line in the notation **`% My Title`**.
      ~~~
   
    + headings unique, concise and short  
-     + Headings that may be linked to must be unique.  
-     + Headings should be short.  
+     Headings that may be linked to must be unique.  
+     Headings should be short.  
    + Use headings sparingly.  
-     + Please use headings sparingly.  
-       A headline, then a paragraph of two or three lines, then another headline is nonsense.
+     Please use headings sparingly.  
+     A headline, then a paragraph of two or three lines, then another headline is nonsense.
 
 3. Link to headings  
    If you want to link to manual internal pages, the link must always contain the file name and an anchor.
@@ -152,7 +152,7 @@ Every .md file needs a title in the first line in the notation **`% My Title`**.
 
 2. highlighted  
    Following 1. when used in the technical context.
-   The display is created with single asterisk and backtick \*\*\` immediately before and in reverse order immediately after the text to be marked.  
+   The display is created with single backtick \` immediately before and immediately after the text to be marked.  
    - all file names, program names (they are also files), and paths  
      for example `/home/user/filename`, `Inkscape`
    - command options and their values  
