@@ -42,18 +42,18 @@ Andere Dateien ohne vorangestellte vierstellige Ziffer betreffen Kapitel, die in
      + **####**  
        Selten bis nicht anzutreffen in .md-Dateien.  
        Diese Überschriften integriert pandoc (LaTex) als fett ausgezeichneten Text in die erste Zeile des folgenden Absatzes. Das führt besonders bei folgenden Listen oder Tabellen zu unerwarteten und unerwünschten Effekten. Meistens ist eine Zeile mit fettem Text sinnvoller.  
-     + Sonderzeichen  
-       Erlaubt sind das **Leerzeichen**, der **Punkt** und der **Bindestrich** bzw. das Minuszeichen.  
-       Verboten sind diese, und noch viele weitere Zeichen, weil eine Verlinkung auf Überschriften mit diesen Zeichen nicht möglich ist:  
+   + Sonderzeichen  
+     Erlaubt sind das **Leerzeichen**, der **Punkt** und der **Bindestrich** bzw. das Minuszeichen.  
+     Verboten sind diese, und noch viele weitere Zeichen, weil eine Verlinkung auf Überschriften mit diesen Zeichen nicht möglich ist:  
   
-       ~~~
-       , ; : ! ? ^ " ´ ` ' „ “ § $ % & / \  
-       ( ) { } [ ] + * ~ # | < > » « &#8482 &gth;
-       ~~~
+     ~~~
+     , ; : ! ? ^ " ´ ` ' „ “ § $ % & / \  
+     ( ) { } [ ] + * ~ # | < > » « &#8482 &gth;
+     ~~~
   
-     + Überschriften einzigartig, prägnant und kurz  
-     + Überschriften, auf die eventuell verlinkt wird, müssen einzigartig sein.  
-     + Überschriften sollen kurz sein.  
+   + Überschriften einzigartig, prägnant und kurz  
+     Überschriften, auf die eventuell verlinkt wird, müssen einzigartig sein.  
+     Überschriften sollen kurz sein.  
    + Sparsam mit Überschriften umgehen  
      Bitte Überschriften sparsam einsetzen.  
      Eine Überschrift, dann ein Absatz mit zwei oder drei Zeilen und wieder eine Überschrift ist Unsinn.
