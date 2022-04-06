@@ -43,8 +43,8 @@ Wenn eine Datei bearbeitet wird, bitte den NIC eintragen.
 | [0204-cheatcodes_de.md](../blob/WIP/data/de/0204-cheatcodes_de.md) |  |  |  |  | RC3 |  |
 | [0206-iso-dl_de.md](../blob/WIP/data/de/0206-iso-dl_de.md) |  |  |  |  | RC3 |  |
 | [0207-iso-to-usb-sd_de.md](../blob/WIP/data/de/0207-iso-to-usb-sd_de.md) |  |  |  |  | RC3 |  |
-| [0208-iso-to-dvd_de.md](../blob/WIP/data/de/0208-iso-to-dvd_de.md) |  |  |  | RC2 |  |  |
-| [0209-no-gui-burn_de.md](../blob/WIP/data/de/0209-no-gui-burn_de.md) |  |  |  | RC2 |  |  |
+| [0208-iso-to-dvd_de.md](../blob/WIP/data/de/0208-iso-to-dvd_de.md) |  |  |  | | RC3 |  |
+| [0209-no-gui-burn_de.md](../blob/WIP/data/de/0209-no-gui-burn_de.md) |  |  |  |  | RC3 |  |
 | [0300-install_de.md](../blob/WIP/data/de/0300-install_de.md) |  |  |  | RC2 |  |  |
 | [0301-hd-install_de.md](../blob/WIP/data/de/0301-hd-install_de.md) |  |  |  |  | RC3 |  |
 | [0302-hd-ins-fromiso_de.md](../blob/WIP/data/de/0302-hd-ins-fromiso_de.md) |  |  |  |  | RC3 |  |
