@@ -106,7 +106,7 @@ Every .md file needs a title in the first line in the notation **`% My Title`**.
    No parsing by MarkDown takes place within these areas. The additional text markups **\***, **\*\***, **\`** and **\~~** have no effect on the text and are represented literal, just like coded characters **`&gth;`**.
 
    + Start and end of the code block  
-     Insert a blank line before and after each block. The first and the last line consists of three tildes "\~~~". This has two important advantages over indenting by four spaces.   
+     Insert a blank line before and after each block. The first and the last line consists of three tildes "\~~~". Compared to indenting by four spaces, this has the great advantage that the source text remains easily readable.  
    + No syntax highlighting  
      We do not use syntax highlighting because the display of code blocks and inline code has been adapted to the needs of people with color vision deficiency.   
    + Line breaks in code blocks  
