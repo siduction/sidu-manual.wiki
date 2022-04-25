@@ -100,37 +100,51 @@ Andere Dateien ohne vorangestellte vierstellige Ziffer betreffen Kapitel, die in
 
    Er wird in .md-Dateien (nur lokal im FF) und .html-Dateien rechtsbündig, verkleinert und ausgegraut dargestellt.
 
-7. Quellcode Block  
+7. Codeblock  
    Innerhalb dieses Bereiches findet kein parsen durch MarkDown statt. Die zusätzlichen Textauszeichnungen **\***, **\*\***, **\`** und **\~~** haben keine Wirkung auf den Text und werden, ebenso wie codierte Zeichen **`&gth;`**, literal dargestellt.
 
-   + Absätze, Qellcode  
-     Vor und nach dem Block jeweils eine Leerzeile einfügen. Die erste und die letzte Zeile besteht aus drei Tilden "\~\~\~". Dies hat gegenüber der Einrückung um vier Leerzeichen zwei wichtige Vorteile.  
-     + Es ist Syntax Highlighting realisierbar, indem nach den ersten Tilden der Dialekt angegeben wird. z.B.: \~\~\~sh  
-     + Die Einrückungen innerhalb von Listen sind für Code-Blöcke und Text bei Verwendung der Tilden gleich. Wenn nur Leerzeicheneinrückung für beide Funktionen vorgenommen wird, geht spätestens ab der zweiten Ebene die Übersicht und damit die Lesbarkeit komplett verloren.  
-       Im unteren Beispiel (mit Tilden) sind die Einrückungen für beide Ebenen und Funktionen identisch. Quellcode und Bildschirmanzeige gleichen sich bis auf die am Bildschirm nicht sichtbaren Tilden.  
+   + Anfang und Ende des Codeblocks  
+     Vor und nach dem Block jeweils eine Leerzeile einfügen. Die erste und die letzte Zeile besteht aus drei Tilden "\~\~\~". Dies hat gegenüber der Einrückung um vier Leerzeichen den großen Vorteil, dass der Quelltext gut lesbar bleibt.  
+   + Kein Syntax Highlighting  
+     Wir verwenden kein Syntax Highlighting, da die Darstellung der Codeblöcke und des Inlinecodes farblich an die Erfordernisse von Menschen mit Farbsehschwäche angepasst wurde.  
+   + Zeilenumbruch in Codeblöcken  
+     Im PDF-Handbuch werden innerhalb von Codeblöcken die Zeilen bei mehr als 60 Zeichen, und bei Codeblöcken innerhalb von Listen bei mehr als 55 Zeichen, umgebrochen. Wann immer es möglich und sinnvoll ist, sollten die Zeilen innerhalb von Codeblöcken nicht länger sein, damit eine optisch gute Darstellung im PDF erreicht wird.  
+   + Codeblöcke in Listen  
+     Bei der Verwendung von Tilden für Code-Blöcke innerhalb von Listen bleibt der md-Code gut lesbar. Würde man stattdessen Einrückungen für die Code-Blöcke benutzen, geht spätestens ab der zweiten Ebene die Übersicht und damit die Lesbarkeit komplett verloren.  
+     Im unteren Beispiel (mit Tilden) sind die Einrückungen für beide Ebenen und Funktionen identisch. Quellcode und Bildschirmanzeige gleichen sich bis auf die am Bildschirm nicht sichtbaren Tilden.  
     
-    * Text
-
-      ~~~     
+    Musterliste:
+    
+    * Listenpunkt  
+      Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy  
+      eirmod tempor invidunt ut labore et dolore magna aliquyam
+      
+      ~~~
       Code_Block  
-      ~~~  
+      ~~~
 
-      * Text  
+      * Unterpunkt  
+      Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy  
+      eirmod tempor invidunt ut labore et dolore magna aliquyam
 
-        ~~~  
+        ~~~
         Code_Block_2  
-        ~~~  
+        ~~~
 
     So sieht der md-Code aus:
 
     ~~~
-        * Text
+        * Listenpunkt
+          Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy
+          eirmod tempor invidunt ut labore et dolore magna aliquyam
 
           ~~~
           Code_Block
           ~~~
 
-          * Text
+          * Unterpunkt
+            Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy
+            eirmod tempor invidunt ut labore et dolore magna aliquyam
 
             ~~~
             Code_Block_2
@@ -187,4 +201,4 @@ Andere Dateien ohne vorangestellte vierstellige Ziffer betreffen Kapitel, die in
 Alles weitere, zum Beispiel Tabellen, Listen oder Link, richtet sich nach [GitHub Flavored Markdown Spec](https://github.github.com/gfm/), allerdings mit einer Ausnahme.  
 **Keine horizontalen Linen** verwenden.
 
-Stand 2022-03-30, Autor: davydych
+Stand 2022-04-25, Autor: davydych / ak-li

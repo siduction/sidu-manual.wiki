@@ -102,22 +102,30 @@ Every .md file needs a title in the first line in the notation **`% My Title`**.
 
 
 
-7. Source code block  
+7. Code block  
    No parsing by MarkDown takes place within these areas. The additional text markups **\***, **\*\***, **\`** and **\~~** have no effect on the text and are represented literal, just like coded characters **`&gth;`**.
 
-   + Paragraphs, source code  
+   + Start and end of the code block  
      Insert a blank line before and after each block. The first and the last line consists of three tildes "\~~~". This has two important advantages over indenting by four spaces.  
-     + Syntax highlighting can be realized by specifying the dialect after the first tildes. e.g.: \~\~\~sh  
-     + Indentation within lists is the same for code blocks and text when using the tildes. If only space indentation is used for both functions, at the latest from the second level the overview and thus the readability is completely lost.  
+   + Kein Syntax Highlighting  
+     Wir verwenden kein Syntax Highlighting, da die Darstellung der Codeblöcke und des Inlinecodes farblich an die Erfordernisse von Menschen mit Farbsehschwäche angepasst wurde.  
+   + Zeilenumbruch in Codeblöcken  
+     Im PDF-Handbuch werden innerhalb von Codeblöcken die Zeilen bei mehr als 60 Zeichen, und bei Codeblöcken innerhalb von Listen bei mehr als 55 Zeichen, umgebrochen. Wann immer es möglich und sinnvoll ist, sollten die Zeilen innerhalb von Codeblöcken nicht länger sein, damit eine optisch gute Darstellung im PDF erreicht wird.  
+   + Codeblöcke in Listen  
+     Bei der Verwendung von Tilden für Code-Blöcke innerhalb von Listen bleibt der md-Code gut lesbar. Würde man stattdessen Einrückungen für die Code-Blöcke benutzen, geht spätestens ab der zweiten Ebene die Übersicht und damit die Lesbarkeit komplett verloren.  
        In the example below (with tildes), the indentations for both levels and functions are identical. Source code and screen display are the same except for the tildes which are not visible on the screen.  
     
-       * Text
-
+       * List item  
+         Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy  
+         eirmod tempor invidunt ut labore et dolore magna aliquyam  
+         
          ~~~     
          Code_Block  
          ~~~  
 
-         * Text  
+         * Subitem  
+         Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy  
+         eirmod tempor invidunt ut labore et dolore magna aliquyam
 
            ~~~  
            Code_Block_2  
@@ -126,13 +134,17 @@ Every .md file needs a title in the first line in the notation **`% My Title`**.
        This is what the md code looks like:
 
        ~~~
-           * Text
+           * List item
+             Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy  
+             eirmod tempor invidunt ut labore et dolore magna aliquyam
 
              ~~~
              Code_Block
              ~~~
 
-             * Text
+             * Subitem
+               Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy  
+               eirmod tempor invidunt ut labore et dolore magna aliquyam
 
                ~~~
                Code_Block_2
