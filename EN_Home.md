@@ -106,13 +106,13 @@ Every .md file needs a title in the first line in the notation **`% My Title`**.
    No parsing by MarkDown takes place within these areas. The additional text markups **\***, **\*\***, **\`** and **\~~** have no effect on the text and are represented literal, just like coded characters **`&gth;`**.
 
    + Start and end of the code block  
-     Insert a blank line before and after each block. The first and the last line consists of three tildes "\~~~". This has two important advantages over indenting by four spaces.  
-   + Kein Syntax Highlighting  
-     Wir verwenden kein Syntax Highlighting, da die Darstellung der Codeblöcke und des Inlinecodes farblich an die Erfordernisse von Menschen mit Farbsehschwäche angepasst wurde.  
-   + Zeilenumbruch in Codeblöcken  
-     Im PDF-Handbuch werden innerhalb von Codeblöcken die Zeilen bei mehr als 60 Zeichen, und bei Codeblöcken innerhalb von Listen bei mehr als 55 Zeichen, umgebrochen. Wann immer es möglich und sinnvoll ist, sollten die Zeilen innerhalb von Codeblöcken nicht länger sein, damit eine optisch gute Darstellung im PDF erreicht wird.  
-   + Codeblöcke in Listen  
-     Bei der Verwendung von Tilden für Code-Blöcke innerhalb von Listen bleibt der md-Code gut lesbar. Würde man stattdessen Einrückungen für die Code-Blöcke benutzen, geht spätestens ab der zweiten Ebene die Übersicht und damit die Lesbarkeit komplett verloren.  
+     Insert a blank line before and after each block. The first and the last line consists of three tildes "\~~~". This has two important advantages over indenting by four spaces.   
+   + No syntax highlighting  
+     We do not use syntax highlighting because the display of code blocks and inline code has been adapted to the needs of people with color vision deficiency.   
+   + Line breaks in code blocks  
+     Inside of code blocks in the PDF manual, line breaks are applied to lines with more than 60 characters and, if the code block is part of a list, to lines with more than 55 characters. Whenever possible and reasonable, the lines inside of code blocks should not be any longer to achieve a good visual display in the PDF.  
+   + Code blocks in lists  
+     Using tildes for code blocks inside of lists ensures a good readability of the md code. If indentations were used instead, the overview and thus the readability would be destroyed from the second level on.  
        In the example below (with tildes), the indentations for both levels and functions are identical. Source code and screen display are the same except for the tildes which are not visible on the screen.  
     
        * List item  
