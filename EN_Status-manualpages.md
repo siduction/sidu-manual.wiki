@@ -19,8 +19,7 @@ At the moment, as of mid-July 2021, the German translation work is done, and we 
 ## Other  
 The special CSS code for the warnings, code and span areas is not available on github. The test of the layout should therefore be done locally on your own PC with the settings described in the readme. 
 
-Updated: 2022/Apr/07
-
+Updated: 2022/May/01
 ---
 
 If a file is being edited, please enter the NIC.
@@ -37,10 +36,10 @@ If a file is being edited, please enter the NIC.
 | [0201-cd-content_en.md](../blob/WIP/data/en/0201-cd-content_en.md) |  |  |  | RC3 |  |
 | [0202-live-mode_en.md](../blob/WIP/data/en/0202-live-mode_en.md) |  |  |  | RC3 |  |
 | [0204-cheatcodes_en.md](../blob/WIP/data/en/0204-cheatcodes_en.md) |  |  |  | RC3 |  |
-| [0206-iso-dl_en.md](../blob/WIP/data/en/0206-iso-dl_en.md) |  |  | RC2 |  |  |
-| [0207-iso-to-usb-sd_en.md](../blob/WIP/data/en/0207-iso-to-usb-sd_en.md) |  |  | RC2 |  |  |
-| [0208-iso-to-dvd_en.md](../blob/WIP/data/en/0208-iso-to-dvd_en.md) |  |  | RC2 |  |  |
-| [0209-no-gui-burn_en.md](../blob/WIP/data/en/0209-no-gui-burn_en.md) |  |  | RC2 |  |  |
+| [0206-iso-dl_en.md](../blob/WIP/data/en/0206-iso-dl_en.md) |  |  |  | RC3 |  |
+| [0207-iso-to-usb-sd_en.md](../blob/WIP/data/en/0207-iso-to-usb-sd_en.md) |  |  |  | RC3 |  |
+| [0208-iso-to-dvd_en.md](../blob/WIP/data/en/0208-iso-to-dvd_en.md) |  |  |  | RC3 |  |
+| [0209-no-gui-burn_en.md](../blob/WIP/data/en/0209-no-gui-burn_en.md) |  |  |  | RC3 |  |
 | [0300-install_en.md](../blob/WIP/data/en/0300-install_en.md) |  |  |  | RC3 |  |
 | [0301-hd-install_en.md](../blob/WIP/data/en/0301-hd-install_en.md) |  |  |  | RC3 |  |
 | [0302-hd-ins-fromiso_en.md](../blob/WIP/data/en/0302-hd-ins-fromiso_en.md) |  |  |  | RC3 |  |
