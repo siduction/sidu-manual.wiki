@@ -198,7 +198,7 @@ Andere Dateien ohne vorangestellte vierstellige Ziffer betreffen Kapitel, die in
 
 ## Sonstiger MD-Code
 
-Alles weitere, zum Beispiel Tabellen, Listen oder Link, richtet sich nach [GitHub Flavored Markdown Spec](https://github.github.com/gfm/), allerdings mit einer Ausnahme.  
+Alles weitere, zum Beispiel Tabellen, Listen, Link oder Graphiken richtet sich nach [GitHub Flavored Markdown Spec](https://github.github.com/gfm/), allerdings mit einer Ausnahme.  
 **Keine horizontalen Linen** verwenden.
 
 Stand 2022-04-25, Autor: davydych / ak-li
