@@ -28,7 +28,7 @@ Um ein möglichst gleichmäßiges Layout zu erreichen, bei der Verwendung des MD
 
 ---
 
-Aktualisiert: 2022-04-12
+Aktualisiert: 2022-11-02
 
 Wenn eine Datei bearbeitet wird, bitte den NIC eintragen.
 
@@ -72,7 +72,8 @@ Wenn eine Datei bearbeitet wird, bitte den NIC eintragen.
 | [0703-doas_de.md](../blob/WIP/data/de/0703-doas_de.md) |  |  |  | RC3 |  |
 | [0705-sys-admin-apt_de.md](../blob/WIP/data/de/0705-sys-admin-apt_de.md) |  |  |  | RC3  |  |
 | [0706-sys-admin-apt-localmirr_de.md](../blob/WIP/data/de/0706-sys-admin-apt-localmirr_de.md) |  |  |  | RC3 |  |
-| [0707-sys-admin-kern-upg_de.md](../blob/WIP/data/de/0707-sys-admin-kern-upg_de.md) |  |  |  | RC3 |  |
+| [0707-sys-admin-nala_de.md](../blob/WIP/data/de/0707-sys-admin-nala_de.md) |  | RC1 |  |  | akli |
+| [0708-sys-admin-kern-upg_de.md](../blob/WIP/data/de/0708-sys-admin-kern-upg_de.md) |  |  |  | RC3 |  |
 | [0710-systemd-start_de.md](../blob/WIP/data/de/0710-systemd-start_de.md) |  |  |  | RC3 | | 
 | [0711-systemd-unit-datei_de.md](../blob/WIP/data/de/0711-systemd-unit-datei_de.md) |  |  |  | RC3 |  |
 | [0712-systemd-service_de.md](../blob/WIP/data/de/0712-systemd-service_de.md) |  |  |  | RC3 |  |
