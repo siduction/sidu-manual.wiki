@@ -47,7 +47,7 @@ Wenn eine Datei bearbeitet wird, bitte den NIC eintragen.
 | [0208-iso-to-dvd_de.md](../blob/WIP/data/de/0208-iso-to-dvd_de.md) |  |  |  | RC3 |  |
 | [0209-no-gui-burn_de.md](../blob/WIP/data/de/0209-no-gui-burn_de.md) |  |  |  | RC3 |  |
 | [0300-install_de.md](../blob/WIP/data/de/0300-install_de.md) |  |  |  | RC3 |  |
-| [0301-hd-install_de.md](../blob/WIP/data/de/0301-hd-install_de.md) |  |  |  | RC3 |  |
+| [0301-hd-install_de.md](../blob/WIP/data/de/0301-hd-install_de.md) |  |  | RC2 |  | akli |
 | [0302-hd-ins-fromiso_de.md](../blob/WIP/data/de/0302-hd-ins-fromiso_de.md) |  |  |  | RC3 |  |
 | [0310-part-size-examp_de.md](../blob/WIP/data/de/0310-part-size-examp_de.md) |  |  |  | RC3 |  |
 | [0311-part-uuid_de.md](../blob/WIP/data/de/0311-part-uuid_de.md) |  |  |  | RC3 |  |
