@@ -67,7 +67,8 @@ If a file is being edited, please enter the NIC.
 | [0703-sys-admin-doas_en.md](../blob/WIP/data/en/0703-sys-admin-doas_en.md)|  |  |  | RC3 |  |
 | [0705-sys-admin-apt_en.md](../blob/WIP/data/en/0705-sys-admin-apt_en.md) |  |  |  | RC3  |  |
 | [0706-sys-admin-apt-localmirr_en.md](../blob/WIP/data/en/0706-sys-admin-apt-localmirr_en.md) |  |  |  | RC3 |  |
-| [0707-sys-admin-kern-upg_en.md](../blob/WIP/data/en/0707-sys-admin-kern-upg_en.md) |  |  | | RC3 |  |
+| [0707-sys-admin-nala_en.md](../blob/WIP/data/en/0707-sys-admin-nala_en.md) |  |  | | RC3 |  |
+| [0708-sys-admin-kern-upg_en.md](../blob/WIP/data/en/0707-sys-admin-kern-upg_en.md) |  |  | | RC3 |  |
 | [0710-systemd-start_en.md](../blob/WIP/data/en/0710-systemd-start_en.md) |  |  |  | RC3 |  | 
 | [0711-systemd-unit-datei_en.md](../blob/WIP/data/en/0711-systemd-unit-datei_en.md) |  |  |  | RC3  |  |
 | [0712-systemd-service_en.md](../blob/WIP/data/en/0712-systemd-service_en.md) |  |  |  | RC3 |  |
