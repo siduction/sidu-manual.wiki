@@ -28,7 +28,7 @@ Um ein möglichst gleichmäßiges Layout zu erreichen, bei der Verwendung des MD
 
 ---
 
-Aktualisiert: 2022-11-02
+Aktualisiert: 2022-11-18
 
 Wenn eine Datei bearbeitet wird, bitte den NIC eintragen.
 
@@ -49,7 +49,7 @@ Wenn eine Datei bearbeitet wird, bitte den NIC eintragen.
 | [0300-install_de.md](../blob/WIP/data/de/0300-install_de.md) |  |  |  | RC3 |  |
 | [0301-hd-install_de.md](../blob/WIP/data/de/0301-hd-install_de.md) |  |  | RC2 |  | akli |
 | [0302-hd-ins-fromiso_de.md](../blob/WIP/data/de/0302-hd-ins-fromiso_de.md) |  |  |  | RC3 |  |
-| [0310-part-size-examp_de.md](../blob/WIP/data/de/0310-part-size-examp_de.md) |  |  |  | RC3 |  |
+| [0310-part-size-examp_de.md](../blob/WIP/data/de/0310-part-size-examp_de.md) |  | RC1 |  |  | akli |
 | [0311-part-uuid_de.md](../blob/WIP/data/de/0311-part-uuid_de.md) |  |  |  | RC3 |  |
 | [0312-part-gparted_de.md](../blob/WIP/data/de/0312-part-gparted_de.md) |  |  |  | RC3 |  |
 | [0313-part-gdisk_de.md](../blob/WIP/data/de/0313-part-gdisk_de.md) |  |  |  | RC3 |  |
@@ -72,7 +72,7 @@ Wenn eine Datei bearbeitet wird, bitte den NIC eintragen.
 | [0703-doas_de.md](../blob/WIP/data/de/0703-doas_de.md) |  |  |  | RC3 |  |
 | [0705-sys-admin-apt_de.md](../blob/WIP/data/de/0705-sys-admin-apt_de.md) |  |  |  | RC3  |  |
 | [0706-sys-admin-apt-localmirr_de.md](../blob/WIP/data/de/0706-sys-admin-apt-localmirr_de.md) |  |  |  | RC3 |  |
-| [0707-sys-admin-nala_de.md](../blob/WIP/data/de/0707-sys-admin-nala_de.md) |  |  |  | RC3 | akli |
+| [0707-sys-admin-nala_de.md](../blob/WIP/data/de/0707-sys-admin-nala_de.md) |  |  |  | RC3 |  |
 | [0708-sys-admin-kern-upg_de.md](../blob/WIP/data/de/0708-sys-admin-kern-upg_de.md) |  |  |  | RC3 |  |
 | [0710-systemd-start_de.md](../blob/WIP/data/de/0710-systemd-start_de.md) |  |  |  | RC3 | | 
 | [0711-systemd-unit-datei_de.md](../blob/WIP/data/de/0711-systemd-unit-datei_de.md) |  |  |  | RC3 |  |

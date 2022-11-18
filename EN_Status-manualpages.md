@@ -19,7 +19,7 @@ At the moment, as of mid-July 2021, the German translation work is done, and we 
 ## Other  
 The special CSS code for the warnings, code and span areas is not available on github. The test of the layout should therefore be done locally on your own PC with the settings described in the readme. 
 
-Updated: 2022/May/01
+Updated: 2022-11-18
 ---
 
 If a file is being edited, please enter the NIC.
@@ -44,7 +44,7 @@ If a file is being edited, please enter the NIC.
 | [0301-hd-install_en.md](../blob/WIP/data/en/0301-hd-install_en.md) |  |  |  | RC3 |  |
 | [0302-hd-ins-fromiso_en.md](../blob/WIP/data/en/0302-hd-ins-fromiso_en.md) |  |  |  | RC3 |  |
 | [0303-hd-ins-opts-oos_en.md](../blob/WIP/data/en/0303-hd-ins-opts-oos_en.md) |  |  |  | RC3 |  |
-| [0310-part-size-examp_en.md](../blob/WIP/data/en/0310-part-size-examp_en.md) |  |  |  | RC3 |  |
+| [0310-part-size-examp_en.md](../blob/WIP/data/en/0310-part-size-examp_en.md) |  | RC1 |  |  | ak-li |
 | [0311-part-uuid_en.md](../blob/WIP/data/en/0311-part-uuid_en.md) |  |  |  | RC3 |  |
 | [0312-part-gparted_en.md](../blob/WIP/data/en/0312-part-gparted_en.md) |  |  |  | RC3 |  |
 | [0313-part-gdisk_en.md](../blob/WIP/data/en/0313-part-gdisk_en.md) |  |  |  | RC3 |  |
