@@ -28,7 +28,7 @@ Um ein möglichst gleichmäßiges Layout zu erreichen, bei der Verwendung des MD
 
 ---
 
-Aktualisiert: 2022-11-20
+Aktualisiert: 2022-12-14
 
 Wenn eine Datei bearbeitet wird, bitte den NIC eintragen.
 
@@ -70,7 +70,7 @@ Wenn eine Datei bearbeitet wird, bitte den NIC eintragen.
 | [0701-term-konsole_de.md](../blob/WIP/data/de/0701-term-konsole_de.md) |  |  |  | RC3 |  |
 | [0702-sys-admin-gen_de.md](../blob/WIP/data/de/0702-sys-admin-gen_de.md) |  |  |  | RC3 |  |
 | [0703-doas_de.md](../blob/WIP/data/de/0703-doas_de.md) |  |  |  | RC3 |  |
-| [0704-sys-admin-btrfs_de.md](../blob/WIP/data/de/0704-sys-admin-btrfs_de.md) |  | RC1 |  |  | akli |
+| [0704-sys-admin-btrfs_de.md](../blob/WIP/data/de/0704-sys-admin-btrfs_de.md) |  |  | RC2 |  | akli |
 | [0705-sys-admin-apt_de.md](../blob/WIP/data/de/0705-sys-admin-apt_de.md) |  |  |  | RC3  |  |
 | [0706-sys-admin-apt-localmirr_de.md](../blob/WIP/data/de/0706-sys-admin-apt-localmirr_de.md) |  |  |  | RC3 |  |
 | [0707-sys-admin-nala_de.md](../blob/WIP/data/de/0707-sys-admin-nala_de.md) |  |  |  | RC3 |  |
