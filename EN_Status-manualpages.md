@@ -65,7 +65,7 @@ If a file is being edited, please enter the RC state and name.
 | [0701-term-konsole_en.md](../blob/WIP/data/en/0701-term-konsole_en.md) |  |  |
 | [0702-sys-admin-gen_en.md](../blob/WIP/data/en/0702-sys-admin-gen_en.md) |  |  |
 | [0703-sys-admin-doas_en.md](../blob/WIP/data/en/0703-sys-admin-doas_en.md)|  |  |
-| [0704-sys-admin-btrfs-snapper_en.md](../blob/WIP/data/en/0704-sys-admin-btrfs-snapper_en.md) | rc2 |  |
+| [0704-sys-admin-btrfs-snapper_en.md](../blob/WIP/data/en/0704-sys-admin-btrfs-snapper_en.md) | rc2 | davydych |
 | [0705-sys-admin-apt_en.md](../blob/WIP/data/en/0705-sys-admin-apt_en.md) |  |  |  |
 | [0706-sys-admin-apt-localmirr_en.md](../blob/WIP/data/en/0706-sys-admin-apt-localmirr_en.md) |  |  |
 | [0707-sys-admin-nala_en.md](../blob/WIP/data/en/0707-sys-admin-nala_en.md) |  |  |
